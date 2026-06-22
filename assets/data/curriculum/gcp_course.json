@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "gcp-1",
+      "title": "GCP: Compute - الجزء 1",
+      "description": "تعلم Compute في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Compute في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Compute. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Compute في GCP\nprint('Hello from GCP - Compute!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-1-1",
+          "title": "تمرين أساسي: Compute",
+          "description": "قم بتطبيق ما تعلمته عن Compute في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Compute في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Compute",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Compute",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-1-2",
+          "title": "تمرين متوسط: Compute",
+          "description": "حل التمرين الثاني حول Compute في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Compute في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Compute",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Compute",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-1-3",
+          "title": "تمرين متقدم: Compute",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Compute.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Compute في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Compute'\nprint(my_function())",
+          "expected_output": "GCP - Compute",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Compute؟",
+        "options": [
+          "تطبيق Compute في GCP",
+          "تجاهل Compute في GCP",
+          "إزالة Compute من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Compute هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Compute"
+        }
+      ]
+    },
+    {
+      "id": "gcp-2",
+      "title": "GCP: Storage - الجزء 2",
+      "description": "تعلم Storage في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Storage في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Storage. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Storage في GCP\nprint('Hello from GCP - Storage!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-2-1",
+          "title": "تمرين أساسي: Storage",
+          "description": "قم بتطبيق ما تعلمته عن Storage في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Storage في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Storage",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Storage",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-2-2",
+          "title": "تمرين متوسط: Storage",
+          "description": "حل التمرين الثاني حول Storage في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Storage في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Storage",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Storage",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-2-3",
+          "title": "تمرين متقدم: Storage",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Storage.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Storage في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Storage'\nprint(my_function())",
+          "expected_output": "GCP - Storage",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Storage؟",
+        "options": [
+          "تطبيق Storage في GCP",
+          "تجاهل Storage في GCP",
+          "إزالة Storage من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Storage هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Storage"
+        }
+      ]
+    },
+    {
+      "id": "gcp-3",
+      "title": "GCP: Functions - الجزء 3",
+      "description": "تعلم Functions في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Functions في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Functions. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Functions في GCP\nprint('Hello from GCP - Functions!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-3-1",
+          "title": "تمرين أساسي: Functions",
+          "description": "قم بتطبيق ما تعلمته عن Functions في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Functions في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-3-2",
+          "title": "تمرين متوسط: Functions",
+          "description": "حل التمرين الثاني حول Functions في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Functions في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-3-3",
+          "title": "تمرين متقدم: Functions",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Functions.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Functions في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Functions'\nprint(my_function())",
+          "expected_output": "GCP - Functions",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Functions؟",
+        "options": [
+          "تطبيق Functions في GCP",
+          "تجاهل Functions في GCP",
+          "إزالة Functions من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Functions هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Functions"
+        }
+      ]
+    },
+    {
+      "id": "gcp-4",
+      "title": "GCP: Firestore - الجزء 4",
+      "description": "تعلم Firestore في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Firestore في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Firestore. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Firestore في GCP\nprint('Hello from GCP - Firestore!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-4-1",
+          "title": "تمرين أساسي: Firestore",
+          "description": "قم بتطبيق ما تعلمته عن Firestore في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Firestore في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Firestore",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Firestore",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-4-2",
+          "title": "تمرين متوسط: Firestore",
+          "description": "حل التمرين الثاني حول Firestore في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Firestore في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Firestore",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Firestore",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-4-3",
+          "title": "تمرين متقدم: Firestore",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Firestore.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Firestore في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Firestore'\nprint(my_function())",
+          "expected_output": "GCP - Firestore",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Firestore؟",
+        "options": [
+          "تطبيق Firestore في GCP",
+          "تجاهل Firestore في GCP",
+          "إزالة Firestore من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Firestore هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Firestore"
+        }
+      ]
+    },
+    {
+      "id": "gcp-5",
+      "title": "GCP: BigQuery - الجزء 5",
+      "description": "تعلم BigQuery في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس BigQuery في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن BigQuery. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ BigQuery في GCP\nprint('Hello from GCP - BigQuery!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-5-1",
+          "title": "تمرين أساسي: BigQuery",
+          "description": "قم بتطبيق ما تعلمته عن BigQuery في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن BigQuery في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن BigQuery",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن BigQuery",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-5-2",
+          "title": "تمرين متوسط: BigQuery",
+          "description": "حل التمرين الثاني حول BigQuery في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول BigQuery في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن BigQuery",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن BigQuery",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-5-3",
+          "title": "تمرين متقدم: BigQuery",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ BigQuery.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم BigQuery في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - BigQuery'\nprint(my_function())",
+          "expected_output": "GCP - BigQuery",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم BigQuery؟",
+        "options": [
+          "تطبيق BigQuery في GCP",
+          "تجاهل BigQuery في GCP",
+          "إزالة BigQuery من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم BigQuery هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن BigQuery"
+        }
+      ]
+    },
+    {
+      "id": "gcp-6",
+      "title": "GCP: CDN - الجزء 6",
+      "description": "تعلم CDN في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CDN في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CDN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CDN في GCP\nprint('Hello from GCP - CDN!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-6-1",
+          "title": "تمرين أساسي: CDN",
+          "description": "قم بتطبيق ما تعلمته عن CDN في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CDN في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-6-2",
+          "title": "تمرين متوسط: CDN",
+          "description": "حل التمرين الثاني حول CDN في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CDN في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-6-3",
+          "title": "تمرين متقدم: CDN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CDN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CDN في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - CDN'\nprint(my_function())",
+          "expected_output": "GCP - CDN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم CDN؟",
+        "options": [
+          "تطبيق CDN في GCP",
+          "تجاهل CDN في GCP",
+          "إزالة CDN من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CDN هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CDN"
+        }
+      ]
+    },
+    {
+      "id": "gcp-7",
+      "title": "GCP: DNS - الجزء 7",
+      "description": "تعلم DNS في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DNS في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DNS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DNS في GCP\nprint('Hello from GCP - DNS!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-7-1",
+          "title": "تمرين أساسي: DNS",
+          "description": "قم بتطبيق ما تعلمته عن DNS في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DNS في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-7-2",
+          "title": "تمرين متوسط: DNS",
+          "description": "حل التمرين الثاني حول DNS في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DNS في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-7-3",
+          "title": "تمرين متقدم: DNS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DNS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DNS في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - DNS'\nprint(my_function())",
+          "expected_output": "GCP - DNS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم DNS؟",
+        "options": [
+          "تطبيق DNS في GCP",
+          "تجاهل DNS في GCP",
+          "إزالة DNS من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DNS هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DNS"
+        }
+      ]
+    },
+    {
+      "id": "gcp-8",
+      "title": "GCP: Deployment - الجزء 8",
+      "description": "تعلم Deployment في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Deployment في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Deployment. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Deployment في GCP\nprint('Hello from GCP - Deployment!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-8-1",
+          "title": "تمرين أساسي: Deployment",
+          "description": "قم بتطبيق ما تعلمته عن Deployment في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Deployment في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Deployment",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Deployment",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-8-2",
+          "title": "تمرين متوسط: Deployment",
+          "description": "حل التمرين الثاني حول Deployment في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Deployment في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Deployment",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Deployment",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-8-3",
+          "title": "تمرين متقدم: Deployment",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Deployment.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Deployment في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Deployment'\nprint(my_function())",
+          "expected_output": "GCP - Deployment",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Deployment؟",
+        "options": [
+          "تطبيق Deployment في GCP",
+          "تجاهل Deployment في GCP",
+          "إزالة Deployment من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Deployment هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Deployment"
+        }
+      ]
+    },
+    {
+      "id": "gcp-9",
+      "title": "GCP: IAM - الجزء 9",
+      "description": "تعلم IAM في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IAM في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IAM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IAM في GCP\nprint('Hello from GCP - IAM!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-9-1",
+          "title": "تمرين أساسي: IAM",
+          "description": "قم بتطبيق ما تعلمته عن IAM في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IAM في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-9-2",
+          "title": "تمرين متوسط: IAM",
+          "description": "حل التمرين الثاني حول IAM في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IAM في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-9-3",
+          "title": "تمرين متقدم: IAM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IAM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IAM في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - IAM'\nprint(my_function())",
+          "expected_output": "GCP - IAM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم IAM؟",
+        "options": [
+          "تطبيق IAM في GCP",
+          "تجاهل IAM في GCP",
+          "إزالة IAM من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IAM هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IAM"
+        }
+      ]
+    },
+    {
+      "id": "gcp-10",
+      "title": "GCP: Monitoring - الجزء 10",
+      "description": "تعلم Monitoring في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Monitoring في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Monitoring. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Monitoring في GCP\nprint('Hello from GCP - Monitoring!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-10-1",
+          "title": "تمرين أساسي: Monitoring",
+          "description": "قم بتطبيق ما تعلمته عن Monitoring في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Monitoring في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Monitoring",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Monitoring",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-10-2",
+          "title": "تمرين متوسط: Monitoring",
+          "description": "حل التمرين الثاني حول Monitoring في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Monitoring في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitoring",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitoring",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-10-3",
+          "title": "تمرين متقدم: Monitoring",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Monitoring.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Monitoring في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Monitoring'\nprint(my_function())",
+          "expected_output": "GCP - Monitoring",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Monitoring؟",
+        "options": [
+          "تطبيق Monitoring في GCP",
+          "تجاهل Monitoring في GCP",
+          "إزالة Monitoring من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Monitoring هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Monitoring"
+        }
+      ]
+    },
+    {
+      "id": "gcp-11",
+      "title": "GCP: Compute - الجزء 11",
+      "description": "تعلم Compute في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Compute في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Compute. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Compute في GCP\nprint('Hello from GCP - Compute!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-11-1",
+          "title": "تمرين أساسي: Compute",
+          "description": "قم بتطبيق ما تعلمته عن Compute في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Compute في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Compute",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Compute",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-11-2",
+          "title": "تمرين متوسط: Compute",
+          "description": "حل التمرين الثاني حول Compute في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Compute في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Compute",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Compute",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-11-3",
+          "title": "تمرين متقدم: Compute",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Compute.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Compute في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Compute'\nprint(my_function())",
+          "expected_output": "GCP - Compute",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Compute؟",
+        "options": [
+          "تطبيق Compute في GCP",
+          "تجاهل Compute في GCP",
+          "إزالة Compute من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Compute هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Compute"
+        }
+      ]
+    },
+    {
+      "id": "gcp-12",
+      "title": "GCP: Storage - الجزء 12",
+      "description": "تعلم Storage في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Storage في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Storage. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Storage في GCP\nprint('Hello from GCP - Storage!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-12-1",
+          "title": "تمرين أساسي: Storage",
+          "description": "قم بتطبيق ما تعلمته عن Storage في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Storage في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Storage",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Storage",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-12-2",
+          "title": "تمرين متوسط: Storage",
+          "description": "حل التمرين الثاني حول Storage في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Storage في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Storage",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Storage",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-12-3",
+          "title": "تمرين متقدم: Storage",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Storage.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Storage في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Storage'\nprint(my_function())",
+          "expected_output": "GCP - Storage",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Storage؟",
+        "options": [
+          "تطبيق Storage في GCP",
+          "تجاهل Storage في GCP",
+          "إزالة Storage من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Storage هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Storage"
+        }
+      ]
+    },
+    {
+      "id": "gcp-13",
+      "title": "GCP: Functions - الجزء 13",
+      "description": "تعلم Functions في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Functions في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Functions. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Functions في GCP\nprint('Hello from GCP - Functions!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-13-1",
+          "title": "تمرين أساسي: Functions",
+          "description": "قم بتطبيق ما تعلمته عن Functions في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Functions في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-13-2",
+          "title": "تمرين متوسط: Functions",
+          "description": "حل التمرين الثاني حول Functions في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Functions في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-13-3",
+          "title": "تمرين متقدم: Functions",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Functions.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Functions في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Functions'\nprint(my_function())",
+          "expected_output": "GCP - Functions",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Functions؟",
+        "options": [
+          "تطبيق Functions في GCP",
+          "تجاهل Functions في GCP",
+          "إزالة Functions من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Functions هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Functions"
+        }
+      ]
+    },
+    {
+      "id": "gcp-14",
+      "title": "GCP: Firestore - الجزء 14",
+      "description": "تعلم Firestore في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Firestore في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Firestore. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Firestore في GCP\nprint('Hello from GCP - Firestore!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-14-1",
+          "title": "تمرين أساسي: Firestore",
+          "description": "قم بتطبيق ما تعلمته عن Firestore في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Firestore في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Firestore",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Firestore",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-14-2",
+          "title": "تمرين متوسط: Firestore",
+          "description": "حل التمرين الثاني حول Firestore في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Firestore في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Firestore",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Firestore",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-14-3",
+          "title": "تمرين متقدم: Firestore",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Firestore.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Firestore في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Firestore'\nprint(my_function())",
+          "expected_output": "GCP - Firestore",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Firestore؟",
+        "options": [
+          "تطبيق Firestore في GCP",
+          "تجاهل Firestore في GCP",
+          "إزالة Firestore من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Firestore هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Firestore"
+        }
+      ]
+    },
+    {
+      "id": "gcp-15",
+      "title": "GCP: BigQuery - الجزء 15",
+      "description": "تعلم BigQuery في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس BigQuery في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن BigQuery. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ BigQuery في GCP\nprint('Hello from GCP - BigQuery!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-15-1",
+          "title": "تمرين أساسي: BigQuery",
+          "description": "قم بتطبيق ما تعلمته عن BigQuery في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن BigQuery في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن BigQuery",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن BigQuery",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-15-2",
+          "title": "تمرين متوسط: BigQuery",
+          "description": "حل التمرين الثاني حول BigQuery في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول BigQuery في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن BigQuery",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن BigQuery",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-15-3",
+          "title": "تمرين متقدم: BigQuery",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ BigQuery.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم BigQuery في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - BigQuery'\nprint(my_function())",
+          "expected_output": "GCP - BigQuery",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم BigQuery؟",
+        "options": [
+          "تطبيق BigQuery في GCP",
+          "تجاهل BigQuery في GCP",
+          "إزالة BigQuery من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم BigQuery هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن BigQuery"
+        }
+      ]
+    },
+    {
+      "id": "gcp-16",
+      "title": "GCP: CDN - الجزء 16",
+      "description": "تعلم CDN في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CDN في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CDN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CDN في GCP\nprint('Hello from GCP - CDN!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-16-1",
+          "title": "تمرين أساسي: CDN",
+          "description": "قم بتطبيق ما تعلمته عن CDN في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CDN في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-16-2",
+          "title": "تمرين متوسط: CDN",
+          "description": "حل التمرين الثاني حول CDN في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CDN في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-16-3",
+          "title": "تمرين متقدم: CDN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CDN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CDN في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - CDN'\nprint(my_function())",
+          "expected_output": "GCP - CDN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم CDN؟",
+        "options": [
+          "تطبيق CDN في GCP",
+          "تجاهل CDN في GCP",
+          "إزالة CDN من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CDN هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CDN"
+        }
+      ]
+    },
+    {
+      "id": "gcp-17",
+      "title": "GCP: DNS - الجزء 17",
+      "description": "تعلم DNS في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DNS في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DNS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DNS في GCP\nprint('Hello from GCP - DNS!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-17-1",
+          "title": "تمرين أساسي: DNS",
+          "description": "قم بتطبيق ما تعلمته عن DNS في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DNS في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-17-2",
+          "title": "تمرين متوسط: DNS",
+          "description": "حل التمرين الثاني حول DNS في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DNS في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-17-3",
+          "title": "تمرين متقدم: DNS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DNS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DNS في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - DNS'\nprint(my_function())",
+          "expected_output": "GCP - DNS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم DNS؟",
+        "options": [
+          "تطبيق DNS في GCP",
+          "تجاهل DNS في GCP",
+          "إزالة DNS من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DNS هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DNS"
+        }
+      ]
+    },
+    {
+      "id": "gcp-18",
+      "title": "GCP: Deployment - الجزء 18",
+      "description": "تعلم Deployment في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Deployment في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Deployment. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Deployment في GCP\nprint('Hello from GCP - Deployment!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-18-1",
+          "title": "تمرين أساسي: Deployment",
+          "description": "قم بتطبيق ما تعلمته عن Deployment في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Deployment في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Deployment",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Deployment",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-18-2",
+          "title": "تمرين متوسط: Deployment",
+          "description": "حل التمرين الثاني حول Deployment في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Deployment في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Deployment",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Deployment",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-18-3",
+          "title": "تمرين متقدم: Deployment",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Deployment.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Deployment في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Deployment'\nprint(my_function())",
+          "expected_output": "GCP - Deployment",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Deployment؟",
+        "options": [
+          "تطبيق Deployment في GCP",
+          "تجاهل Deployment في GCP",
+          "إزالة Deployment من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Deployment هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Deployment"
+        }
+      ]
+    },
+    {
+      "id": "gcp-19",
+      "title": "GCP: IAM - الجزء 19",
+      "description": "تعلم IAM في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IAM في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IAM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IAM في GCP\nprint('Hello from GCP - IAM!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-19-1",
+          "title": "تمرين أساسي: IAM",
+          "description": "قم بتطبيق ما تعلمته عن IAM في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IAM في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-19-2",
+          "title": "تمرين متوسط: IAM",
+          "description": "حل التمرين الثاني حول IAM في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IAM في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-19-3",
+          "title": "تمرين متقدم: IAM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IAM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IAM في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - IAM'\nprint(my_function())",
+          "expected_output": "GCP - IAM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم IAM؟",
+        "options": [
+          "تطبيق IAM في GCP",
+          "تجاهل IAM في GCP",
+          "إزالة IAM من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IAM هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IAM"
+        }
+      ]
+    },
+    {
+      "id": "gcp-20",
+      "title": "GCP: Monitoring - الجزء 20",
+      "description": "تعلم Monitoring في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Monitoring في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Monitoring. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Monitoring في GCP\nprint('Hello from GCP - Monitoring!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-20-1",
+          "title": "تمرين أساسي: Monitoring",
+          "description": "قم بتطبيق ما تعلمته عن Monitoring في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Monitoring في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Monitoring",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Monitoring",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-20-2",
+          "title": "تمرين متوسط: Monitoring",
+          "description": "حل التمرين الثاني حول Monitoring في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Monitoring في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitoring",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitoring",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-20-3",
+          "title": "تمرين متقدم: Monitoring",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Monitoring.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Monitoring في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Monitoring'\nprint(my_function())",
+          "expected_output": "GCP - Monitoring",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Monitoring؟",
+        "options": [
+          "تطبيق Monitoring في GCP",
+          "تجاهل Monitoring في GCP",
+          "إزالة Monitoring من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Monitoring هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Monitoring"
+        }
+      ]
+    },
+    {
+      "id": "gcp-21",
+      "title": "GCP: Compute - الجزء 21",
+      "description": "تعلم Compute في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Compute في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Compute. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Compute في GCP\nprint('Hello from GCP - Compute!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-21-1",
+          "title": "تمرين أساسي: Compute",
+          "description": "قم بتطبيق ما تعلمته عن Compute في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Compute في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Compute",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Compute",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-21-2",
+          "title": "تمرين متوسط: Compute",
+          "description": "حل التمرين الثاني حول Compute في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Compute في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Compute",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Compute",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-21-3",
+          "title": "تمرين متقدم: Compute",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Compute.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Compute في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Compute'\nprint(my_function())",
+          "expected_output": "GCP - Compute",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Compute؟",
+        "options": [
+          "تطبيق Compute في GCP",
+          "تجاهل Compute في GCP",
+          "إزالة Compute من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Compute هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Compute"
+        }
+      ]
+    },
+    {
+      "id": "gcp-22",
+      "title": "GCP: Storage - الجزء 22",
+      "description": "تعلم Storage في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Storage في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Storage. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Storage في GCP\nprint('Hello from GCP - Storage!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-22-1",
+          "title": "تمرين أساسي: Storage",
+          "description": "قم بتطبيق ما تعلمته عن Storage في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Storage في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Storage",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Storage",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-22-2",
+          "title": "تمرين متوسط: Storage",
+          "description": "حل التمرين الثاني حول Storage في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Storage في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Storage",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Storage",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-22-3",
+          "title": "تمرين متقدم: Storage",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Storage.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Storage في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Storage'\nprint(my_function())",
+          "expected_output": "GCP - Storage",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Storage؟",
+        "options": [
+          "تطبيق Storage في GCP",
+          "تجاهل Storage في GCP",
+          "إزالة Storage من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Storage هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Storage"
+        }
+      ]
+    },
+    {
+      "id": "gcp-23",
+      "title": "GCP: Functions - الجزء 23",
+      "description": "تعلم Functions في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Functions في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Functions. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Functions في GCP\nprint('Hello from GCP - Functions!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-23-1",
+          "title": "تمرين أساسي: Functions",
+          "description": "قم بتطبيق ما تعلمته عن Functions في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Functions في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-23-2",
+          "title": "تمرين متوسط: Functions",
+          "description": "حل التمرين الثاني حول Functions في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Functions في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-23-3",
+          "title": "تمرين متقدم: Functions",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Functions.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Functions في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Functions'\nprint(my_function())",
+          "expected_output": "GCP - Functions",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Functions؟",
+        "options": [
+          "تطبيق Functions في GCP",
+          "تجاهل Functions في GCP",
+          "إزالة Functions من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Functions هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Functions"
+        }
+      ]
+    },
+    {
+      "id": "gcp-24",
+      "title": "GCP: Firestore - الجزء 24",
+      "description": "تعلم Firestore في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Firestore في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Firestore. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Firestore في GCP\nprint('Hello from GCP - Firestore!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-24-1",
+          "title": "تمرين أساسي: Firestore",
+          "description": "قم بتطبيق ما تعلمته عن Firestore في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Firestore في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Firestore",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Firestore",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-24-2",
+          "title": "تمرين متوسط: Firestore",
+          "description": "حل التمرين الثاني حول Firestore في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Firestore في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Firestore",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Firestore",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-24-3",
+          "title": "تمرين متقدم: Firestore",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Firestore.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Firestore في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Firestore'\nprint(my_function())",
+          "expected_output": "GCP - Firestore",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Firestore؟",
+        "options": [
+          "تطبيق Firestore في GCP",
+          "تجاهل Firestore في GCP",
+          "إزالة Firestore من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Firestore هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Firestore"
+        }
+      ]
+    },
+    {
+      "id": "gcp-25",
+      "title": "GCP: BigQuery - الجزء 25",
+      "description": "تعلم BigQuery في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس BigQuery في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن BigQuery. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ BigQuery في GCP\nprint('Hello from GCP - BigQuery!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-25-1",
+          "title": "تمرين أساسي: BigQuery",
+          "description": "قم بتطبيق ما تعلمته عن BigQuery في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن BigQuery في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن BigQuery",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن BigQuery",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-25-2",
+          "title": "تمرين متوسط: BigQuery",
+          "description": "حل التمرين الثاني حول BigQuery في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول BigQuery في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن BigQuery",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن BigQuery",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-25-3",
+          "title": "تمرين متقدم: BigQuery",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ BigQuery.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم BigQuery في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - BigQuery'\nprint(my_function())",
+          "expected_output": "GCP - BigQuery",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم BigQuery؟",
+        "options": [
+          "تطبيق BigQuery في GCP",
+          "تجاهل BigQuery في GCP",
+          "إزالة BigQuery من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم BigQuery هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن BigQuery"
+        }
+      ]
+    },
+    {
+      "id": "gcp-26",
+      "title": "GCP: CDN - الجزء 26",
+      "description": "تعلم CDN في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CDN في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CDN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CDN في GCP\nprint('Hello from GCP - CDN!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-26-1",
+          "title": "تمرين أساسي: CDN",
+          "description": "قم بتطبيق ما تعلمته عن CDN في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CDN في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-26-2",
+          "title": "تمرين متوسط: CDN",
+          "description": "حل التمرين الثاني حول CDN في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CDN في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-26-3",
+          "title": "تمرين متقدم: CDN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CDN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CDN في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - CDN'\nprint(my_function())",
+          "expected_output": "GCP - CDN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم CDN؟",
+        "options": [
+          "تطبيق CDN في GCP",
+          "تجاهل CDN في GCP",
+          "إزالة CDN من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CDN هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CDN"
+        }
+      ]
+    },
+    {
+      "id": "gcp-27",
+      "title": "GCP: DNS - الجزء 27",
+      "description": "تعلم DNS في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DNS في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DNS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DNS في GCP\nprint('Hello from GCP - DNS!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-27-1",
+          "title": "تمرين أساسي: DNS",
+          "description": "قم بتطبيق ما تعلمته عن DNS في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DNS في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-27-2",
+          "title": "تمرين متوسط: DNS",
+          "description": "حل التمرين الثاني حول DNS في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DNS في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-27-3",
+          "title": "تمرين متقدم: DNS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DNS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DNS في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - DNS'\nprint(my_function())",
+          "expected_output": "GCP - DNS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم DNS؟",
+        "options": [
+          "تطبيق DNS في GCP",
+          "تجاهل DNS في GCP",
+          "إزالة DNS من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DNS هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DNS"
+        }
+      ]
+    },
+    {
+      "id": "gcp-28",
+      "title": "GCP: Deployment - الجزء 28",
+      "description": "تعلم Deployment في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Deployment في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Deployment. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Deployment في GCP\nprint('Hello from GCP - Deployment!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-28-1",
+          "title": "تمرين أساسي: Deployment",
+          "description": "قم بتطبيق ما تعلمته عن Deployment في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Deployment في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Deployment",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Deployment",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-28-2",
+          "title": "تمرين متوسط: Deployment",
+          "description": "حل التمرين الثاني حول Deployment في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Deployment في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Deployment",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Deployment",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-28-3",
+          "title": "تمرين متقدم: Deployment",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Deployment.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Deployment في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Deployment'\nprint(my_function())",
+          "expected_output": "GCP - Deployment",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Deployment؟",
+        "options": [
+          "تطبيق Deployment في GCP",
+          "تجاهل Deployment في GCP",
+          "إزالة Deployment من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Deployment هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Deployment"
+        }
+      ]
+    },
+    {
+      "id": "gcp-29",
+      "title": "GCP: IAM - الجزء 29",
+      "description": "تعلم IAM في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IAM في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IAM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IAM في GCP\nprint('Hello from GCP - IAM!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-29-1",
+          "title": "تمرين أساسي: IAM",
+          "description": "قم بتطبيق ما تعلمته عن IAM في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IAM في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-29-2",
+          "title": "تمرين متوسط: IAM",
+          "description": "حل التمرين الثاني حول IAM في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IAM في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-29-3",
+          "title": "تمرين متقدم: IAM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IAM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IAM في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - IAM'\nprint(my_function())",
+          "expected_output": "GCP - IAM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم IAM؟",
+        "options": [
+          "تطبيق IAM في GCP",
+          "تجاهل IAM في GCP",
+          "إزالة IAM من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IAM هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IAM"
+        }
+      ]
+    },
+    {
+      "id": "gcp-30",
+      "title": "GCP: Monitoring - الجزء 30",
+      "description": "تعلم Monitoring في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Monitoring في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Monitoring. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Monitoring في GCP\nprint('Hello from GCP - Monitoring!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-30-1",
+          "title": "تمرين أساسي: Monitoring",
+          "description": "قم بتطبيق ما تعلمته عن Monitoring في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Monitoring في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Monitoring",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Monitoring",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-30-2",
+          "title": "تمرين متوسط: Monitoring",
+          "description": "حل التمرين الثاني حول Monitoring في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Monitoring في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitoring",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitoring",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-30-3",
+          "title": "تمرين متقدم: Monitoring",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Monitoring.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Monitoring في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Monitoring'\nprint(my_function())",
+          "expected_output": "GCP - Monitoring",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Monitoring؟",
+        "options": [
+          "تطبيق Monitoring في GCP",
+          "تجاهل Monitoring في GCP",
+          "إزالة Monitoring من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Monitoring هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Monitoring"
+        }
+      ]
+    },
+    {
+      "id": "gcp-31",
+      "title": "GCP: Compute - الجزء 31",
+      "description": "تعلم Compute في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Compute في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Compute. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Compute في GCP\nprint('Hello from GCP - Compute!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-31-1",
+          "title": "تمرين أساسي: Compute",
+          "description": "قم بتطبيق ما تعلمته عن Compute في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Compute في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Compute",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Compute",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-31-2",
+          "title": "تمرين متوسط: Compute",
+          "description": "حل التمرين الثاني حول Compute في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Compute في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Compute",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Compute",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-31-3",
+          "title": "تمرين متقدم: Compute",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Compute.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Compute في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Compute'\nprint(my_function())",
+          "expected_output": "GCP - Compute",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Compute؟",
+        "options": [
+          "تطبيق Compute في GCP",
+          "تجاهل Compute في GCP",
+          "إزالة Compute من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Compute هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Compute"
+        }
+      ]
+    },
+    {
+      "id": "gcp-32",
+      "title": "GCP: Storage - الجزء 32",
+      "description": "تعلم Storage في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Storage في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Storage. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Storage في GCP\nprint('Hello from GCP - Storage!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-32-1",
+          "title": "تمرين أساسي: Storage",
+          "description": "قم بتطبيق ما تعلمته عن Storage في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Storage في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Storage",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Storage",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-32-2",
+          "title": "تمرين متوسط: Storage",
+          "description": "حل التمرين الثاني حول Storage في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Storage في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Storage",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Storage",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-32-3",
+          "title": "تمرين متقدم: Storage",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Storage.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Storage في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Storage'\nprint(my_function())",
+          "expected_output": "GCP - Storage",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Storage؟",
+        "options": [
+          "تطبيق Storage في GCP",
+          "تجاهل Storage في GCP",
+          "إزالة Storage من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Storage هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Storage"
+        }
+      ]
+    },
+    {
+      "id": "gcp-33",
+      "title": "GCP: Functions - الجزء 33",
+      "description": "تعلم Functions في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Functions في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Functions. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Functions في GCP\nprint('Hello from GCP - Functions!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-33-1",
+          "title": "تمرين أساسي: Functions",
+          "description": "قم بتطبيق ما تعلمته عن Functions في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Functions في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-33-2",
+          "title": "تمرين متوسط: Functions",
+          "description": "حل التمرين الثاني حول Functions في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Functions في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-33-3",
+          "title": "تمرين متقدم: Functions",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Functions.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Functions في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Functions'\nprint(my_function())",
+          "expected_output": "GCP - Functions",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Functions؟",
+        "options": [
+          "تطبيق Functions في GCP",
+          "تجاهل Functions في GCP",
+          "إزالة Functions من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Functions هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Functions"
+        }
+      ]
+    },
+    {
+      "id": "gcp-34",
+      "title": "GCP: Firestore - الجزء 34",
+      "description": "تعلم Firestore في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Firestore في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Firestore. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Firestore في GCP\nprint('Hello from GCP - Firestore!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-34-1",
+          "title": "تمرين أساسي: Firestore",
+          "description": "قم بتطبيق ما تعلمته عن Firestore في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Firestore في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Firestore",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Firestore",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-34-2",
+          "title": "تمرين متوسط: Firestore",
+          "description": "حل التمرين الثاني حول Firestore في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Firestore في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Firestore",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Firestore",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-34-3",
+          "title": "تمرين متقدم: Firestore",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Firestore.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Firestore في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Firestore'\nprint(my_function())",
+          "expected_output": "GCP - Firestore",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Firestore؟",
+        "options": [
+          "تطبيق Firestore في GCP",
+          "تجاهل Firestore في GCP",
+          "إزالة Firestore من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Firestore هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Firestore"
+        }
+      ]
+    },
+    {
+      "id": "gcp-35",
+      "title": "GCP: BigQuery - الجزء 35",
+      "description": "تعلم BigQuery في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس BigQuery في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن BigQuery. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ BigQuery في GCP\nprint('Hello from GCP - BigQuery!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-35-1",
+          "title": "تمرين أساسي: BigQuery",
+          "description": "قم بتطبيق ما تعلمته عن BigQuery في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن BigQuery في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن BigQuery",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن BigQuery",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-35-2",
+          "title": "تمرين متوسط: BigQuery",
+          "description": "حل التمرين الثاني حول BigQuery في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول BigQuery في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن BigQuery",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن BigQuery",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-35-3",
+          "title": "تمرين متقدم: BigQuery",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ BigQuery.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم BigQuery في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - BigQuery'\nprint(my_function())",
+          "expected_output": "GCP - BigQuery",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم BigQuery؟",
+        "options": [
+          "تطبيق BigQuery في GCP",
+          "تجاهل BigQuery في GCP",
+          "إزالة BigQuery من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم BigQuery هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن BigQuery"
+        }
+      ]
+    },
+    {
+      "id": "gcp-36",
+      "title": "GCP: CDN - الجزء 36",
+      "description": "تعلم CDN في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CDN في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CDN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CDN في GCP\nprint('Hello from GCP - CDN!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-36-1",
+          "title": "تمرين أساسي: CDN",
+          "description": "قم بتطبيق ما تعلمته عن CDN في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CDN في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-36-2",
+          "title": "تمرين متوسط: CDN",
+          "description": "حل التمرين الثاني حول CDN في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CDN في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-36-3",
+          "title": "تمرين متقدم: CDN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CDN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CDN في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - CDN'\nprint(my_function())",
+          "expected_output": "GCP - CDN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم CDN؟",
+        "options": [
+          "تطبيق CDN في GCP",
+          "تجاهل CDN في GCP",
+          "إزالة CDN من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CDN هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CDN"
+        }
+      ]
+    },
+    {
+      "id": "gcp-37",
+      "title": "GCP: DNS - الجزء 37",
+      "description": "تعلم DNS في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DNS في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DNS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DNS في GCP\nprint('Hello from GCP - DNS!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-37-1",
+          "title": "تمرين أساسي: DNS",
+          "description": "قم بتطبيق ما تعلمته عن DNS في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DNS في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-37-2",
+          "title": "تمرين متوسط: DNS",
+          "description": "حل التمرين الثاني حول DNS في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DNS في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-37-3",
+          "title": "تمرين متقدم: DNS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DNS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DNS في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - DNS'\nprint(my_function())",
+          "expected_output": "GCP - DNS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم DNS؟",
+        "options": [
+          "تطبيق DNS في GCP",
+          "تجاهل DNS في GCP",
+          "إزالة DNS من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DNS هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DNS"
+        }
+      ]
+    },
+    {
+      "id": "gcp-38",
+      "title": "GCP: Deployment - الجزء 38",
+      "description": "تعلم Deployment في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Deployment في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Deployment. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Deployment في GCP\nprint('Hello from GCP - Deployment!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-38-1",
+          "title": "تمرين أساسي: Deployment",
+          "description": "قم بتطبيق ما تعلمته عن Deployment في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Deployment في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Deployment",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Deployment",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-38-2",
+          "title": "تمرين متوسط: Deployment",
+          "description": "حل التمرين الثاني حول Deployment في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Deployment في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Deployment",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Deployment",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-38-3",
+          "title": "تمرين متقدم: Deployment",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Deployment.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Deployment في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Deployment'\nprint(my_function())",
+          "expected_output": "GCP - Deployment",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Deployment؟",
+        "options": [
+          "تطبيق Deployment في GCP",
+          "تجاهل Deployment في GCP",
+          "إزالة Deployment من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Deployment هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Deployment"
+        }
+      ]
+    },
+    {
+      "id": "gcp-39",
+      "title": "GCP: IAM - الجزء 39",
+      "description": "تعلم IAM في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IAM في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IAM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IAM في GCP\nprint('Hello from GCP - IAM!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-39-1",
+          "title": "تمرين أساسي: IAM",
+          "description": "قم بتطبيق ما تعلمته عن IAM في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IAM في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-39-2",
+          "title": "تمرين متوسط: IAM",
+          "description": "حل التمرين الثاني حول IAM في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IAM في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-39-3",
+          "title": "تمرين متقدم: IAM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IAM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IAM في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - IAM'\nprint(my_function())",
+          "expected_output": "GCP - IAM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم IAM؟",
+        "options": [
+          "تطبيق IAM في GCP",
+          "تجاهل IAM في GCP",
+          "إزالة IAM من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IAM هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IAM"
+        }
+      ]
+    },
+    {
+      "id": "gcp-40",
+      "title": "GCP: Monitoring - الجزء 40",
+      "description": "تعلم Monitoring في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Monitoring في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Monitoring. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Monitoring في GCP\nprint('Hello from GCP - Monitoring!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-40-1",
+          "title": "تمرين أساسي: Monitoring",
+          "description": "قم بتطبيق ما تعلمته عن Monitoring في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Monitoring في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Monitoring",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Monitoring",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-40-2",
+          "title": "تمرين متوسط: Monitoring",
+          "description": "حل التمرين الثاني حول Monitoring في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Monitoring في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitoring",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitoring",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-40-3",
+          "title": "تمرين متقدم: Monitoring",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Monitoring.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Monitoring في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Monitoring'\nprint(my_function())",
+          "expected_output": "GCP - Monitoring",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Monitoring؟",
+        "options": [
+          "تطبيق Monitoring في GCP",
+          "تجاهل Monitoring في GCP",
+          "إزالة Monitoring من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Monitoring هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Monitoring"
+        }
+      ]
+    },
+    {
+      "id": "gcp-41",
+      "title": "GCP: Compute - الجزء 41",
+      "description": "تعلم Compute في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Compute في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Compute. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Compute في GCP\nprint('Hello from GCP - Compute!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-41-1",
+          "title": "تمرين أساسي: Compute",
+          "description": "قم بتطبيق ما تعلمته عن Compute في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Compute في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Compute",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Compute",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-41-2",
+          "title": "تمرين متوسط: Compute",
+          "description": "حل التمرين الثاني حول Compute في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Compute في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Compute",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Compute",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-41-3",
+          "title": "تمرين متقدم: Compute",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Compute.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Compute في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Compute'\nprint(my_function())",
+          "expected_output": "GCP - Compute",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Compute؟",
+        "options": [
+          "تطبيق Compute في GCP",
+          "تجاهل Compute في GCP",
+          "إزالة Compute من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Compute هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Compute"
+        }
+      ]
+    },
+    {
+      "id": "gcp-42",
+      "title": "GCP: Storage - الجزء 42",
+      "description": "تعلم Storage في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Storage في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Storage. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Storage في GCP\nprint('Hello from GCP - Storage!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-42-1",
+          "title": "تمرين أساسي: Storage",
+          "description": "قم بتطبيق ما تعلمته عن Storage في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Storage في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Storage",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Storage",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-42-2",
+          "title": "تمرين متوسط: Storage",
+          "description": "حل التمرين الثاني حول Storage في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Storage في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Storage",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Storage",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-42-3",
+          "title": "تمرين متقدم: Storage",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Storage.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Storage في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Storage'\nprint(my_function())",
+          "expected_output": "GCP - Storage",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Storage؟",
+        "options": [
+          "تطبيق Storage في GCP",
+          "تجاهل Storage في GCP",
+          "إزالة Storage من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Storage هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Storage"
+        }
+      ]
+    },
+    {
+      "id": "gcp-43",
+      "title": "GCP: Functions - الجزء 43",
+      "description": "تعلم Functions في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Functions في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Functions. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Functions في GCP\nprint('Hello from GCP - Functions!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-43-1",
+          "title": "تمرين أساسي: Functions",
+          "description": "قم بتطبيق ما تعلمته عن Functions في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Functions في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-43-2",
+          "title": "تمرين متوسط: Functions",
+          "description": "حل التمرين الثاني حول Functions في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Functions في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-43-3",
+          "title": "تمرين متقدم: Functions",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Functions.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Functions في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Functions'\nprint(my_function())",
+          "expected_output": "GCP - Functions",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Functions؟",
+        "options": [
+          "تطبيق Functions في GCP",
+          "تجاهل Functions في GCP",
+          "إزالة Functions من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Functions هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Functions"
+        }
+      ]
+    },
+    {
+      "id": "gcp-44",
+      "title": "GCP: Firestore - الجزء 44",
+      "description": "تعلم Firestore في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Firestore في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Firestore. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Firestore في GCP\nprint('Hello from GCP - Firestore!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-44-1",
+          "title": "تمرين أساسي: Firestore",
+          "description": "قم بتطبيق ما تعلمته عن Firestore في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Firestore في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Firestore",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Firestore",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-44-2",
+          "title": "تمرين متوسط: Firestore",
+          "description": "حل التمرين الثاني حول Firestore في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Firestore في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Firestore",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Firestore",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-44-3",
+          "title": "تمرين متقدم: Firestore",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Firestore.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Firestore في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Firestore'\nprint(my_function())",
+          "expected_output": "GCP - Firestore",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Firestore؟",
+        "options": [
+          "تطبيق Firestore في GCP",
+          "تجاهل Firestore في GCP",
+          "إزالة Firestore من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Firestore هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Firestore"
+        }
+      ]
+    },
+    {
+      "id": "gcp-45",
+      "title": "GCP: BigQuery - الجزء 45",
+      "description": "تعلم BigQuery في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس BigQuery في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن BigQuery. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ BigQuery في GCP\nprint('Hello from GCP - BigQuery!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-45-1",
+          "title": "تمرين أساسي: BigQuery",
+          "description": "قم بتطبيق ما تعلمته عن BigQuery في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن BigQuery في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن BigQuery",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن BigQuery",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-45-2",
+          "title": "تمرين متوسط: BigQuery",
+          "description": "حل التمرين الثاني حول BigQuery في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول BigQuery في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن BigQuery",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن BigQuery",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-45-3",
+          "title": "تمرين متقدم: BigQuery",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ BigQuery.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم BigQuery في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - BigQuery'\nprint(my_function())",
+          "expected_output": "GCP - BigQuery",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم BigQuery؟",
+        "options": [
+          "تطبيق BigQuery في GCP",
+          "تجاهل BigQuery في GCP",
+          "إزالة BigQuery من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم BigQuery هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن BigQuery"
+        }
+      ]
+    },
+    {
+      "id": "gcp-46",
+      "title": "GCP: CDN - الجزء 46",
+      "description": "تعلم CDN في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CDN في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CDN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CDN في GCP\nprint('Hello from GCP - CDN!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-46-1",
+          "title": "تمرين أساسي: CDN",
+          "description": "قم بتطبيق ما تعلمته عن CDN في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CDN في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-46-2",
+          "title": "تمرين متوسط: CDN",
+          "description": "حل التمرين الثاني حول CDN في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CDN في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-46-3",
+          "title": "تمرين متقدم: CDN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CDN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CDN في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - CDN'\nprint(my_function())",
+          "expected_output": "GCP - CDN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم CDN؟",
+        "options": [
+          "تطبيق CDN في GCP",
+          "تجاهل CDN في GCP",
+          "إزالة CDN من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CDN هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CDN"
+        }
+      ]
+    },
+    {
+      "id": "gcp-47",
+      "title": "GCP: DNS - الجزء 47",
+      "description": "تعلم DNS في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DNS في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DNS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DNS في GCP\nprint('Hello from GCP - DNS!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-47-1",
+          "title": "تمرين أساسي: DNS",
+          "description": "قم بتطبيق ما تعلمته عن DNS في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DNS في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-47-2",
+          "title": "تمرين متوسط: DNS",
+          "description": "حل التمرين الثاني حول DNS في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DNS في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-47-3",
+          "title": "تمرين متقدم: DNS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DNS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DNS في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - DNS'\nprint(my_function())",
+          "expected_output": "GCP - DNS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم DNS؟",
+        "options": [
+          "تطبيق DNS في GCP",
+          "تجاهل DNS في GCP",
+          "إزالة DNS من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DNS هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DNS"
+        }
+      ]
+    },
+    {
+      "id": "gcp-48",
+      "title": "GCP: Deployment - الجزء 48",
+      "description": "تعلم Deployment في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Deployment في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Deployment. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Deployment في GCP\nprint('Hello from GCP - Deployment!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-48-1",
+          "title": "تمرين أساسي: Deployment",
+          "description": "قم بتطبيق ما تعلمته عن Deployment في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Deployment في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Deployment",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Deployment",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-48-2",
+          "title": "تمرين متوسط: Deployment",
+          "description": "حل التمرين الثاني حول Deployment في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Deployment في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Deployment",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Deployment",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-48-3",
+          "title": "تمرين متقدم: Deployment",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Deployment.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Deployment في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Deployment'\nprint(my_function())",
+          "expected_output": "GCP - Deployment",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Deployment؟",
+        "options": [
+          "تطبيق Deployment في GCP",
+          "تجاهل Deployment في GCP",
+          "إزالة Deployment من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Deployment هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Deployment"
+        }
+      ]
+    },
+    {
+      "id": "gcp-49",
+      "title": "GCP: IAM - الجزء 49",
+      "description": "تعلم IAM في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IAM في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IAM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IAM في GCP\nprint('Hello from GCP - IAM!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-49-1",
+          "title": "تمرين أساسي: IAM",
+          "description": "قم بتطبيق ما تعلمته عن IAM في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IAM في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-49-2",
+          "title": "تمرين متوسط: IAM",
+          "description": "حل التمرين الثاني حول IAM في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IAM في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-49-3",
+          "title": "تمرين متقدم: IAM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IAM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IAM في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - IAM'\nprint(my_function())",
+          "expected_output": "GCP - IAM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم IAM؟",
+        "options": [
+          "تطبيق IAM في GCP",
+          "تجاهل IAM في GCP",
+          "إزالة IAM من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IAM هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IAM"
+        }
+      ]
+    },
+    {
+      "id": "gcp-50",
+      "title": "GCP: Monitoring - الجزء 50",
+      "description": "تعلم Monitoring في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Monitoring في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Monitoring. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Monitoring في GCP\nprint('Hello from GCP - Monitoring!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-50-1",
+          "title": "تمرين أساسي: Monitoring",
+          "description": "قم بتطبيق ما تعلمته عن Monitoring في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Monitoring في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Monitoring",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Monitoring",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-50-2",
+          "title": "تمرين متوسط: Monitoring",
+          "description": "حل التمرين الثاني حول Monitoring في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Monitoring في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitoring",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitoring",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-50-3",
+          "title": "تمرين متقدم: Monitoring",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Monitoring.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Monitoring في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Monitoring'\nprint(my_function())",
+          "expected_output": "GCP - Monitoring",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Monitoring؟",
+        "options": [
+          "تطبيق Monitoring في GCP",
+          "تجاهل Monitoring في GCP",
+          "إزالة Monitoring من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Monitoring هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Monitoring"
+        }
+      ]
+    },
+    {
+      "id": "gcp-51",
+      "title": "GCP: Compute - الجزء 51",
+      "description": "تعلم Compute في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Compute في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Compute. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Compute في GCP\nprint('Hello from GCP - Compute!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-51-1",
+          "title": "تمرين أساسي: Compute",
+          "description": "قم بتطبيق ما تعلمته عن Compute في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Compute في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Compute",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Compute",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-51-2",
+          "title": "تمرين متوسط: Compute",
+          "description": "حل التمرين الثاني حول Compute في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Compute في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Compute",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Compute",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-51-3",
+          "title": "تمرين متقدم: Compute",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Compute.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Compute في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Compute'\nprint(my_function())",
+          "expected_output": "GCP - Compute",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Compute؟",
+        "options": [
+          "تطبيق Compute في GCP",
+          "تجاهل Compute في GCP",
+          "إزالة Compute من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Compute هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Compute"
+        }
+      ]
+    },
+    {
+      "id": "gcp-52",
+      "title": "GCP: Storage - الجزء 52",
+      "description": "تعلم Storage في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Storage في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Storage. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Storage في GCP\nprint('Hello from GCP - Storage!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-52-1",
+          "title": "تمرين أساسي: Storage",
+          "description": "قم بتطبيق ما تعلمته عن Storage في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Storage في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Storage",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Storage",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-52-2",
+          "title": "تمرين متوسط: Storage",
+          "description": "حل التمرين الثاني حول Storage في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Storage في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Storage",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Storage",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-52-3",
+          "title": "تمرين متقدم: Storage",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Storage.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Storage في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Storage'\nprint(my_function())",
+          "expected_output": "GCP - Storage",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Storage؟",
+        "options": [
+          "تطبيق Storage في GCP",
+          "تجاهل Storage في GCP",
+          "إزالة Storage من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Storage هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Storage"
+        }
+      ]
+    },
+    {
+      "id": "gcp-53",
+      "title": "GCP: Functions - الجزء 53",
+      "description": "تعلم Functions في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Functions في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Functions. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Functions في GCP\nprint('Hello from GCP - Functions!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-53-1",
+          "title": "تمرين أساسي: Functions",
+          "description": "قم بتطبيق ما تعلمته عن Functions في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Functions في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-53-2",
+          "title": "تمرين متوسط: Functions",
+          "description": "حل التمرين الثاني حول Functions في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Functions في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-53-3",
+          "title": "تمرين متقدم: Functions",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Functions.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Functions في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Functions'\nprint(my_function())",
+          "expected_output": "GCP - Functions",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Functions؟",
+        "options": [
+          "تطبيق Functions في GCP",
+          "تجاهل Functions في GCP",
+          "إزالة Functions من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Functions هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Functions"
+        }
+      ]
+    },
+    {
+      "id": "gcp-54",
+      "title": "GCP: Firestore - الجزء 54",
+      "description": "تعلم Firestore في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Firestore في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Firestore. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Firestore في GCP\nprint('Hello from GCP - Firestore!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-54-1",
+          "title": "تمرين أساسي: Firestore",
+          "description": "قم بتطبيق ما تعلمته عن Firestore في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Firestore في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Firestore",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Firestore",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-54-2",
+          "title": "تمرين متوسط: Firestore",
+          "description": "حل التمرين الثاني حول Firestore في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Firestore في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Firestore",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Firestore",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-54-3",
+          "title": "تمرين متقدم: Firestore",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Firestore.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Firestore في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Firestore'\nprint(my_function())",
+          "expected_output": "GCP - Firestore",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Firestore؟",
+        "options": [
+          "تطبيق Firestore في GCP",
+          "تجاهل Firestore في GCP",
+          "إزالة Firestore من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Firestore هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Firestore"
+        }
+      ]
+    },
+    {
+      "id": "gcp-55",
+      "title": "GCP: BigQuery - الجزء 55",
+      "description": "تعلم BigQuery في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس BigQuery في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن BigQuery. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ BigQuery في GCP\nprint('Hello from GCP - BigQuery!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-55-1",
+          "title": "تمرين أساسي: BigQuery",
+          "description": "قم بتطبيق ما تعلمته عن BigQuery في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن BigQuery في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن BigQuery",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن BigQuery",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-55-2",
+          "title": "تمرين متوسط: BigQuery",
+          "description": "حل التمرين الثاني حول BigQuery في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول BigQuery في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن BigQuery",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن BigQuery",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-55-3",
+          "title": "تمرين متقدم: BigQuery",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ BigQuery.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم BigQuery في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - BigQuery'\nprint(my_function())",
+          "expected_output": "GCP - BigQuery",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم BigQuery؟",
+        "options": [
+          "تطبيق BigQuery في GCP",
+          "تجاهل BigQuery في GCP",
+          "إزالة BigQuery من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم BigQuery هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن BigQuery"
+        }
+      ]
+    },
+    {
+      "id": "gcp-56",
+      "title": "GCP: CDN - الجزء 56",
+      "description": "تعلم CDN في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CDN في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CDN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CDN في GCP\nprint('Hello from GCP - CDN!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-56-1",
+          "title": "تمرين أساسي: CDN",
+          "description": "قم بتطبيق ما تعلمته عن CDN في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CDN في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-56-2",
+          "title": "تمرين متوسط: CDN",
+          "description": "حل التمرين الثاني حول CDN في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CDN في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-56-3",
+          "title": "تمرين متقدم: CDN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CDN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CDN في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - CDN'\nprint(my_function())",
+          "expected_output": "GCP - CDN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم CDN؟",
+        "options": [
+          "تطبيق CDN في GCP",
+          "تجاهل CDN في GCP",
+          "إزالة CDN من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CDN هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CDN"
+        }
+      ]
+    },
+    {
+      "id": "gcp-57",
+      "title": "GCP: DNS - الجزء 57",
+      "description": "تعلم DNS في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DNS في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DNS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DNS في GCP\nprint('Hello from GCP - DNS!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-57-1",
+          "title": "تمرين أساسي: DNS",
+          "description": "قم بتطبيق ما تعلمته عن DNS في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DNS في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-57-2",
+          "title": "تمرين متوسط: DNS",
+          "description": "حل التمرين الثاني حول DNS في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DNS في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-57-3",
+          "title": "تمرين متقدم: DNS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DNS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DNS في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - DNS'\nprint(my_function())",
+          "expected_output": "GCP - DNS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم DNS؟",
+        "options": [
+          "تطبيق DNS في GCP",
+          "تجاهل DNS في GCP",
+          "إزالة DNS من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DNS هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DNS"
+        }
+      ]
+    },
+    {
+      "id": "gcp-58",
+      "title": "GCP: Deployment - الجزء 58",
+      "description": "تعلم Deployment في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Deployment في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Deployment. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Deployment في GCP\nprint('Hello from GCP - Deployment!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-58-1",
+          "title": "تمرين أساسي: Deployment",
+          "description": "قم بتطبيق ما تعلمته عن Deployment في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Deployment في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Deployment",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Deployment",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-58-2",
+          "title": "تمرين متوسط: Deployment",
+          "description": "حل التمرين الثاني حول Deployment في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Deployment في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Deployment",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Deployment",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-58-3",
+          "title": "تمرين متقدم: Deployment",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Deployment.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Deployment في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Deployment'\nprint(my_function())",
+          "expected_output": "GCP - Deployment",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Deployment؟",
+        "options": [
+          "تطبيق Deployment في GCP",
+          "تجاهل Deployment في GCP",
+          "إزالة Deployment من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Deployment هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Deployment"
+        }
+      ]
+    },
+    {
+      "id": "gcp-59",
+      "title": "GCP: IAM - الجزء 59",
+      "description": "تعلم IAM في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IAM في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IAM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IAM في GCP\nprint('Hello from GCP - IAM!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-59-1",
+          "title": "تمرين أساسي: IAM",
+          "description": "قم بتطبيق ما تعلمته عن IAM في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IAM في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-59-2",
+          "title": "تمرين متوسط: IAM",
+          "description": "حل التمرين الثاني حول IAM في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IAM في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-59-3",
+          "title": "تمرين متقدم: IAM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IAM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IAM في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - IAM'\nprint(my_function())",
+          "expected_output": "GCP - IAM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم IAM؟",
+        "options": [
+          "تطبيق IAM في GCP",
+          "تجاهل IAM في GCP",
+          "إزالة IAM من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IAM هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IAM"
+        }
+      ]
+    },
+    {
+      "id": "gcp-60",
+      "title": "GCP: Monitoring - الجزء 60",
+      "description": "تعلم Monitoring في GCP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Monitoring في GCP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Monitoring. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Monitoring في GCP\nprint('Hello from GCP - Monitoring!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-gcp-60-1",
+          "title": "تمرين أساسي: Monitoring",
+          "description": "قم بتطبيق ما تعلمته عن Monitoring في GCP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Monitoring في GCP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Monitoring",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Monitoring",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-gcp-60-2",
+          "title": "تمرين متوسط: Monitoring",
+          "description": "حل التمرين الثاني حول Monitoring في GCP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Monitoring في GCP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود GCP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitoring",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitoring",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-gcp-60-3",
+          "title": "تمرين متقدم: Monitoring",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Monitoring.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Monitoring في GCP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'GCP - Monitoring'\nprint(my_function())",
+          "expected_output": "GCP - Monitoring",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في GCP، أي من التالي يتعلق بمفهوم Monitoring؟",
+        "options": [
+          "تطبيق Monitoring في GCP",
+          "تجاهل Monitoring في GCP",
+          "إزالة Monitoring من GCP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Monitoring هو أحد المفاهيم الأساسية في GCP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Monitoring"
+        }
+      ]
+    }
+  ]
+}

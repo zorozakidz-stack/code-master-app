@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "devops-1",
+      "title": "DevOps: التكامل - الجزء 1",
+      "description": "تعلم التكامل في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التكامل في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التكامل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التكامل في DevOps\nprint('Hello from DevOps - التكامل!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-1-1",
+          "title": "تمرين أساسي: التكامل",
+          "description": "قم بتطبيق ما تعلمته عن التكامل في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التكامل في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التكامل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التكامل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-1-2",
+          "title": "تمرين متوسط: التكامل",
+          "description": "حل التمرين الثاني حول التكامل في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التكامل في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التكامل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التكامل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-1-3",
+          "title": "تمرين متقدم: التكامل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التكامل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التكامل في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - التكامل'\nprint(my_function())",
+          "expected_output": "DevOps - التكامل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم التكامل؟",
+        "options": [
+          "تطبيق التكامل في DevOps",
+          "تجاهل التكامل في DevOps",
+          "إزالة التكامل من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التكامل هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التكامل"
+        }
+      ]
+    },
+    {
+      "id": "devops-2",
+      "title": "DevOps: التسليم - الجزء 2",
+      "description": "تعلم التسليم في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التسليم في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التسليم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التسليم في DevOps\nprint('Hello from DevOps - التسليم!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-2-1",
+          "title": "تمرين أساسي: التسليم",
+          "description": "قم بتطبيق ما تعلمته عن التسليم في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التسليم في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التسليم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التسليم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-2-2",
+          "title": "تمرين متوسط: التسليم",
+          "description": "حل التمرين الثاني حول التسليم في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التسليم في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-2-3",
+          "title": "تمرين متقدم: التسليم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التسليم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التسليم في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - التسليم'\nprint(my_function())",
+          "expected_output": "DevOps - التسليم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم التسليم؟",
+        "options": [
+          "تطبيق التسليم في DevOps",
+          "تجاهل التسليم في DevOps",
+          "إزالة التسليم من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التسليم هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التسليم"
+        }
+      ]
+    },
+    {
+      "id": "devops-3",
+      "title": "DevOps: Docker - الجزء 3",
+      "description": "تعلم Docker في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Docker في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Docker. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Docker في DevOps\nprint('Hello from DevOps - Docker!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-3-1",
+          "title": "تمرين أساسي: Docker",
+          "description": "قم بتطبيق ما تعلمته عن Docker في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Docker في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Docker",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Docker",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-3-2",
+          "title": "تمرين متوسط: Docker",
+          "description": "حل التمرين الثاني حول Docker في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Docker في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Docker",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Docker",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-3-3",
+          "title": "تمرين متقدم: Docker",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Docker.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Docker في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Docker'\nprint(my_function())",
+          "expected_output": "DevOps - Docker",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Docker؟",
+        "options": [
+          "تطبيق Docker في DevOps",
+          "تجاهل Docker في DevOps",
+          "إزالة Docker من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Docker هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Docker"
+        }
+      ]
+    },
+    {
+      "id": "devops-4",
+      "title": "DevOps: Kubernetes - الجزء 4",
+      "description": "تعلم Kubernetes في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Kubernetes في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Kubernetes. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Kubernetes في DevOps\nprint('Hello from DevOps - Kubernetes!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-4-1",
+          "title": "تمرين أساسي: Kubernetes",
+          "description": "قم بتطبيق ما تعلمته عن Kubernetes في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Kubernetes في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Kubernetes",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Kubernetes",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-4-2",
+          "title": "تمرين متوسط: Kubernetes",
+          "description": "حل التمرين الثاني حول Kubernetes في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Kubernetes في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kubernetes",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kubernetes",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-4-3",
+          "title": "تمرين متقدم: Kubernetes",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Kubernetes.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Kubernetes في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Kubernetes'\nprint(my_function())",
+          "expected_output": "DevOps - Kubernetes",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Kubernetes؟",
+        "options": [
+          "تطبيق Kubernetes في DevOps",
+          "تجاهل Kubernetes في DevOps",
+          "إزالة Kubernetes من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Kubernetes هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Kubernetes"
+        }
+      ]
+    },
+    {
+      "id": "devops-5",
+      "title": "DevOps: Jenkins - الجزء 5",
+      "description": "تعلم Jenkins في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Jenkins في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Jenkins. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Jenkins في DevOps\nprint('Hello from DevOps - Jenkins!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-5-1",
+          "title": "تمرين أساسي: Jenkins",
+          "description": "قم بتطبيق ما تعلمته عن Jenkins في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Jenkins في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Jenkins",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Jenkins",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-5-2",
+          "title": "تمرين متوسط: Jenkins",
+          "description": "حل التمرين الثاني حول Jenkins في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Jenkins في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Jenkins",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Jenkins",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-5-3",
+          "title": "تمرين متقدم: Jenkins",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Jenkins.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Jenkins في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Jenkins'\nprint(my_function())",
+          "expected_output": "DevOps - Jenkins",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Jenkins؟",
+        "options": [
+          "تطبيق Jenkins في DevOps",
+          "تجاهل Jenkins في DevOps",
+          "إزالة Jenkins من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Jenkins هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Jenkins"
+        }
+      ]
+    },
+    {
+      "id": "devops-6",
+      "title": "DevOps: Git - الجزء 6",
+      "description": "تعلم Git في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Git في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Git. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Git في DevOps\nprint('Hello from DevOps - Git!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-6-1",
+          "title": "تمرين أساسي: Git",
+          "description": "قم بتطبيق ما تعلمته عن Git في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Git في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Git",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Git",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-6-2",
+          "title": "تمرين متوسط: Git",
+          "description": "حل التمرين الثاني حول Git في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Git في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Git",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Git",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-6-3",
+          "title": "تمرين متقدم: Git",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Git.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Git في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Git'\nprint(my_function())",
+          "expected_output": "DevOps - Git",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Git؟",
+        "options": [
+          "تطبيق Git في DevOps",
+          "تجاهل Git في DevOps",
+          "إزالة Git من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Git هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Git"
+        }
+      ]
+    },
+    {
+      "id": "devops-7",
+      "title": "DevOps: المراقبة - الجزء 7",
+      "description": "تعلم المراقبة في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في DevOps\nprint('Hello from DevOps - المراقبة!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-7-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-7-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-7-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - المراقبة'\nprint(my_function())",
+          "expected_output": "DevOps - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في DevOps",
+          "تجاهل المراقبة في DevOps",
+          "إزالة المراقبة من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    },
+    {
+      "id": "devops-8",
+      "title": "DevOps: السحابة - الجزء 8",
+      "description": "تعلم السحابة في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس السحابة في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن السحابة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ السحابة في DevOps\nprint('Hello from DevOps - السحابة!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-8-1",
+          "title": "تمرين أساسي: السحابة",
+          "description": "قم بتطبيق ما تعلمته عن السحابة في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن السحابة في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن السحابة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن السحابة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-8-2",
+          "title": "تمرين متوسط: السحابة",
+          "description": "حل التمرين الثاني حول السحابة في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول السحابة في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السحابة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السحابة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-8-3",
+          "title": "تمرين متقدم: السحابة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ السحابة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم السحابة في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - السحابة'\nprint(my_function())",
+          "expected_output": "DevOps - السحابة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم السحابة؟",
+        "options": [
+          "تطبيق السحابة في DevOps",
+          "تجاهل السحابة في DevOps",
+          "إزالة السحابة من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم السحابة هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن السحابة"
+        }
+      ]
+    },
+    {
+      "id": "devops-9",
+      "title": "DevOps: IaC - الجزء 9",
+      "description": "تعلم IaC في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IaC في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IaC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IaC في DevOps\nprint('Hello from DevOps - IaC!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-9-1",
+          "title": "تمرين أساسي: IaC",
+          "description": "قم بتطبيق ما تعلمته عن IaC في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IaC في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IaC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IaC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-9-2",
+          "title": "تمرين متوسط: IaC",
+          "description": "حل التمرين الثاني حول IaC في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IaC في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IaC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IaC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-9-3",
+          "title": "تمرين متقدم: IaC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IaC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IaC في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - IaC'\nprint(my_function())",
+          "expected_output": "DevOps - IaC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم IaC؟",
+        "options": [
+          "تطبيق IaC في DevOps",
+          "تجاهل IaC في DevOps",
+          "إزالة IaC من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IaC هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IaC"
+        }
+      ]
+    },
+    {
+      "id": "devops-10",
+      "title": "DevOps: الأمان - الجزء 10",
+      "description": "تعلم الأمان في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في DevOps\nprint('Hello from DevOps - الأمان!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-10-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-10-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-10-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - الأمان'\nprint(my_function())",
+          "expected_output": "DevOps - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في DevOps",
+          "تجاهل الأمان في DevOps",
+          "إزالة الأمان من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "devops-11",
+      "title": "DevOps: التكامل - الجزء 11",
+      "description": "تعلم التكامل في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التكامل في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التكامل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التكامل في DevOps\nprint('Hello from DevOps - التكامل!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-11-1",
+          "title": "تمرين أساسي: التكامل",
+          "description": "قم بتطبيق ما تعلمته عن التكامل في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التكامل في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التكامل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التكامل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-11-2",
+          "title": "تمرين متوسط: التكامل",
+          "description": "حل التمرين الثاني حول التكامل في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التكامل في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التكامل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التكامل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-11-3",
+          "title": "تمرين متقدم: التكامل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التكامل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التكامل في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - التكامل'\nprint(my_function())",
+          "expected_output": "DevOps - التكامل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم التكامل؟",
+        "options": [
+          "تطبيق التكامل في DevOps",
+          "تجاهل التكامل في DevOps",
+          "إزالة التكامل من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التكامل هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التكامل"
+        }
+      ]
+    },
+    {
+      "id": "devops-12",
+      "title": "DevOps: التسليم - الجزء 12",
+      "description": "تعلم التسليم في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التسليم في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التسليم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التسليم في DevOps\nprint('Hello from DevOps - التسليم!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-12-1",
+          "title": "تمرين أساسي: التسليم",
+          "description": "قم بتطبيق ما تعلمته عن التسليم في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التسليم في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التسليم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التسليم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-12-2",
+          "title": "تمرين متوسط: التسليم",
+          "description": "حل التمرين الثاني حول التسليم في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التسليم في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-12-3",
+          "title": "تمرين متقدم: التسليم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التسليم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التسليم في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - التسليم'\nprint(my_function())",
+          "expected_output": "DevOps - التسليم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم التسليم؟",
+        "options": [
+          "تطبيق التسليم في DevOps",
+          "تجاهل التسليم في DevOps",
+          "إزالة التسليم من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التسليم هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التسليم"
+        }
+      ]
+    },
+    {
+      "id": "devops-13",
+      "title": "DevOps: Docker - الجزء 13",
+      "description": "تعلم Docker في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Docker في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Docker. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Docker في DevOps\nprint('Hello from DevOps - Docker!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-13-1",
+          "title": "تمرين أساسي: Docker",
+          "description": "قم بتطبيق ما تعلمته عن Docker في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Docker في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Docker",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Docker",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-13-2",
+          "title": "تمرين متوسط: Docker",
+          "description": "حل التمرين الثاني حول Docker في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Docker في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Docker",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Docker",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-13-3",
+          "title": "تمرين متقدم: Docker",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Docker.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Docker في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Docker'\nprint(my_function())",
+          "expected_output": "DevOps - Docker",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Docker؟",
+        "options": [
+          "تطبيق Docker في DevOps",
+          "تجاهل Docker في DevOps",
+          "إزالة Docker من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Docker هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Docker"
+        }
+      ]
+    },
+    {
+      "id": "devops-14",
+      "title": "DevOps: Kubernetes - الجزء 14",
+      "description": "تعلم Kubernetes في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Kubernetes في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Kubernetes. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Kubernetes في DevOps\nprint('Hello from DevOps - Kubernetes!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-14-1",
+          "title": "تمرين أساسي: Kubernetes",
+          "description": "قم بتطبيق ما تعلمته عن Kubernetes في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Kubernetes في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Kubernetes",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Kubernetes",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-14-2",
+          "title": "تمرين متوسط: Kubernetes",
+          "description": "حل التمرين الثاني حول Kubernetes في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Kubernetes في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kubernetes",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kubernetes",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-14-3",
+          "title": "تمرين متقدم: Kubernetes",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Kubernetes.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Kubernetes في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Kubernetes'\nprint(my_function())",
+          "expected_output": "DevOps - Kubernetes",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Kubernetes؟",
+        "options": [
+          "تطبيق Kubernetes في DevOps",
+          "تجاهل Kubernetes في DevOps",
+          "إزالة Kubernetes من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Kubernetes هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Kubernetes"
+        }
+      ]
+    },
+    {
+      "id": "devops-15",
+      "title": "DevOps: Jenkins - الجزء 15",
+      "description": "تعلم Jenkins في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Jenkins في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Jenkins. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Jenkins في DevOps\nprint('Hello from DevOps - Jenkins!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-15-1",
+          "title": "تمرين أساسي: Jenkins",
+          "description": "قم بتطبيق ما تعلمته عن Jenkins في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Jenkins في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Jenkins",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Jenkins",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-15-2",
+          "title": "تمرين متوسط: Jenkins",
+          "description": "حل التمرين الثاني حول Jenkins في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Jenkins في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Jenkins",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Jenkins",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-15-3",
+          "title": "تمرين متقدم: Jenkins",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Jenkins.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Jenkins في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Jenkins'\nprint(my_function())",
+          "expected_output": "DevOps - Jenkins",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Jenkins؟",
+        "options": [
+          "تطبيق Jenkins في DevOps",
+          "تجاهل Jenkins في DevOps",
+          "إزالة Jenkins من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Jenkins هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Jenkins"
+        }
+      ]
+    },
+    {
+      "id": "devops-16",
+      "title": "DevOps: Git - الجزء 16",
+      "description": "تعلم Git في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Git في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Git. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Git في DevOps\nprint('Hello from DevOps - Git!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-16-1",
+          "title": "تمرين أساسي: Git",
+          "description": "قم بتطبيق ما تعلمته عن Git في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Git في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Git",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Git",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-16-2",
+          "title": "تمرين متوسط: Git",
+          "description": "حل التمرين الثاني حول Git في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Git في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Git",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Git",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-16-3",
+          "title": "تمرين متقدم: Git",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Git.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Git في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Git'\nprint(my_function())",
+          "expected_output": "DevOps - Git",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Git؟",
+        "options": [
+          "تطبيق Git في DevOps",
+          "تجاهل Git في DevOps",
+          "إزالة Git من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Git هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Git"
+        }
+      ]
+    },
+    {
+      "id": "devops-17",
+      "title": "DevOps: المراقبة - الجزء 17",
+      "description": "تعلم المراقبة في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في DevOps\nprint('Hello from DevOps - المراقبة!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-17-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-17-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-17-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - المراقبة'\nprint(my_function())",
+          "expected_output": "DevOps - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في DevOps",
+          "تجاهل المراقبة في DevOps",
+          "إزالة المراقبة من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    },
+    {
+      "id": "devops-18",
+      "title": "DevOps: السحابة - الجزء 18",
+      "description": "تعلم السحابة في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس السحابة في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن السحابة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ السحابة في DevOps\nprint('Hello from DevOps - السحابة!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-18-1",
+          "title": "تمرين أساسي: السحابة",
+          "description": "قم بتطبيق ما تعلمته عن السحابة في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن السحابة في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن السحابة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن السحابة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-18-2",
+          "title": "تمرين متوسط: السحابة",
+          "description": "حل التمرين الثاني حول السحابة في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول السحابة في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السحابة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السحابة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-18-3",
+          "title": "تمرين متقدم: السحابة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ السحابة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم السحابة في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - السحابة'\nprint(my_function())",
+          "expected_output": "DevOps - السحابة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم السحابة؟",
+        "options": [
+          "تطبيق السحابة في DevOps",
+          "تجاهل السحابة في DevOps",
+          "إزالة السحابة من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم السحابة هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن السحابة"
+        }
+      ]
+    },
+    {
+      "id": "devops-19",
+      "title": "DevOps: IaC - الجزء 19",
+      "description": "تعلم IaC في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IaC في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IaC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IaC في DevOps\nprint('Hello from DevOps - IaC!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-19-1",
+          "title": "تمرين أساسي: IaC",
+          "description": "قم بتطبيق ما تعلمته عن IaC في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IaC في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IaC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IaC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-19-2",
+          "title": "تمرين متوسط: IaC",
+          "description": "حل التمرين الثاني حول IaC في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IaC في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IaC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IaC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-19-3",
+          "title": "تمرين متقدم: IaC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IaC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IaC في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - IaC'\nprint(my_function())",
+          "expected_output": "DevOps - IaC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم IaC؟",
+        "options": [
+          "تطبيق IaC في DevOps",
+          "تجاهل IaC في DevOps",
+          "إزالة IaC من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IaC هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IaC"
+        }
+      ]
+    },
+    {
+      "id": "devops-20",
+      "title": "DevOps: الأمان - الجزء 20",
+      "description": "تعلم الأمان في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في DevOps\nprint('Hello from DevOps - الأمان!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-20-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-20-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-20-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - الأمان'\nprint(my_function())",
+          "expected_output": "DevOps - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في DevOps",
+          "تجاهل الأمان في DevOps",
+          "إزالة الأمان من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "devops-21",
+      "title": "DevOps: التكامل - الجزء 21",
+      "description": "تعلم التكامل في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التكامل في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التكامل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التكامل في DevOps\nprint('Hello from DevOps - التكامل!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-21-1",
+          "title": "تمرين أساسي: التكامل",
+          "description": "قم بتطبيق ما تعلمته عن التكامل في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التكامل في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التكامل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التكامل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-21-2",
+          "title": "تمرين متوسط: التكامل",
+          "description": "حل التمرين الثاني حول التكامل في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التكامل في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التكامل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التكامل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-21-3",
+          "title": "تمرين متقدم: التكامل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التكامل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التكامل في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - التكامل'\nprint(my_function())",
+          "expected_output": "DevOps - التكامل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم التكامل؟",
+        "options": [
+          "تطبيق التكامل في DevOps",
+          "تجاهل التكامل في DevOps",
+          "إزالة التكامل من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التكامل هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التكامل"
+        }
+      ]
+    },
+    {
+      "id": "devops-22",
+      "title": "DevOps: التسليم - الجزء 22",
+      "description": "تعلم التسليم في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التسليم في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التسليم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التسليم في DevOps\nprint('Hello from DevOps - التسليم!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-22-1",
+          "title": "تمرين أساسي: التسليم",
+          "description": "قم بتطبيق ما تعلمته عن التسليم في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التسليم في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التسليم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التسليم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-22-2",
+          "title": "تمرين متوسط: التسليم",
+          "description": "حل التمرين الثاني حول التسليم في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التسليم في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-22-3",
+          "title": "تمرين متقدم: التسليم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التسليم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التسليم في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - التسليم'\nprint(my_function())",
+          "expected_output": "DevOps - التسليم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم التسليم؟",
+        "options": [
+          "تطبيق التسليم في DevOps",
+          "تجاهل التسليم في DevOps",
+          "إزالة التسليم من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التسليم هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التسليم"
+        }
+      ]
+    },
+    {
+      "id": "devops-23",
+      "title": "DevOps: Docker - الجزء 23",
+      "description": "تعلم Docker في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Docker في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Docker. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Docker في DevOps\nprint('Hello from DevOps - Docker!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-23-1",
+          "title": "تمرين أساسي: Docker",
+          "description": "قم بتطبيق ما تعلمته عن Docker في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Docker في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Docker",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Docker",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-23-2",
+          "title": "تمرين متوسط: Docker",
+          "description": "حل التمرين الثاني حول Docker في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Docker في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Docker",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Docker",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-23-3",
+          "title": "تمرين متقدم: Docker",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Docker.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Docker في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Docker'\nprint(my_function())",
+          "expected_output": "DevOps - Docker",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Docker؟",
+        "options": [
+          "تطبيق Docker في DevOps",
+          "تجاهل Docker في DevOps",
+          "إزالة Docker من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Docker هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Docker"
+        }
+      ]
+    },
+    {
+      "id": "devops-24",
+      "title": "DevOps: Kubernetes - الجزء 24",
+      "description": "تعلم Kubernetes في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Kubernetes في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Kubernetes. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Kubernetes في DevOps\nprint('Hello from DevOps - Kubernetes!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-24-1",
+          "title": "تمرين أساسي: Kubernetes",
+          "description": "قم بتطبيق ما تعلمته عن Kubernetes في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Kubernetes في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Kubernetes",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Kubernetes",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-24-2",
+          "title": "تمرين متوسط: Kubernetes",
+          "description": "حل التمرين الثاني حول Kubernetes في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Kubernetes في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kubernetes",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kubernetes",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-24-3",
+          "title": "تمرين متقدم: Kubernetes",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Kubernetes.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Kubernetes في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Kubernetes'\nprint(my_function())",
+          "expected_output": "DevOps - Kubernetes",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Kubernetes؟",
+        "options": [
+          "تطبيق Kubernetes في DevOps",
+          "تجاهل Kubernetes في DevOps",
+          "إزالة Kubernetes من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Kubernetes هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Kubernetes"
+        }
+      ]
+    },
+    {
+      "id": "devops-25",
+      "title": "DevOps: Jenkins - الجزء 25",
+      "description": "تعلم Jenkins في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Jenkins في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Jenkins. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Jenkins في DevOps\nprint('Hello from DevOps - Jenkins!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-25-1",
+          "title": "تمرين أساسي: Jenkins",
+          "description": "قم بتطبيق ما تعلمته عن Jenkins في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Jenkins في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Jenkins",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Jenkins",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-25-2",
+          "title": "تمرين متوسط: Jenkins",
+          "description": "حل التمرين الثاني حول Jenkins في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Jenkins في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Jenkins",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Jenkins",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-25-3",
+          "title": "تمرين متقدم: Jenkins",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Jenkins.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Jenkins في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Jenkins'\nprint(my_function())",
+          "expected_output": "DevOps - Jenkins",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Jenkins؟",
+        "options": [
+          "تطبيق Jenkins في DevOps",
+          "تجاهل Jenkins في DevOps",
+          "إزالة Jenkins من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Jenkins هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Jenkins"
+        }
+      ]
+    },
+    {
+      "id": "devops-26",
+      "title": "DevOps: Git - الجزء 26",
+      "description": "تعلم Git في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Git في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Git. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Git في DevOps\nprint('Hello from DevOps - Git!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-26-1",
+          "title": "تمرين أساسي: Git",
+          "description": "قم بتطبيق ما تعلمته عن Git في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Git في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Git",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Git",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-26-2",
+          "title": "تمرين متوسط: Git",
+          "description": "حل التمرين الثاني حول Git في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Git في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Git",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Git",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-26-3",
+          "title": "تمرين متقدم: Git",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Git.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Git في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Git'\nprint(my_function())",
+          "expected_output": "DevOps - Git",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Git؟",
+        "options": [
+          "تطبيق Git في DevOps",
+          "تجاهل Git في DevOps",
+          "إزالة Git من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Git هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Git"
+        }
+      ]
+    },
+    {
+      "id": "devops-27",
+      "title": "DevOps: المراقبة - الجزء 27",
+      "description": "تعلم المراقبة في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في DevOps\nprint('Hello from DevOps - المراقبة!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-27-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-27-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-27-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - المراقبة'\nprint(my_function())",
+          "expected_output": "DevOps - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في DevOps",
+          "تجاهل المراقبة في DevOps",
+          "إزالة المراقبة من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    },
+    {
+      "id": "devops-28",
+      "title": "DevOps: السحابة - الجزء 28",
+      "description": "تعلم السحابة في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس السحابة في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن السحابة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ السحابة في DevOps\nprint('Hello from DevOps - السحابة!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-28-1",
+          "title": "تمرين أساسي: السحابة",
+          "description": "قم بتطبيق ما تعلمته عن السحابة في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن السحابة في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن السحابة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن السحابة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-28-2",
+          "title": "تمرين متوسط: السحابة",
+          "description": "حل التمرين الثاني حول السحابة في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول السحابة في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السحابة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السحابة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-28-3",
+          "title": "تمرين متقدم: السحابة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ السحابة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم السحابة في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - السحابة'\nprint(my_function())",
+          "expected_output": "DevOps - السحابة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم السحابة؟",
+        "options": [
+          "تطبيق السحابة في DevOps",
+          "تجاهل السحابة في DevOps",
+          "إزالة السحابة من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم السحابة هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن السحابة"
+        }
+      ]
+    },
+    {
+      "id": "devops-29",
+      "title": "DevOps: IaC - الجزء 29",
+      "description": "تعلم IaC في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IaC في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IaC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IaC في DevOps\nprint('Hello from DevOps - IaC!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-29-1",
+          "title": "تمرين أساسي: IaC",
+          "description": "قم بتطبيق ما تعلمته عن IaC في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IaC في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IaC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IaC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-29-2",
+          "title": "تمرين متوسط: IaC",
+          "description": "حل التمرين الثاني حول IaC في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IaC في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IaC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IaC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-29-3",
+          "title": "تمرين متقدم: IaC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IaC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IaC في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - IaC'\nprint(my_function())",
+          "expected_output": "DevOps - IaC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم IaC؟",
+        "options": [
+          "تطبيق IaC في DevOps",
+          "تجاهل IaC في DevOps",
+          "إزالة IaC من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IaC هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IaC"
+        }
+      ]
+    },
+    {
+      "id": "devops-30",
+      "title": "DevOps: الأمان - الجزء 30",
+      "description": "تعلم الأمان في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في DevOps\nprint('Hello from DevOps - الأمان!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-30-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-30-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-30-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - الأمان'\nprint(my_function())",
+          "expected_output": "DevOps - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في DevOps",
+          "تجاهل الأمان في DevOps",
+          "إزالة الأمان من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "devops-31",
+      "title": "DevOps: التكامل - الجزء 31",
+      "description": "تعلم التكامل في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التكامل في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التكامل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التكامل في DevOps\nprint('Hello from DevOps - التكامل!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-31-1",
+          "title": "تمرين أساسي: التكامل",
+          "description": "قم بتطبيق ما تعلمته عن التكامل في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التكامل في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التكامل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التكامل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-31-2",
+          "title": "تمرين متوسط: التكامل",
+          "description": "حل التمرين الثاني حول التكامل في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التكامل في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التكامل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التكامل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-31-3",
+          "title": "تمرين متقدم: التكامل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التكامل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التكامل في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - التكامل'\nprint(my_function())",
+          "expected_output": "DevOps - التكامل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم التكامل؟",
+        "options": [
+          "تطبيق التكامل في DevOps",
+          "تجاهل التكامل في DevOps",
+          "إزالة التكامل من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التكامل هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التكامل"
+        }
+      ]
+    },
+    {
+      "id": "devops-32",
+      "title": "DevOps: التسليم - الجزء 32",
+      "description": "تعلم التسليم في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التسليم في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التسليم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التسليم في DevOps\nprint('Hello from DevOps - التسليم!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-32-1",
+          "title": "تمرين أساسي: التسليم",
+          "description": "قم بتطبيق ما تعلمته عن التسليم في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التسليم في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التسليم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التسليم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-32-2",
+          "title": "تمرين متوسط: التسليم",
+          "description": "حل التمرين الثاني حول التسليم في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التسليم في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-32-3",
+          "title": "تمرين متقدم: التسليم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التسليم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التسليم في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - التسليم'\nprint(my_function())",
+          "expected_output": "DevOps - التسليم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم التسليم؟",
+        "options": [
+          "تطبيق التسليم في DevOps",
+          "تجاهل التسليم في DevOps",
+          "إزالة التسليم من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التسليم هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التسليم"
+        }
+      ]
+    },
+    {
+      "id": "devops-33",
+      "title": "DevOps: Docker - الجزء 33",
+      "description": "تعلم Docker في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Docker في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Docker. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Docker في DevOps\nprint('Hello from DevOps - Docker!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-33-1",
+          "title": "تمرين أساسي: Docker",
+          "description": "قم بتطبيق ما تعلمته عن Docker في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Docker في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Docker",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Docker",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-33-2",
+          "title": "تمرين متوسط: Docker",
+          "description": "حل التمرين الثاني حول Docker في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Docker في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Docker",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Docker",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-33-3",
+          "title": "تمرين متقدم: Docker",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Docker.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Docker في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Docker'\nprint(my_function())",
+          "expected_output": "DevOps - Docker",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Docker؟",
+        "options": [
+          "تطبيق Docker في DevOps",
+          "تجاهل Docker في DevOps",
+          "إزالة Docker من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Docker هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Docker"
+        }
+      ]
+    },
+    {
+      "id": "devops-34",
+      "title": "DevOps: Kubernetes - الجزء 34",
+      "description": "تعلم Kubernetes في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Kubernetes في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Kubernetes. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Kubernetes في DevOps\nprint('Hello from DevOps - Kubernetes!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-34-1",
+          "title": "تمرين أساسي: Kubernetes",
+          "description": "قم بتطبيق ما تعلمته عن Kubernetes في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Kubernetes في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Kubernetes",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Kubernetes",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-34-2",
+          "title": "تمرين متوسط: Kubernetes",
+          "description": "حل التمرين الثاني حول Kubernetes في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Kubernetes في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kubernetes",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kubernetes",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-34-3",
+          "title": "تمرين متقدم: Kubernetes",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Kubernetes.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Kubernetes في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Kubernetes'\nprint(my_function())",
+          "expected_output": "DevOps - Kubernetes",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Kubernetes؟",
+        "options": [
+          "تطبيق Kubernetes في DevOps",
+          "تجاهل Kubernetes في DevOps",
+          "إزالة Kubernetes من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Kubernetes هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Kubernetes"
+        }
+      ]
+    },
+    {
+      "id": "devops-35",
+      "title": "DevOps: Jenkins - الجزء 35",
+      "description": "تعلم Jenkins في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Jenkins في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Jenkins. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Jenkins في DevOps\nprint('Hello from DevOps - Jenkins!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-35-1",
+          "title": "تمرين أساسي: Jenkins",
+          "description": "قم بتطبيق ما تعلمته عن Jenkins في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Jenkins في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Jenkins",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Jenkins",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-35-2",
+          "title": "تمرين متوسط: Jenkins",
+          "description": "حل التمرين الثاني حول Jenkins في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Jenkins في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Jenkins",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Jenkins",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-35-3",
+          "title": "تمرين متقدم: Jenkins",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Jenkins.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Jenkins في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Jenkins'\nprint(my_function())",
+          "expected_output": "DevOps - Jenkins",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Jenkins؟",
+        "options": [
+          "تطبيق Jenkins في DevOps",
+          "تجاهل Jenkins في DevOps",
+          "إزالة Jenkins من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Jenkins هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Jenkins"
+        }
+      ]
+    },
+    {
+      "id": "devops-36",
+      "title": "DevOps: Git - الجزء 36",
+      "description": "تعلم Git في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Git في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Git. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Git في DevOps\nprint('Hello from DevOps - Git!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-36-1",
+          "title": "تمرين أساسي: Git",
+          "description": "قم بتطبيق ما تعلمته عن Git في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Git في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Git",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Git",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-36-2",
+          "title": "تمرين متوسط: Git",
+          "description": "حل التمرين الثاني حول Git في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Git في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Git",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Git",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-36-3",
+          "title": "تمرين متقدم: Git",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Git.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Git في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Git'\nprint(my_function())",
+          "expected_output": "DevOps - Git",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Git؟",
+        "options": [
+          "تطبيق Git في DevOps",
+          "تجاهل Git في DevOps",
+          "إزالة Git من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Git هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Git"
+        }
+      ]
+    },
+    {
+      "id": "devops-37",
+      "title": "DevOps: المراقبة - الجزء 37",
+      "description": "تعلم المراقبة في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في DevOps\nprint('Hello from DevOps - المراقبة!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-37-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-37-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-37-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - المراقبة'\nprint(my_function())",
+          "expected_output": "DevOps - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في DevOps",
+          "تجاهل المراقبة في DevOps",
+          "إزالة المراقبة من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    },
+    {
+      "id": "devops-38",
+      "title": "DevOps: السحابة - الجزء 38",
+      "description": "تعلم السحابة في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس السحابة في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن السحابة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ السحابة في DevOps\nprint('Hello from DevOps - السحابة!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-38-1",
+          "title": "تمرين أساسي: السحابة",
+          "description": "قم بتطبيق ما تعلمته عن السحابة في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن السحابة في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن السحابة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن السحابة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-38-2",
+          "title": "تمرين متوسط: السحابة",
+          "description": "حل التمرين الثاني حول السحابة في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول السحابة في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السحابة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السحابة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-38-3",
+          "title": "تمرين متقدم: السحابة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ السحابة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم السحابة في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - السحابة'\nprint(my_function())",
+          "expected_output": "DevOps - السحابة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم السحابة؟",
+        "options": [
+          "تطبيق السحابة في DevOps",
+          "تجاهل السحابة في DevOps",
+          "إزالة السحابة من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم السحابة هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن السحابة"
+        }
+      ]
+    },
+    {
+      "id": "devops-39",
+      "title": "DevOps: IaC - الجزء 39",
+      "description": "تعلم IaC في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IaC في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IaC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IaC في DevOps\nprint('Hello from DevOps - IaC!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-39-1",
+          "title": "تمرين أساسي: IaC",
+          "description": "قم بتطبيق ما تعلمته عن IaC في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IaC في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IaC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IaC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-39-2",
+          "title": "تمرين متوسط: IaC",
+          "description": "حل التمرين الثاني حول IaC في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IaC في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IaC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IaC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-39-3",
+          "title": "تمرين متقدم: IaC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IaC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IaC في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - IaC'\nprint(my_function())",
+          "expected_output": "DevOps - IaC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم IaC؟",
+        "options": [
+          "تطبيق IaC في DevOps",
+          "تجاهل IaC في DevOps",
+          "إزالة IaC من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IaC هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IaC"
+        }
+      ]
+    },
+    {
+      "id": "devops-40",
+      "title": "DevOps: الأمان - الجزء 40",
+      "description": "تعلم الأمان في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في DevOps\nprint('Hello from DevOps - الأمان!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-40-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-40-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-40-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - الأمان'\nprint(my_function())",
+          "expected_output": "DevOps - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في DevOps",
+          "تجاهل الأمان في DevOps",
+          "إزالة الأمان من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "devops-41",
+      "title": "DevOps: التكامل - الجزء 41",
+      "description": "تعلم التكامل في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التكامل في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التكامل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التكامل في DevOps\nprint('Hello from DevOps - التكامل!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-41-1",
+          "title": "تمرين أساسي: التكامل",
+          "description": "قم بتطبيق ما تعلمته عن التكامل في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التكامل في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التكامل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التكامل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-41-2",
+          "title": "تمرين متوسط: التكامل",
+          "description": "حل التمرين الثاني حول التكامل في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التكامل في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التكامل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التكامل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-41-3",
+          "title": "تمرين متقدم: التكامل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التكامل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التكامل في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - التكامل'\nprint(my_function())",
+          "expected_output": "DevOps - التكامل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم التكامل؟",
+        "options": [
+          "تطبيق التكامل في DevOps",
+          "تجاهل التكامل في DevOps",
+          "إزالة التكامل من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التكامل هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التكامل"
+        }
+      ]
+    },
+    {
+      "id": "devops-42",
+      "title": "DevOps: التسليم - الجزء 42",
+      "description": "تعلم التسليم في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التسليم في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التسليم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التسليم في DevOps\nprint('Hello from DevOps - التسليم!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-42-1",
+          "title": "تمرين أساسي: التسليم",
+          "description": "قم بتطبيق ما تعلمته عن التسليم في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التسليم في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التسليم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التسليم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-42-2",
+          "title": "تمرين متوسط: التسليم",
+          "description": "حل التمرين الثاني حول التسليم في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التسليم في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-42-3",
+          "title": "تمرين متقدم: التسليم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التسليم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التسليم في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - التسليم'\nprint(my_function())",
+          "expected_output": "DevOps - التسليم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم التسليم؟",
+        "options": [
+          "تطبيق التسليم في DevOps",
+          "تجاهل التسليم في DevOps",
+          "إزالة التسليم من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التسليم هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التسليم"
+        }
+      ]
+    },
+    {
+      "id": "devops-43",
+      "title": "DevOps: Docker - الجزء 43",
+      "description": "تعلم Docker في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Docker في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Docker. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Docker في DevOps\nprint('Hello from DevOps - Docker!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-43-1",
+          "title": "تمرين أساسي: Docker",
+          "description": "قم بتطبيق ما تعلمته عن Docker في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Docker في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Docker",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Docker",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-43-2",
+          "title": "تمرين متوسط: Docker",
+          "description": "حل التمرين الثاني حول Docker في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Docker في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Docker",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Docker",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-43-3",
+          "title": "تمرين متقدم: Docker",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Docker.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Docker في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Docker'\nprint(my_function())",
+          "expected_output": "DevOps - Docker",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Docker؟",
+        "options": [
+          "تطبيق Docker في DevOps",
+          "تجاهل Docker في DevOps",
+          "إزالة Docker من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Docker هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Docker"
+        }
+      ]
+    },
+    {
+      "id": "devops-44",
+      "title": "DevOps: Kubernetes - الجزء 44",
+      "description": "تعلم Kubernetes في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Kubernetes في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Kubernetes. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Kubernetes في DevOps\nprint('Hello from DevOps - Kubernetes!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-44-1",
+          "title": "تمرين أساسي: Kubernetes",
+          "description": "قم بتطبيق ما تعلمته عن Kubernetes في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Kubernetes في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Kubernetes",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Kubernetes",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-44-2",
+          "title": "تمرين متوسط: Kubernetes",
+          "description": "حل التمرين الثاني حول Kubernetes في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Kubernetes في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kubernetes",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kubernetes",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-44-3",
+          "title": "تمرين متقدم: Kubernetes",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Kubernetes.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Kubernetes في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Kubernetes'\nprint(my_function())",
+          "expected_output": "DevOps - Kubernetes",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Kubernetes؟",
+        "options": [
+          "تطبيق Kubernetes في DevOps",
+          "تجاهل Kubernetes في DevOps",
+          "إزالة Kubernetes من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Kubernetes هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Kubernetes"
+        }
+      ]
+    },
+    {
+      "id": "devops-45",
+      "title": "DevOps: Jenkins - الجزء 45",
+      "description": "تعلم Jenkins في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Jenkins في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Jenkins. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Jenkins في DevOps\nprint('Hello from DevOps - Jenkins!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-45-1",
+          "title": "تمرين أساسي: Jenkins",
+          "description": "قم بتطبيق ما تعلمته عن Jenkins في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Jenkins في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Jenkins",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Jenkins",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-45-2",
+          "title": "تمرين متوسط: Jenkins",
+          "description": "حل التمرين الثاني حول Jenkins في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Jenkins في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Jenkins",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Jenkins",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-45-3",
+          "title": "تمرين متقدم: Jenkins",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Jenkins.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Jenkins في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Jenkins'\nprint(my_function())",
+          "expected_output": "DevOps - Jenkins",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Jenkins؟",
+        "options": [
+          "تطبيق Jenkins في DevOps",
+          "تجاهل Jenkins في DevOps",
+          "إزالة Jenkins من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Jenkins هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Jenkins"
+        }
+      ]
+    },
+    {
+      "id": "devops-46",
+      "title": "DevOps: Git - الجزء 46",
+      "description": "تعلم Git في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Git في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Git. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Git في DevOps\nprint('Hello from DevOps - Git!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-46-1",
+          "title": "تمرين أساسي: Git",
+          "description": "قم بتطبيق ما تعلمته عن Git في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Git في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Git",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Git",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-46-2",
+          "title": "تمرين متوسط: Git",
+          "description": "حل التمرين الثاني حول Git في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Git في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Git",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Git",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-46-3",
+          "title": "تمرين متقدم: Git",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Git.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Git في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Git'\nprint(my_function())",
+          "expected_output": "DevOps - Git",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Git؟",
+        "options": [
+          "تطبيق Git في DevOps",
+          "تجاهل Git في DevOps",
+          "إزالة Git من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Git هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Git"
+        }
+      ]
+    },
+    {
+      "id": "devops-47",
+      "title": "DevOps: المراقبة - الجزء 47",
+      "description": "تعلم المراقبة في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في DevOps\nprint('Hello from DevOps - المراقبة!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-47-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-47-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-47-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - المراقبة'\nprint(my_function())",
+          "expected_output": "DevOps - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في DevOps",
+          "تجاهل المراقبة في DevOps",
+          "إزالة المراقبة من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    },
+    {
+      "id": "devops-48",
+      "title": "DevOps: السحابة - الجزء 48",
+      "description": "تعلم السحابة في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس السحابة في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن السحابة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ السحابة في DevOps\nprint('Hello from DevOps - السحابة!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-48-1",
+          "title": "تمرين أساسي: السحابة",
+          "description": "قم بتطبيق ما تعلمته عن السحابة في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن السحابة في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن السحابة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن السحابة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-48-2",
+          "title": "تمرين متوسط: السحابة",
+          "description": "حل التمرين الثاني حول السحابة في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول السحابة في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السحابة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السحابة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-48-3",
+          "title": "تمرين متقدم: السحابة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ السحابة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم السحابة في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - السحابة'\nprint(my_function())",
+          "expected_output": "DevOps - السحابة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم السحابة؟",
+        "options": [
+          "تطبيق السحابة في DevOps",
+          "تجاهل السحابة في DevOps",
+          "إزالة السحابة من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم السحابة هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن السحابة"
+        }
+      ]
+    },
+    {
+      "id": "devops-49",
+      "title": "DevOps: IaC - الجزء 49",
+      "description": "تعلم IaC في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IaC في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IaC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IaC في DevOps\nprint('Hello from DevOps - IaC!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-49-1",
+          "title": "تمرين أساسي: IaC",
+          "description": "قم بتطبيق ما تعلمته عن IaC في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IaC في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IaC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IaC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-49-2",
+          "title": "تمرين متوسط: IaC",
+          "description": "حل التمرين الثاني حول IaC في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IaC في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IaC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IaC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-49-3",
+          "title": "تمرين متقدم: IaC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IaC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IaC في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - IaC'\nprint(my_function())",
+          "expected_output": "DevOps - IaC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم IaC؟",
+        "options": [
+          "تطبيق IaC في DevOps",
+          "تجاهل IaC في DevOps",
+          "إزالة IaC من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IaC هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IaC"
+        }
+      ]
+    },
+    {
+      "id": "devops-50",
+      "title": "DevOps: الأمان - الجزء 50",
+      "description": "تعلم الأمان في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في DevOps\nprint('Hello from DevOps - الأمان!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-50-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-50-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-50-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - الأمان'\nprint(my_function())",
+          "expected_output": "DevOps - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في DevOps",
+          "تجاهل الأمان في DevOps",
+          "إزالة الأمان من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "devops-51",
+      "title": "DevOps: التكامل - الجزء 51",
+      "description": "تعلم التكامل في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التكامل في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التكامل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التكامل في DevOps\nprint('Hello from DevOps - التكامل!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-51-1",
+          "title": "تمرين أساسي: التكامل",
+          "description": "قم بتطبيق ما تعلمته عن التكامل في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التكامل في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التكامل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التكامل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-51-2",
+          "title": "تمرين متوسط: التكامل",
+          "description": "حل التمرين الثاني حول التكامل في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التكامل في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التكامل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التكامل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-51-3",
+          "title": "تمرين متقدم: التكامل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التكامل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التكامل في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - التكامل'\nprint(my_function())",
+          "expected_output": "DevOps - التكامل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم التكامل؟",
+        "options": [
+          "تطبيق التكامل في DevOps",
+          "تجاهل التكامل في DevOps",
+          "إزالة التكامل من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التكامل هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التكامل"
+        }
+      ]
+    },
+    {
+      "id": "devops-52",
+      "title": "DevOps: التسليم - الجزء 52",
+      "description": "تعلم التسليم في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التسليم في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التسليم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التسليم في DevOps\nprint('Hello from DevOps - التسليم!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-52-1",
+          "title": "تمرين أساسي: التسليم",
+          "description": "قم بتطبيق ما تعلمته عن التسليم في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التسليم في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التسليم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التسليم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-52-2",
+          "title": "تمرين متوسط: التسليم",
+          "description": "حل التمرين الثاني حول التسليم في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التسليم في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-52-3",
+          "title": "تمرين متقدم: التسليم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التسليم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التسليم في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - التسليم'\nprint(my_function())",
+          "expected_output": "DevOps - التسليم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم التسليم؟",
+        "options": [
+          "تطبيق التسليم في DevOps",
+          "تجاهل التسليم في DevOps",
+          "إزالة التسليم من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التسليم هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التسليم"
+        }
+      ]
+    },
+    {
+      "id": "devops-53",
+      "title": "DevOps: Docker - الجزء 53",
+      "description": "تعلم Docker في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Docker في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Docker. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Docker في DevOps\nprint('Hello from DevOps - Docker!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-53-1",
+          "title": "تمرين أساسي: Docker",
+          "description": "قم بتطبيق ما تعلمته عن Docker في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Docker في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Docker",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Docker",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-53-2",
+          "title": "تمرين متوسط: Docker",
+          "description": "حل التمرين الثاني حول Docker في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Docker في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Docker",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Docker",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-53-3",
+          "title": "تمرين متقدم: Docker",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Docker.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Docker في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Docker'\nprint(my_function())",
+          "expected_output": "DevOps - Docker",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Docker؟",
+        "options": [
+          "تطبيق Docker في DevOps",
+          "تجاهل Docker في DevOps",
+          "إزالة Docker من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Docker هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Docker"
+        }
+      ]
+    },
+    {
+      "id": "devops-54",
+      "title": "DevOps: Kubernetes - الجزء 54",
+      "description": "تعلم Kubernetes في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Kubernetes في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Kubernetes. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Kubernetes في DevOps\nprint('Hello from DevOps - Kubernetes!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-54-1",
+          "title": "تمرين أساسي: Kubernetes",
+          "description": "قم بتطبيق ما تعلمته عن Kubernetes في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Kubernetes في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Kubernetes",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Kubernetes",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-54-2",
+          "title": "تمرين متوسط: Kubernetes",
+          "description": "حل التمرين الثاني حول Kubernetes في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Kubernetes في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kubernetes",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kubernetes",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-54-3",
+          "title": "تمرين متقدم: Kubernetes",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Kubernetes.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Kubernetes في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Kubernetes'\nprint(my_function())",
+          "expected_output": "DevOps - Kubernetes",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Kubernetes؟",
+        "options": [
+          "تطبيق Kubernetes في DevOps",
+          "تجاهل Kubernetes في DevOps",
+          "إزالة Kubernetes من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Kubernetes هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Kubernetes"
+        }
+      ]
+    },
+    {
+      "id": "devops-55",
+      "title": "DevOps: Jenkins - الجزء 55",
+      "description": "تعلم Jenkins في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Jenkins في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Jenkins. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Jenkins في DevOps\nprint('Hello from DevOps - Jenkins!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-55-1",
+          "title": "تمرين أساسي: Jenkins",
+          "description": "قم بتطبيق ما تعلمته عن Jenkins في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Jenkins في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Jenkins",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Jenkins",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-55-2",
+          "title": "تمرين متوسط: Jenkins",
+          "description": "حل التمرين الثاني حول Jenkins في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Jenkins في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Jenkins",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Jenkins",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-55-3",
+          "title": "تمرين متقدم: Jenkins",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Jenkins.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Jenkins في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Jenkins'\nprint(my_function())",
+          "expected_output": "DevOps - Jenkins",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Jenkins؟",
+        "options": [
+          "تطبيق Jenkins في DevOps",
+          "تجاهل Jenkins في DevOps",
+          "إزالة Jenkins من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Jenkins هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Jenkins"
+        }
+      ]
+    },
+    {
+      "id": "devops-56",
+      "title": "DevOps: Git - الجزء 56",
+      "description": "تعلم Git في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Git في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Git. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Git في DevOps\nprint('Hello from DevOps - Git!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-56-1",
+          "title": "تمرين أساسي: Git",
+          "description": "قم بتطبيق ما تعلمته عن Git في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Git في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Git",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Git",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-56-2",
+          "title": "تمرين متوسط: Git",
+          "description": "حل التمرين الثاني حول Git في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Git في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Git",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Git",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-56-3",
+          "title": "تمرين متقدم: Git",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Git.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Git في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - Git'\nprint(my_function())",
+          "expected_output": "DevOps - Git",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم Git؟",
+        "options": [
+          "تطبيق Git في DevOps",
+          "تجاهل Git في DevOps",
+          "إزالة Git من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Git هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Git"
+        }
+      ]
+    },
+    {
+      "id": "devops-57",
+      "title": "DevOps: المراقبة - الجزء 57",
+      "description": "تعلم المراقبة في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في DevOps\nprint('Hello from DevOps - المراقبة!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-57-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-57-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-57-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - المراقبة'\nprint(my_function())",
+          "expected_output": "DevOps - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في DevOps",
+          "تجاهل المراقبة في DevOps",
+          "إزالة المراقبة من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    },
+    {
+      "id": "devops-58",
+      "title": "DevOps: السحابة - الجزء 58",
+      "description": "تعلم السحابة في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس السحابة في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن السحابة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ السحابة في DevOps\nprint('Hello from DevOps - السحابة!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-58-1",
+          "title": "تمرين أساسي: السحابة",
+          "description": "قم بتطبيق ما تعلمته عن السحابة في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن السحابة في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن السحابة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن السحابة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-58-2",
+          "title": "تمرين متوسط: السحابة",
+          "description": "حل التمرين الثاني حول السحابة في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول السحابة في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السحابة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السحابة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-58-3",
+          "title": "تمرين متقدم: السحابة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ السحابة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم السحابة في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - السحابة'\nprint(my_function())",
+          "expected_output": "DevOps - السحابة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم السحابة؟",
+        "options": [
+          "تطبيق السحابة في DevOps",
+          "تجاهل السحابة في DevOps",
+          "إزالة السحابة من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم السحابة هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن السحابة"
+        }
+      ]
+    },
+    {
+      "id": "devops-59",
+      "title": "DevOps: IaC - الجزء 59",
+      "description": "تعلم IaC في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IaC في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IaC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IaC في DevOps\nprint('Hello from DevOps - IaC!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-59-1",
+          "title": "تمرين أساسي: IaC",
+          "description": "قم بتطبيق ما تعلمته عن IaC في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IaC في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IaC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IaC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-59-2",
+          "title": "تمرين متوسط: IaC",
+          "description": "حل التمرين الثاني حول IaC في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IaC في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IaC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IaC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-59-3",
+          "title": "تمرين متقدم: IaC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IaC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IaC في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - IaC'\nprint(my_function())",
+          "expected_output": "DevOps - IaC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم IaC؟",
+        "options": [
+          "تطبيق IaC في DevOps",
+          "تجاهل IaC في DevOps",
+          "إزالة IaC من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IaC هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IaC"
+        }
+      ]
+    },
+    {
+      "id": "devops-60",
+      "title": "DevOps: الأمان - الجزء 60",
+      "description": "تعلم الأمان في DevOps بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في DevOps. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في DevOps\nprint('Hello from DevOps - الأمان!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-devops-60-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في DevOps. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في DevOps. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-devops-60-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في DevOps. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في DevOps. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود DevOps هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-devops-60-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في DevOps.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'DevOps - الأمان'\nprint(my_function())",
+          "expected_output": "DevOps - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في DevOps، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في DevOps",
+          "تجاهل الأمان في DevOps",
+          "إزالة الأمان من DevOps",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في DevOps وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    }
+  ]
+}

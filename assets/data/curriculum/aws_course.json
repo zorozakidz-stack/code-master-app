@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "aws-1",
+      "title": "AWS: EC2 - الجزء 1",
+      "description": "تعلم EC2 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس EC2 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن EC2. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ EC2 في AWS\nprint('Hello from AWS - EC2!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-1-1",
+          "title": "تمرين أساسي: EC2",
+          "description": "قم بتطبيق ما تعلمته عن EC2 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن EC2 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن EC2",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن EC2",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-1-2",
+          "title": "تمرين متوسط: EC2",
+          "description": "حل التمرين الثاني حول EC2 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول EC2 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن EC2",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن EC2",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-1-3",
+          "title": "تمرين متقدم: EC2",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ EC2.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم EC2 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - EC2'\nprint(my_function())",
+          "expected_output": "AWS - EC2",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم EC2؟",
+        "options": [
+          "تطبيق EC2 في AWS",
+          "تجاهل EC2 في AWS",
+          "إزالة EC2 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم EC2 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن EC2"
+        }
+      ]
+    },
+    {
+      "id": "aws-2",
+      "title": "AWS: S3 - الجزء 2",
+      "description": "تعلم S3 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس S3 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن S3. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ S3 في AWS\nprint('Hello from AWS - S3!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-2-1",
+          "title": "تمرين أساسي: S3",
+          "description": "قم بتطبيق ما تعلمته عن S3 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن S3 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن S3",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن S3",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-2-2",
+          "title": "تمرين متوسط: S3",
+          "description": "حل التمرين الثاني حول S3 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول S3 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن S3",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن S3",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-2-3",
+          "title": "تمرين متقدم: S3",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ S3.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم S3 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - S3'\nprint(my_function())",
+          "expected_output": "AWS - S3",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم S3؟",
+        "options": [
+          "تطبيق S3 في AWS",
+          "تجاهل S3 في AWS",
+          "إزالة S3 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم S3 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن S3"
+        }
+      ]
+    },
+    {
+      "id": "aws-3",
+      "title": "AWS: Lambda - الجزء 3",
+      "description": "تعلم Lambda في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Lambda في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Lambda. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Lambda في AWS\nprint('Hello from AWS - Lambda!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-3-1",
+          "title": "تمرين أساسي: Lambda",
+          "description": "قم بتطبيق ما تعلمته عن Lambda في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Lambda في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Lambda",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Lambda",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-3-2",
+          "title": "تمرين متوسط: Lambda",
+          "description": "حل التمرين الثاني حول Lambda في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Lambda في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Lambda",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Lambda",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-3-3",
+          "title": "تمرين متقدم: Lambda",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Lambda.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Lambda في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - Lambda'\nprint(my_function())",
+          "expected_output": "AWS - Lambda",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم Lambda؟",
+        "options": [
+          "تطبيق Lambda في AWS",
+          "تجاهل Lambda في AWS",
+          "إزالة Lambda من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Lambda هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Lambda"
+        }
+      ]
+    },
+    {
+      "id": "aws-4",
+      "title": "AWS: DynamoDB - الجزء 4",
+      "description": "تعلم DynamoDB في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DynamoDB في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DynamoDB. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DynamoDB في AWS\nprint('Hello from AWS - DynamoDB!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-4-1",
+          "title": "تمرين أساسي: DynamoDB",
+          "description": "قم بتطبيق ما تعلمته عن DynamoDB في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DynamoDB في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DynamoDB",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DynamoDB",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-4-2",
+          "title": "تمرين متوسط: DynamoDB",
+          "description": "حل التمرين الثاني حول DynamoDB في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DynamoDB في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DynamoDB",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DynamoDB",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-4-3",
+          "title": "تمرين متقدم: DynamoDB",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DynamoDB.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DynamoDB في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - DynamoDB'\nprint(my_function())",
+          "expected_output": "AWS - DynamoDB",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم DynamoDB؟",
+        "options": [
+          "تطبيق DynamoDB في AWS",
+          "تجاهل DynamoDB في AWS",
+          "إزالة DynamoDB من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DynamoDB هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DynamoDB"
+        }
+      ]
+    },
+    {
+      "id": "aws-5",
+      "title": "AWS: RDS - الجزء 5",
+      "description": "تعلم RDS في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس RDS في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن RDS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ RDS في AWS\nprint('Hello from AWS - RDS!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-5-1",
+          "title": "تمرين أساسي: RDS",
+          "description": "قم بتطبيق ما تعلمته عن RDS في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن RDS في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن RDS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن RDS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-5-2",
+          "title": "تمرين متوسط: RDS",
+          "description": "حل التمرين الثاني حول RDS في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول RDS في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن RDS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن RDS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-5-3",
+          "title": "تمرين متقدم: RDS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ RDS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم RDS في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - RDS'\nprint(my_function())",
+          "expected_output": "AWS - RDS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم RDS؟",
+        "options": [
+          "تطبيق RDS في AWS",
+          "تجاهل RDS في AWS",
+          "إزالة RDS من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم RDS هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن RDS"
+        }
+      ]
+    },
+    {
+      "id": "aws-6",
+      "title": "AWS: CloudFront - الجزء 6",
+      "description": "تعلم CloudFront في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudFront في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudFront. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudFront في AWS\nprint('Hello from AWS - CloudFront!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-6-1",
+          "title": "تمرين أساسي: CloudFront",
+          "description": "قم بتطبيق ما تعلمته عن CloudFront في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudFront في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudFront",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudFront",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-6-2",
+          "title": "تمرين متوسط: CloudFront",
+          "description": "حل التمرين الثاني حول CloudFront في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudFront في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFront",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFront",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-6-3",
+          "title": "تمرين متقدم: CloudFront",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudFront.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudFront في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudFront'\nprint(my_function())",
+          "expected_output": "AWS - CloudFront",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudFront؟",
+        "options": [
+          "تطبيق CloudFront في AWS",
+          "تجاهل CloudFront في AWS",
+          "إزالة CloudFront من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudFront هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudFront"
+        }
+      ]
+    },
+    {
+      "id": "aws-7",
+      "title": "AWS: Route53 - الجزء 7",
+      "description": "تعلم Route53 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Route53 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Route53. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Route53 في AWS\nprint('Hello from AWS - Route53!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-7-1",
+          "title": "تمرين أساسي: Route53",
+          "description": "قم بتطبيق ما تعلمته عن Route53 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Route53 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Route53",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Route53",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-7-2",
+          "title": "تمرين متوسط: Route53",
+          "description": "حل التمرين الثاني حول Route53 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Route53 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Route53",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Route53",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-7-3",
+          "title": "تمرين متقدم: Route53",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Route53.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Route53 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - Route53'\nprint(my_function())",
+          "expected_output": "AWS - Route53",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم Route53؟",
+        "options": [
+          "تطبيق Route53 في AWS",
+          "تجاهل Route53 في AWS",
+          "إزالة Route53 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Route53 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Route53"
+        }
+      ]
+    },
+    {
+      "id": "aws-8",
+      "title": "AWS: CloudFormation - الجزء 8",
+      "description": "تعلم CloudFormation في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudFormation في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudFormation. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudFormation في AWS\nprint('Hello from AWS - CloudFormation!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-8-1",
+          "title": "تمرين أساسي: CloudFormation",
+          "description": "قم بتطبيق ما تعلمته عن CloudFormation في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudFormation في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudFormation",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudFormation",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-8-2",
+          "title": "تمرين متوسط: CloudFormation",
+          "description": "حل التمرين الثاني حول CloudFormation في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudFormation في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFormation",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFormation",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-8-3",
+          "title": "تمرين متقدم: CloudFormation",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudFormation.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudFormation في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudFormation'\nprint(my_function())",
+          "expected_output": "AWS - CloudFormation",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudFormation؟",
+        "options": [
+          "تطبيق CloudFormation في AWS",
+          "تجاهل CloudFormation في AWS",
+          "إزالة CloudFormation من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudFormation هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudFormation"
+        }
+      ]
+    },
+    {
+      "id": "aws-9",
+      "title": "AWS: IAM - الجزء 9",
+      "description": "تعلم IAM في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IAM في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IAM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IAM في AWS\nprint('Hello from AWS - IAM!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-9-1",
+          "title": "تمرين أساسي: IAM",
+          "description": "قم بتطبيق ما تعلمته عن IAM في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IAM في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-9-2",
+          "title": "تمرين متوسط: IAM",
+          "description": "حل التمرين الثاني حول IAM في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IAM في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-9-3",
+          "title": "تمرين متقدم: IAM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IAM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IAM في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - IAM'\nprint(my_function())",
+          "expected_output": "AWS - IAM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم IAM؟",
+        "options": [
+          "تطبيق IAM في AWS",
+          "تجاهل IAM في AWS",
+          "إزالة IAM من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IAM هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IAM"
+        }
+      ]
+    },
+    {
+      "id": "aws-10",
+      "title": "AWS: CloudWatch - الجزء 10",
+      "description": "تعلم CloudWatch في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudWatch في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudWatch. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudWatch في AWS\nprint('Hello from AWS - CloudWatch!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-10-1",
+          "title": "تمرين أساسي: CloudWatch",
+          "description": "قم بتطبيق ما تعلمته عن CloudWatch في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudWatch في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudWatch",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudWatch",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-10-2",
+          "title": "تمرين متوسط: CloudWatch",
+          "description": "حل التمرين الثاني حول CloudWatch في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudWatch في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudWatch",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudWatch",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-10-3",
+          "title": "تمرين متقدم: CloudWatch",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudWatch.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudWatch في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudWatch'\nprint(my_function())",
+          "expected_output": "AWS - CloudWatch",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudWatch؟",
+        "options": [
+          "تطبيق CloudWatch في AWS",
+          "تجاهل CloudWatch في AWS",
+          "إزالة CloudWatch من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudWatch هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudWatch"
+        }
+      ]
+    },
+    {
+      "id": "aws-11",
+      "title": "AWS: EC2 - الجزء 11",
+      "description": "تعلم EC2 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس EC2 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن EC2. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ EC2 في AWS\nprint('Hello from AWS - EC2!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-11-1",
+          "title": "تمرين أساسي: EC2",
+          "description": "قم بتطبيق ما تعلمته عن EC2 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن EC2 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن EC2",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن EC2",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-11-2",
+          "title": "تمرين متوسط: EC2",
+          "description": "حل التمرين الثاني حول EC2 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول EC2 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن EC2",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن EC2",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-11-3",
+          "title": "تمرين متقدم: EC2",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ EC2.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم EC2 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - EC2'\nprint(my_function())",
+          "expected_output": "AWS - EC2",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم EC2؟",
+        "options": [
+          "تطبيق EC2 في AWS",
+          "تجاهل EC2 في AWS",
+          "إزالة EC2 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم EC2 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن EC2"
+        }
+      ]
+    },
+    {
+      "id": "aws-12",
+      "title": "AWS: S3 - الجزء 12",
+      "description": "تعلم S3 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس S3 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن S3. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ S3 في AWS\nprint('Hello from AWS - S3!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-12-1",
+          "title": "تمرين أساسي: S3",
+          "description": "قم بتطبيق ما تعلمته عن S3 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن S3 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن S3",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن S3",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-12-2",
+          "title": "تمرين متوسط: S3",
+          "description": "حل التمرين الثاني حول S3 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول S3 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن S3",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن S3",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-12-3",
+          "title": "تمرين متقدم: S3",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ S3.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم S3 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - S3'\nprint(my_function())",
+          "expected_output": "AWS - S3",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم S3؟",
+        "options": [
+          "تطبيق S3 في AWS",
+          "تجاهل S3 في AWS",
+          "إزالة S3 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم S3 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن S3"
+        }
+      ]
+    },
+    {
+      "id": "aws-13",
+      "title": "AWS: Lambda - الجزء 13",
+      "description": "تعلم Lambda في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Lambda في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Lambda. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Lambda في AWS\nprint('Hello from AWS - Lambda!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-13-1",
+          "title": "تمرين أساسي: Lambda",
+          "description": "قم بتطبيق ما تعلمته عن Lambda في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Lambda في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Lambda",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Lambda",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-13-2",
+          "title": "تمرين متوسط: Lambda",
+          "description": "حل التمرين الثاني حول Lambda في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Lambda في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Lambda",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Lambda",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-13-3",
+          "title": "تمرين متقدم: Lambda",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Lambda.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Lambda في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - Lambda'\nprint(my_function())",
+          "expected_output": "AWS - Lambda",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم Lambda؟",
+        "options": [
+          "تطبيق Lambda في AWS",
+          "تجاهل Lambda في AWS",
+          "إزالة Lambda من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Lambda هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Lambda"
+        }
+      ]
+    },
+    {
+      "id": "aws-14",
+      "title": "AWS: DynamoDB - الجزء 14",
+      "description": "تعلم DynamoDB في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DynamoDB في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DynamoDB. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DynamoDB في AWS\nprint('Hello from AWS - DynamoDB!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-14-1",
+          "title": "تمرين أساسي: DynamoDB",
+          "description": "قم بتطبيق ما تعلمته عن DynamoDB في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DynamoDB في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DynamoDB",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DynamoDB",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-14-2",
+          "title": "تمرين متوسط: DynamoDB",
+          "description": "حل التمرين الثاني حول DynamoDB في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DynamoDB في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DynamoDB",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DynamoDB",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-14-3",
+          "title": "تمرين متقدم: DynamoDB",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DynamoDB.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DynamoDB في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - DynamoDB'\nprint(my_function())",
+          "expected_output": "AWS - DynamoDB",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم DynamoDB؟",
+        "options": [
+          "تطبيق DynamoDB في AWS",
+          "تجاهل DynamoDB في AWS",
+          "إزالة DynamoDB من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DynamoDB هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DynamoDB"
+        }
+      ]
+    },
+    {
+      "id": "aws-15",
+      "title": "AWS: RDS - الجزء 15",
+      "description": "تعلم RDS في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس RDS في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن RDS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ RDS في AWS\nprint('Hello from AWS - RDS!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-15-1",
+          "title": "تمرين أساسي: RDS",
+          "description": "قم بتطبيق ما تعلمته عن RDS في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن RDS في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن RDS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن RDS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-15-2",
+          "title": "تمرين متوسط: RDS",
+          "description": "حل التمرين الثاني حول RDS في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول RDS في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن RDS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن RDS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-15-3",
+          "title": "تمرين متقدم: RDS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ RDS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم RDS في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - RDS'\nprint(my_function())",
+          "expected_output": "AWS - RDS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم RDS؟",
+        "options": [
+          "تطبيق RDS في AWS",
+          "تجاهل RDS في AWS",
+          "إزالة RDS من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم RDS هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن RDS"
+        }
+      ]
+    },
+    {
+      "id": "aws-16",
+      "title": "AWS: CloudFront - الجزء 16",
+      "description": "تعلم CloudFront في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudFront في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudFront. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudFront في AWS\nprint('Hello from AWS - CloudFront!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-16-1",
+          "title": "تمرين أساسي: CloudFront",
+          "description": "قم بتطبيق ما تعلمته عن CloudFront في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudFront في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudFront",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudFront",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-16-2",
+          "title": "تمرين متوسط: CloudFront",
+          "description": "حل التمرين الثاني حول CloudFront في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudFront في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFront",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFront",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-16-3",
+          "title": "تمرين متقدم: CloudFront",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudFront.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudFront في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudFront'\nprint(my_function())",
+          "expected_output": "AWS - CloudFront",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudFront؟",
+        "options": [
+          "تطبيق CloudFront في AWS",
+          "تجاهل CloudFront في AWS",
+          "إزالة CloudFront من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudFront هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudFront"
+        }
+      ]
+    },
+    {
+      "id": "aws-17",
+      "title": "AWS: Route53 - الجزء 17",
+      "description": "تعلم Route53 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Route53 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Route53. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Route53 في AWS\nprint('Hello from AWS - Route53!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-17-1",
+          "title": "تمرين أساسي: Route53",
+          "description": "قم بتطبيق ما تعلمته عن Route53 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Route53 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Route53",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Route53",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-17-2",
+          "title": "تمرين متوسط: Route53",
+          "description": "حل التمرين الثاني حول Route53 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Route53 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Route53",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Route53",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-17-3",
+          "title": "تمرين متقدم: Route53",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Route53.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Route53 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - Route53'\nprint(my_function())",
+          "expected_output": "AWS - Route53",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم Route53؟",
+        "options": [
+          "تطبيق Route53 في AWS",
+          "تجاهل Route53 في AWS",
+          "إزالة Route53 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Route53 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Route53"
+        }
+      ]
+    },
+    {
+      "id": "aws-18",
+      "title": "AWS: CloudFormation - الجزء 18",
+      "description": "تعلم CloudFormation في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudFormation في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudFormation. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudFormation في AWS\nprint('Hello from AWS - CloudFormation!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-18-1",
+          "title": "تمرين أساسي: CloudFormation",
+          "description": "قم بتطبيق ما تعلمته عن CloudFormation في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudFormation في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudFormation",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudFormation",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-18-2",
+          "title": "تمرين متوسط: CloudFormation",
+          "description": "حل التمرين الثاني حول CloudFormation في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudFormation في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFormation",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFormation",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-18-3",
+          "title": "تمرين متقدم: CloudFormation",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudFormation.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudFormation في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudFormation'\nprint(my_function())",
+          "expected_output": "AWS - CloudFormation",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudFormation؟",
+        "options": [
+          "تطبيق CloudFormation في AWS",
+          "تجاهل CloudFormation في AWS",
+          "إزالة CloudFormation من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudFormation هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudFormation"
+        }
+      ]
+    },
+    {
+      "id": "aws-19",
+      "title": "AWS: IAM - الجزء 19",
+      "description": "تعلم IAM في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IAM في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IAM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IAM في AWS\nprint('Hello from AWS - IAM!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-19-1",
+          "title": "تمرين أساسي: IAM",
+          "description": "قم بتطبيق ما تعلمته عن IAM في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IAM في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-19-2",
+          "title": "تمرين متوسط: IAM",
+          "description": "حل التمرين الثاني حول IAM في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IAM في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-19-3",
+          "title": "تمرين متقدم: IAM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IAM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IAM في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - IAM'\nprint(my_function())",
+          "expected_output": "AWS - IAM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم IAM؟",
+        "options": [
+          "تطبيق IAM في AWS",
+          "تجاهل IAM في AWS",
+          "إزالة IAM من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IAM هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IAM"
+        }
+      ]
+    },
+    {
+      "id": "aws-20",
+      "title": "AWS: CloudWatch - الجزء 20",
+      "description": "تعلم CloudWatch في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudWatch في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudWatch. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudWatch في AWS\nprint('Hello from AWS - CloudWatch!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-20-1",
+          "title": "تمرين أساسي: CloudWatch",
+          "description": "قم بتطبيق ما تعلمته عن CloudWatch في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudWatch في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudWatch",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudWatch",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-20-2",
+          "title": "تمرين متوسط: CloudWatch",
+          "description": "حل التمرين الثاني حول CloudWatch في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudWatch في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudWatch",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudWatch",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-20-3",
+          "title": "تمرين متقدم: CloudWatch",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudWatch.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudWatch في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudWatch'\nprint(my_function())",
+          "expected_output": "AWS - CloudWatch",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudWatch؟",
+        "options": [
+          "تطبيق CloudWatch في AWS",
+          "تجاهل CloudWatch في AWS",
+          "إزالة CloudWatch من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudWatch هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudWatch"
+        }
+      ]
+    },
+    {
+      "id": "aws-21",
+      "title": "AWS: EC2 - الجزء 21",
+      "description": "تعلم EC2 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس EC2 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن EC2. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ EC2 في AWS\nprint('Hello from AWS - EC2!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-21-1",
+          "title": "تمرين أساسي: EC2",
+          "description": "قم بتطبيق ما تعلمته عن EC2 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن EC2 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن EC2",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن EC2",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-21-2",
+          "title": "تمرين متوسط: EC2",
+          "description": "حل التمرين الثاني حول EC2 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول EC2 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن EC2",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن EC2",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-21-3",
+          "title": "تمرين متقدم: EC2",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ EC2.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم EC2 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - EC2'\nprint(my_function())",
+          "expected_output": "AWS - EC2",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم EC2؟",
+        "options": [
+          "تطبيق EC2 في AWS",
+          "تجاهل EC2 في AWS",
+          "إزالة EC2 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم EC2 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن EC2"
+        }
+      ]
+    },
+    {
+      "id": "aws-22",
+      "title": "AWS: S3 - الجزء 22",
+      "description": "تعلم S3 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس S3 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن S3. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ S3 في AWS\nprint('Hello from AWS - S3!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-22-1",
+          "title": "تمرين أساسي: S3",
+          "description": "قم بتطبيق ما تعلمته عن S3 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن S3 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن S3",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن S3",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-22-2",
+          "title": "تمرين متوسط: S3",
+          "description": "حل التمرين الثاني حول S3 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول S3 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن S3",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن S3",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-22-3",
+          "title": "تمرين متقدم: S3",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ S3.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم S3 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - S3'\nprint(my_function())",
+          "expected_output": "AWS - S3",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم S3؟",
+        "options": [
+          "تطبيق S3 في AWS",
+          "تجاهل S3 في AWS",
+          "إزالة S3 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم S3 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن S3"
+        }
+      ]
+    },
+    {
+      "id": "aws-23",
+      "title": "AWS: Lambda - الجزء 23",
+      "description": "تعلم Lambda في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Lambda في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Lambda. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Lambda في AWS\nprint('Hello from AWS - Lambda!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-23-1",
+          "title": "تمرين أساسي: Lambda",
+          "description": "قم بتطبيق ما تعلمته عن Lambda في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Lambda في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Lambda",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Lambda",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-23-2",
+          "title": "تمرين متوسط: Lambda",
+          "description": "حل التمرين الثاني حول Lambda في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Lambda في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Lambda",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Lambda",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-23-3",
+          "title": "تمرين متقدم: Lambda",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Lambda.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Lambda في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - Lambda'\nprint(my_function())",
+          "expected_output": "AWS - Lambda",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم Lambda؟",
+        "options": [
+          "تطبيق Lambda في AWS",
+          "تجاهل Lambda في AWS",
+          "إزالة Lambda من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Lambda هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Lambda"
+        }
+      ]
+    },
+    {
+      "id": "aws-24",
+      "title": "AWS: DynamoDB - الجزء 24",
+      "description": "تعلم DynamoDB في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DynamoDB في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DynamoDB. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DynamoDB في AWS\nprint('Hello from AWS - DynamoDB!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-24-1",
+          "title": "تمرين أساسي: DynamoDB",
+          "description": "قم بتطبيق ما تعلمته عن DynamoDB في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DynamoDB في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DynamoDB",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DynamoDB",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-24-2",
+          "title": "تمرين متوسط: DynamoDB",
+          "description": "حل التمرين الثاني حول DynamoDB في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DynamoDB في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DynamoDB",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DynamoDB",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-24-3",
+          "title": "تمرين متقدم: DynamoDB",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DynamoDB.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DynamoDB في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - DynamoDB'\nprint(my_function())",
+          "expected_output": "AWS - DynamoDB",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم DynamoDB؟",
+        "options": [
+          "تطبيق DynamoDB في AWS",
+          "تجاهل DynamoDB في AWS",
+          "إزالة DynamoDB من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DynamoDB هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DynamoDB"
+        }
+      ]
+    },
+    {
+      "id": "aws-25",
+      "title": "AWS: RDS - الجزء 25",
+      "description": "تعلم RDS في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس RDS في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن RDS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ RDS في AWS\nprint('Hello from AWS - RDS!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-25-1",
+          "title": "تمرين أساسي: RDS",
+          "description": "قم بتطبيق ما تعلمته عن RDS في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن RDS في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن RDS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن RDS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-25-2",
+          "title": "تمرين متوسط: RDS",
+          "description": "حل التمرين الثاني حول RDS في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول RDS في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن RDS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن RDS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-25-3",
+          "title": "تمرين متقدم: RDS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ RDS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم RDS في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - RDS'\nprint(my_function())",
+          "expected_output": "AWS - RDS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم RDS؟",
+        "options": [
+          "تطبيق RDS في AWS",
+          "تجاهل RDS في AWS",
+          "إزالة RDS من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم RDS هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن RDS"
+        }
+      ]
+    },
+    {
+      "id": "aws-26",
+      "title": "AWS: CloudFront - الجزء 26",
+      "description": "تعلم CloudFront في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudFront في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudFront. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudFront في AWS\nprint('Hello from AWS - CloudFront!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-26-1",
+          "title": "تمرين أساسي: CloudFront",
+          "description": "قم بتطبيق ما تعلمته عن CloudFront في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudFront في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudFront",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudFront",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-26-2",
+          "title": "تمرين متوسط: CloudFront",
+          "description": "حل التمرين الثاني حول CloudFront في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudFront في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFront",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFront",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-26-3",
+          "title": "تمرين متقدم: CloudFront",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudFront.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudFront في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudFront'\nprint(my_function())",
+          "expected_output": "AWS - CloudFront",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudFront؟",
+        "options": [
+          "تطبيق CloudFront في AWS",
+          "تجاهل CloudFront في AWS",
+          "إزالة CloudFront من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudFront هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudFront"
+        }
+      ]
+    },
+    {
+      "id": "aws-27",
+      "title": "AWS: Route53 - الجزء 27",
+      "description": "تعلم Route53 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Route53 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Route53. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Route53 في AWS\nprint('Hello from AWS - Route53!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-27-1",
+          "title": "تمرين أساسي: Route53",
+          "description": "قم بتطبيق ما تعلمته عن Route53 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Route53 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Route53",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Route53",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-27-2",
+          "title": "تمرين متوسط: Route53",
+          "description": "حل التمرين الثاني حول Route53 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Route53 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Route53",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Route53",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-27-3",
+          "title": "تمرين متقدم: Route53",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Route53.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Route53 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - Route53'\nprint(my_function())",
+          "expected_output": "AWS - Route53",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم Route53؟",
+        "options": [
+          "تطبيق Route53 في AWS",
+          "تجاهل Route53 في AWS",
+          "إزالة Route53 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Route53 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Route53"
+        }
+      ]
+    },
+    {
+      "id": "aws-28",
+      "title": "AWS: CloudFormation - الجزء 28",
+      "description": "تعلم CloudFormation في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudFormation في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudFormation. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudFormation في AWS\nprint('Hello from AWS - CloudFormation!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-28-1",
+          "title": "تمرين أساسي: CloudFormation",
+          "description": "قم بتطبيق ما تعلمته عن CloudFormation في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudFormation في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudFormation",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudFormation",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-28-2",
+          "title": "تمرين متوسط: CloudFormation",
+          "description": "حل التمرين الثاني حول CloudFormation في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudFormation في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFormation",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFormation",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-28-3",
+          "title": "تمرين متقدم: CloudFormation",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudFormation.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudFormation في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudFormation'\nprint(my_function())",
+          "expected_output": "AWS - CloudFormation",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudFormation؟",
+        "options": [
+          "تطبيق CloudFormation في AWS",
+          "تجاهل CloudFormation في AWS",
+          "إزالة CloudFormation من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudFormation هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudFormation"
+        }
+      ]
+    },
+    {
+      "id": "aws-29",
+      "title": "AWS: IAM - الجزء 29",
+      "description": "تعلم IAM في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IAM في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IAM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IAM في AWS\nprint('Hello from AWS - IAM!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-29-1",
+          "title": "تمرين أساسي: IAM",
+          "description": "قم بتطبيق ما تعلمته عن IAM في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IAM في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-29-2",
+          "title": "تمرين متوسط: IAM",
+          "description": "حل التمرين الثاني حول IAM في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IAM في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-29-3",
+          "title": "تمرين متقدم: IAM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IAM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IAM في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - IAM'\nprint(my_function())",
+          "expected_output": "AWS - IAM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم IAM؟",
+        "options": [
+          "تطبيق IAM في AWS",
+          "تجاهل IAM في AWS",
+          "إزالة IAM من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IAM هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IAM"
+        }
+      ]
+    },
+    {
+      "id": "aws-30",
+      "title": "AWS: CloudWatch - الجزء 30",
+      "description": "تعلم CloudWatch في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudWatch في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudWatch. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudWatch في AWS\nprint('Hello from AWS - CloudWatch!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-30-1",
+          "title": "تمرين أساسي: CloudWatch",
+          "description": "قم بتطبيق ما تعلمته عن CloudWatch في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudWatch في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudWatch",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudWatch",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-30-2",
+          "title": "تمرين متوسط: CloudWatch",
+          "description": "حل التمرين الثاني حول CloudWatch في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudWatch في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudWatch",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudWatch",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-30-3",
+          "title": "تمرين متقدم: CloudWatch",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudWatch.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudWatch في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudWatch'\nprint(my_function())",
+          "expected_output": "AWS - CloudWatch",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudWatch؟",
+        "options": [
+          "تطبيق CloudWatch في AWS",
+          "تجاهل CloudWatch في AWS",
+          "إزالة CloudWatch من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudWatch هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudWatch"
+        }
+      ]
+    },
+    {
+      "id": "aws-31",
+      "title": "AWS: EC2 - الجزء 31",
+      "description": "تعلم EC2 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس EC2 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن EC2. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ EC2 في AWS\nprint('Hello from AWS - EC2!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-31-1",
+          "title": "تمرين أساسي: EC2",
+          "description": "قم بتطبيق ما تعلمته عن EC2 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن EC2 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن EC2",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن EC2",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-31-2",
+          "title": "تمرين متوسط: EC2",
+          "description": "حل التمرين الثاني حول EC2 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول EC2 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن EC2",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن EC2",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-31-3",
+          "title": "تمرين متقدم: EC2",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ EC2.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم EC2 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - EC2'\nprint(my_function())",
+          "expected_output": "AWS - EC2",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم EC2؟",
+        "options": [
+          "تطبيق EC2 في AWS",
+          "تجاهل EC2 في AWS",
+          "إزالة EC2 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم EC2 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن EC2"
+        }
+      ]
+    },
+    {
+      "id": "aws-32",
+      "title": "AWS: S3 - الجزء 32",
+      "description": "تعلم S3 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس S3 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن S3. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ S3 في AWS\nprint('Hello from AWS - S3!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-32-1",
+          "title": "تمرين أساسي: S3",
+          "description": "قم بتطبيق ما تعلمته عن S3 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن S3 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن S3",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن S3",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-32-2",
+          "title": "تمرين متوسط: S3",
+          "description": "حل التمرين الثاني حول S3 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول S3 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن S3",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن S3",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-32-3",
+          "title": "تمرين متقدم: S3",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ S3.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم S3 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - S3'\nprint(my_function())",
+          "expected_output": "AWS - S3",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم S3؟",
+        "options": [
+          "تطبيق S3 في AWS",
+          "تجاهل S3 في AWS",
+          "إزالة S3 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم S3 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن S3"
+        }
+      ]
+    },
+    {
+      "id": "aws-33",
+      "title": "AWS: Lambda - الجزء 33",
+      "description": "تعلم Lambda في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Lambda في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Lambda. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Lambda في AWS\nprint('Hello from AWS - Lambda!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-33-1",
+          "title": "تمرين أساسي: Lambda",
+          "description": "قم بتطبيق ما تعلمته عن Lambda في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Lambda في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Lambda",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Lambda",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-33-2",
+          "title": "تمرين متوسط: Lambda",
+          "description": "حل التمرين الثاني حول Lambda في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Lambda في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Lambda",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Lambda",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-33-3",
+          "title": "تمرين متقدم: Lambda",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Lambda.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Lambda في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - Lambda'\nprint(my_function())",
+          "expected_output": "AWS - Lambda",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم Lambda؟",
+        "options": [
+          "تطبيق Lambda في AWS",
+          "تجاهل Lambda في AWS",
+          "إزالة Lambda من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Lambda هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Lambda"
+        }
+      ]
+    },
+    {
+      "id": "aws-34",
+      "title": "AWS: DynamoDB - الجزء 34",
+      "description": "تعلم DynamoDB في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DynamoDB في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DynamoDB. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DynamoDB في AWS\nprint('Hello from AWS - DynamoDB!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-34-1",
+          "title": "تمرين أساسي: DynamoDB",
+          "description": "قم بتطبيق ما تعلمته عن DynamoDB في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DynamoDB في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DynamoDB",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DynamoDB",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-34-2",
+          "title": "تمرين متوسط: DynamoDB",
+          "description": "حل التمرين الثاني حول DynamoDB في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DynamoDB في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DynamoDB",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DynamoDB",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-34-3",
+          "title": "تمرين متقدم: DynamoDB",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DynamoDB.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DynamoDB في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - DynamoDB'\nprint(my_function())",
+          "expected_output": "AWS - DynamoDB",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم DynamoDB؟",
+        "options": [
+          "تطبيق DynamoDB في AWS",
+          "تجاهل DynamoDB في AWS",
+          "إزالة DynamoDB من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DynamoDB هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DynamoDB"
+        }
+      ]
+    },
+    {
+      "id": "aws-35",
+      "title": "AWS: RDS - الجزء 35",
+      "description": "تعلم RDS في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس RDS في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن RDS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ RDS في AWS\nprint('Hello from AWS - RDS!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-35-1",
+          "title": "تمرين أساسي: RDS",
+          "description": "قم بتطبيق ما تعلمته عن RDS في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن RDS في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن RDS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن RDS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-35-2",
+          "title": "تمرين متوسط: RDS",
+          "description": "حل التمرين الثاني حول RDS في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول RDS في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن RDS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن RDS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-35-3",
+          "title": "تمرين متقدم: RDS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ RDS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم RDS في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - RDS'\nprint(my_function())",
+          "expected_output": "AWS - RDS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم RDS؟",
+        "options": [
+          "تطبيق RDS في AWS",
+          "تجاهل RDS في AWS",
+          "إزالة RDS من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم RDS هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن RDS"
+        }
+      ]
+    },
+    {
+      "id": "aws-36",
+      "title": "AWS: CloudFront - الجزء 36",
+      "description": "تعلم CloudFront في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudFront في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudFront. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudFront في AWS\nprint('Hello from AWS - CloudFront!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-36-1",
+          "title": "تمرين أساسي: CloudFront",
+          "description": "قم بتطبيق ما تعلمته عن CloudFront في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudFront في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudFront",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudFront",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-36-2",
+          "title": "تمرين متوسط: CloudFront",
+          "description": "حل التمرين الثاني حول CloudFront في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudFront في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFront",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFront",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-36-3",
+          "title": "تمرين متقدم: CloudFront",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudFront.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudFront في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudFront'\nprint(my_function())",
+          "expected_output": "AWS - CloudFront",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudFront؟",
+        "options": [
+          "تطبيق CloudFront في AWS",
+          "تجاهل CloudFront في AWS",
+          "إزالة CloudFront من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudFront هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudFront"
+        }
+      ]
+    },
+    {
+      "id": "aws-37",
+      "title": "AWS: Route53 - الجزء 37",
+      "description": "تعلم Route53 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Route53 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Route53. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Route53 في AWS\nprint('Hello from AWS - Route53!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-37-1",
+          "title": "تمرين أساسي: Route53",
+          "description": "قم بتطبيق ما تعلمته عن Route53 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Route53 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Route53",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Route53",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-37-2",
+          "title": "تمرين متوسط: Route53",
+          "description": "حل التمرين الثاني حول Route53 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Route53 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Route53",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Route53",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-37-3",
+          "title": "تمرين متقدم: Route53",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Route53.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Route53 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - Route53'\nprint(my_function())",
+          "expected_output": "AWS - Route53",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم Route53؟",
+        "options": [
+          "تطبيق Route53 في AWS",
+          "تجاهل Route53 في AWS",
+          "إزالة Route53 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Route53 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Route53"
+        }
+      ]
+    },
+    {
+      "id": "aws-38",
+      "title": "AWS: CloudFormation - الجزء 38",
+      "description": "تعلم CloudFormation في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudFormation في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudFormation. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudFormation في AWS\nprint('Hello from AWS - CloudFormation!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-38-1",
+          "title": "تمرين أساسي: CloudFormation",
+          "description": "قم بتطبيق ما تعلمته عن CloudFormation في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudFormation في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudFormation",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudFormation",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-38-2",
+          "title": "تمرين متوسط: CloudFormation",
+          "description": "حل التمرين الثاني حول CloudFormation في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudFormation في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFormation",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFormation",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-38-3",
+          "title": "تمرين متقدم: CloudFormation",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudFormation.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudFormation في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudFormation'\nprint(my_function())",
+          "expected_output": "AWS - CloudFormation",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudFormation؟",
+        "options": [
+          "تطبيق CloudFormation في AWS",
+          "تجاهل CloudFormation في AWS",
+          "إزالة CloudFormation من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudFormation هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudFormation"
+        }
+      ]
+    },
+    {
+      "id": "aws-39",
+      "title": "AWS: IAM - الجزء 39",
+      "description": "تعلم IAM في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IAM في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IAM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IAM في AWS\nprint('Hello from AWS - IAM!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-39-1",
+          "title": "تمرين أساسي: IAM",
+          "description": "قم بتطبيق ما تعلمته عن IAM في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IAM في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-39-2",
+          "title": "تمرين متوسط: IAM",
+          "description": "حل التمرين الثاني حول IAM في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IAM في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-39-3",
+          "title": "تمرين متقدم: IAM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IAM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IAM في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - IAM'\nprint(my_function())",
+          "expected_output": "AWS - IAM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم IAM؟",
+        "options": [
+          "تطبيق IAM في AWS",
+          "تجاهل IAM في AWS",
+          "إزالة IAM من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IAM هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IAM"
+        }
+      ]
+    },
+    {
+      "id": "aws-40",
+      "title": "AWS: CloudWatch - الجزء 40",
+      "description": "تعلم CloudWatch في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudWatch في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudWatch. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudWatch في AWS\nprint('Hello from AWS - CloudWatch!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-40-1",
+          "title": "تمرين أساسي: CloudWatch",
+          "description": "قم بتطبيق ما تعلمته عن CloudWatch في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudWatch في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudWatch",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudWatch",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-40-2",
+          "title": "تمرين متوسط: CloudWatch",
+          "description": "حل التمرين الثاني حول CloudWatch في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudWatch في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudWatch",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudWatch",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-40-3",
+          "title": "تمرين متقدم: CloudWatch",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudWatch.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudWatch في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudWatch'\nprint(my_function())",
+          "expected_output": "AWS - CloudWatch",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudWatch؟",
+        "options": [
+          "تطبيق CloudWatch في AWS",
+          "تجاهل CloudWatch في AWS",
+          "إزالة CloudWatch من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudWatch هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudWatch"
+        }
+      ]
+    },
+    {
+      "id": "aws-41",
+      "title": "AWS: EC2 - الجزء 41",
+      "description": "تعلم EC2 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس EC2 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن EC2. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ EC2 في AWS\nprint('Hello from AWS - EC2!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-41-1",
+          "title": "تمرين أساسي: EC2",
+          "description": "قم بتطبيق ما تعلمته عن EC2 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن EC2 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن EC2",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن EC2",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-41-2",
+          "title": "تمرين متوسط: EC2",
+          "description": "حل التمرين الثاني حول EC2 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول EC2 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن EC2",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن EC2",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-41-3",
+          "title": "تمرين متقدم: EC2",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ EC2.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم EC2 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - EC2'\nprint(my_function())",
+          "expected_output": "AWS - EC2",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم EC2؟",
+        "options": [
+          "تطبيق EC2 في AWS",
+          "تجاهل EC2 في AWS",
+          "إزالة EC2 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم EC2 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن EC2"
+        }
+      ]
+    },
+    {
+      "id": "aws-42",
+      "title": "AWS: S3 - الجزء 42",
+      "description": "تعلم S3 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس S3 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن S3. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ S3 في AWS\nprint('Hello from AWS - S3!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-42-1",
+          "title": "تمرين أساسي: S3",
+          "description": "قم بتطبيق ما تعلمته عن S3 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن S3 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن S3",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن S3",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-42-2",
+          "title": "تمرين متوسط: S3",
+          "description": "حل التمرين الثاني حول S3 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول S3 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن S3",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن S3",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-42-3",
+          "title": "تمرين متقدم: S3",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ S3.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم S3 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - S3'\nprint(my_function())",
+          "expected_output": "AWS - S3",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم S3؟",
+        "options": [
+          "تطبيق S3 في AWS",
+          "تجاهل S3 في AWS",
+          "إزالة S3 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم S3 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن S3"
+        }
+      ]
+    },
+    {
+      "id": "aws-43",
+      "title": "AWS: Lambda - الجزء 43",
+      "description": "تعلم Lambda في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Lambda في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Lambda. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Lambda في AWS\nprint('Hello from AWS - Lambda!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-43-1",
+          "title": "تمرين أساسي: Lambda",
+          "description": "قم بتطبيق ما تعلمته عن Lambda في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Lambda في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Lambda",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Lambda",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-43-2",
+          "title": "تمرين متوسط: Lambda",
+          "description": "حل التمرين الثاني حول Lambda في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Lambda في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Lambda",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Lambda",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-43-3",
+          "title": "تمرين متقدم: Lambda",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Lambda.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Lambda في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - Lambda'\nprint(my_function())",
+          "expected_output": "AWS - Lambda",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم Lambda؟",
+        "options": [
+          "تطبيق Lambda في AWS",
+          "تجاهل Lambda في AWS",
+          "إزالة Lambda من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Lambda هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Lambda"
+        }
+      ]
+    },
+    {
+      "id": "aws-44",
+      "title": "AWS: DynamoDB - الجزء 44",
+      "description": "تعلم DynamoDB في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DynamoDB في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DynamoDB. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DynamoDB في AWS\nprint('Hello from AWS - DynamoDB!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-44-1",
+          "title": "تمرين أساسي: DynamoDB",
+          "description": "قم بتطبيق ما تعلمته عن DynamoDB في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DynamoDB في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DynamoDB",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DynamoDB",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-44-2",
+          "title": "تمرين متوسط: DynamoDB",
+          "description": "حل التمرين الثاني حول DynamoDB في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DynamoDB في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DynamoDB",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DynamoDB",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-44-3",
+          "title": "تمرين متقدم: DynamoDB",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DynamoDB.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DynamoDB في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - DynamoDB'\nprint(my_function())",
+          "expected_output": "AWS - DynamoDB",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم DynamoDB؟",
+        "options": [
+          "تطبيق DynamoDB في AWS",
+          "تجاهل DynamoDB في AWS",
+          "إزالة DynamoDB من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DynamoDB هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DynamoDB"
+        }
+      ]
+    },
+    {
+      "id": "aws-45",
+      "title": "AWS: RDS - الجزء 45",
+      "description": "تعلم RDS في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس RDS في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن RDS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ RDS في AWS\nprint('Hello from AWS - RDS!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-45-1",
+          "title": "تمرين أساسي: RDS",
+          "description": "قم بتطبيق ما تعلمته عن RDS في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن RDS في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن RDS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن RDS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-45-2",
+          "title": "تمرين متوسط: RDS",
+          "description": "حل التمرين الثاني حول RDS في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول RDS في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن RDS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن RDS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-45-3",
+          "title": "تمرين متقدم: RDS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ RDS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم RDS في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - RDS'\nprint(my_function())",
+          "expected_output": "AWS - RDS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم RDS؟",
+        "options": [
+          "تطبيق RDS في AWS",
+          "تجاهل RDS في AWS",
+          "إزالة RDS من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم RDS هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن RDS"
+        }
+      ]
+    },
+    {
+      "id": "aws-46",
+      "title": "AWS: CloudFront - الجزء 46",
+      "description": "تعلم CloudFront في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudFront في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudFront. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudFront في AWS\nprint('Hello from AWS - CloudFront!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-46-1",
+          "title": "تمرين أساسي: CloudFront",
+          "description": "قم بتطبيق ما تعلمته عن CloudFront في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudFront في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudFront",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudFront",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-46-2",
+          "title": "تمرين متوسط: CloudFront",
+          "description": "حل التمرين الثاني حول CloudFront في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudFront في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFront",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFront",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-46-3",
+          "title": "تمرين متقدم: CloudFront",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudFront.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudFront في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudFront'\nprint(my_function())",
+          "expected_output": "AWS - CloudFront",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudFront؟",
+        "options": [
+          "تطبيق CloudFront في AWS",
+          "تجاهل CloudFront في AWS",
+          "إزالة CloudFront من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudFront هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudFront"
+        }
+      ]
+    },
+    {
+      "id": "aws-47",
+      "title": "AWS: Route53 - الجزء 47",
+      "description": "تعلم Route53 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Route53 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Route53. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Route53 في AWS\nprint('Hello from AWS - Route53!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-47-1",
+          "title": "تمرين أساسي: Route53",
+          "description": "قم بتطبيق ما تعلمته عن Route53 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Route53 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Route53",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Route53",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-47-2",
+          "title": "تمرين متوسط: Route53",
+          "description": "حل التمرين الثاني حول Route53 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Route53 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Route53",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Route53",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-47-3",
+          "title": "تمرين متقدم: Route53",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Route53.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Route53 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - Route53'\nprint(my_function())",
+          "expected_output": "AWS - Route53",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم Route53؟",
+        "options": [
+          "تطبيق Route53 في AWS",
+          "تجاهل Route53 في AWS",
+          "إزالة Route53 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Route53 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Route53"
+        }
+      ]
+    },
+    {
+      "id": "aws-48",
+      "title": "AWS: CloudFormation - الجزء 48",
+      "description": "تعلم CloudFormation في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudFormation في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudFormation. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudFormation في AWS\nprint('Hello from AWS - CloudFormation!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-48-1",
+          "title": "تمرين أساسي: CloudFormation",
+          "description": "قم بتطبيق ما تعلمته عن CloudFormation في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudFormation في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudFormation",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudFormation",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-48-2",
+          "title": "تمرين متوسط: CloudFormation",
+          "description": "حل التمرين الثاني حول CloudFormation في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudFormation في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFormation",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFormation",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-48-3",
+          "title": "تمرين متقدم: CloudFormation",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudFormation.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudFormation في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudFormation'\nprint(my_function())",
+          "expected_output": "AWS - CloudFormation",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudFormation؟",
+        "options": [
+          "تطبيق CloudFormation في AWS",
+          "تجاهل CloudFormation في AWS",
+          "إزالة CloudFormation من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudFormation هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudFormation"
+        }
+      ]
+    },
+    {
+      "id": "aws-49",
+      "title": "AWS: IAM - الجزء 49",
+      "description": "تعلم IAM في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IAM في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IAM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IAM في AWS\nprint('Hello from AWS - IAM!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-49-1",
+          "title": "تمرين أساسي: IAM",
+          "description": "قم بتطبيق ما تعلمته عن IAM في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IAM في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-49-2",
+          "title": "تمرين متوسط: IAM",
+          "description": "حل التمرين الثاني حول IAM في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IAM في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-49-3",
+          "title": "تمرين متقدم: IAM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IAM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IAM في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - IAM'\nprint(my_function())",
+          "expected_output": "AWS - IAM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم IAM؟",
+        "options": [
+          "تطبيق IAM في AWS",
+          "تجاهل IAM في AWS",
+          "إزالة IAM من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IAM هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IAM"
+        }
+      ]
+    },
+    {
+      "id": "aws-50",
+      "title": "AWS: CloudWatch - الجزء 50",
+      "description": "تعلم CloudWatch في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudWatch في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudWatch. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudWatch في AWS\nprint('Hello from AWS - CloudWatch!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-50-1",
+          "title": "تمرين أساسي: CloudWatch",
+          "description": "قم بتطبيق ما تعلمته عن CloudWatch في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudWatch في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudWatch",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudWatch",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-50-2",
+          "title": "تمرين متوسط: CloudWatch",
+          "description": "حل التمرين الثاني حول CloudWatch في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudWatch في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudWatch",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudWatch",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-50-3",
+          "title": "تمرين متقدم: CloudWatch",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudWatch.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudWatch في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudWatch'\nprint(my_function())",
+          "expected_output": "AWS - CloudWatch",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudWatch؟",
+        "options": [
+          "تطبيق CloudWatch في AWS",
+          "تجاهل CloudWatch في AWS",
+          "إزالة CloudWatch من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudWatch هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudWatch"
+        }
+      ]
+    },
+    {
+      "id": "aws-51",
+      "title": "AWS: EC2 - الجزء 51",
+      "description": "تعلم EC2 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس EC2 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن EC2. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ EC2 في AWS\nprint('Hello from AWS - EC2!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-51-1",
+          "title": "تمرين أساسي: EC2",
+          "description": "قم بتطبيق ما تعلمته عن EC2 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن EC2 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن EC2",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن EC2",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-51-2",
+          "title": "تمرين متوسط: EC2",
+          "description": "حل التمرين الثاني حول EC2 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول EC2 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن EC2",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن EC2",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-51-3",
+          "title": "تمرين متقدم: EC2",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ EC2.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم EC2 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - EC2'\nprint(my_function())",
+          "expected_output": "AWS - EC2",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم EC2؟",
+        "options": [
+          "تطبيق EC2 في AWS",
+          "تجاهل EC2 في AWS",
+          "إزالة EC2 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم EC2 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن EC2"
+        }
+      ]
+    },
+    {
+      "id": "aws-52",
+      "title": "AWS: S3 - الجزء 52",
+      "description": "تعلم S3 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس S3 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن S3. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ S3 في AWS\nprint('Hello from AWS - S3!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-52-1",
+          "title": "تمرين أساسي: S3",
+          "description": "قم بتطبيق ما تعلمته عن S3 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن S3 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن S3",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن S3",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-52-2",
+          "title": "تمرين متوسط: S3",
+          "description": "حل التمرين الثاني حول S3 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول S3 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن S3",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن S3",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-52-3",
+          "title": "تمرين متقدم: S3",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ S3.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم S3 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - S3'\nprint(my_function())",
+          "expected_output": "AWS - S3",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم S3؟",
+        "options": [
+          "تطبيق S3 في AWS",
+          "تجاهل S3 في AWS",
+          "إزالة S3 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم S3 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن S3"
+        }
+      ]
+    },
+    {
+      "id": "aws-53",
+      "title": "AWS: Lambda - الجزء 53",
+      "description": "تعلم Lambda في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Lambda في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Lambda. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Lambda في AWS\nprint('Hello from AWS - Lambda!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-53-1",
+          "title": "تمرين أساسي: Lambda",
+          "description": "قم بتطبيق ما تعلمته عن Lambda في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Lambda في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Lambda",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Lambda",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-53-2",
+          "title": "تمرين متوسط: Lambda",
+          "description": "حل التمرين الثاني حول Lambda في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Lambda في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Lambda",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Lambda",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-53-3",
+          "title": "تمرين متقدم: Lambda",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Lambda.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Lambda في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - Lambda'\nprint(my_function())",
+          "expected_output": "AWS - Lambda",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم Lambda؟",
+        "options": [
+          "تطبيق Lambda في AWS",
+          "تجاهل Lambda في AWS",
+          "إزالة Lambda من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Lambda هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Lambda"
+        }
+      ]
+    },
+    {
+      "id": "aws-54",
+      "title": "AWS: DynamoDB - الجزء 54",
+      "description": "تعلم DynamoDB في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DynamoDB في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DynamoDB. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DynamoDB في AWS\nprint('Hello from AWS - DynamoDB!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-54-1",
+          "title": "تمرين أساسي: DynamoDB",
+          "description": "قم بتطبيق ما تعلمته عن DynamoDB في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DynamoDB في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DynamoDB",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DynamoDB",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-54-2",
+          "title": "تمرين متوسط: DynamoDB",
+          "description": "حل التمرين الثاني حول DynamoDB في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DynamoDB في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DynamoDB",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DynamoDB",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-54-3",
+          "title": "تمرين متقدم: DynamoDB",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DynamoDB.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DynamoDB في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - DynamoDB'\nprint(my_function())",
+          "expected_output": "AWS - DynamoDB",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم DynamoDB؟",
+        "options": [
+          "تطبيق DynamoDB في AWS",
+          "تجاهل DynamoDB في AWS",
+          "إزالة DynamoDB من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DynamoDB هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DynamoDB"
+        }
+      ]
+    },
+    {
+      "id": "aws-55",
+      "title": "AWS: RDS - الجزء 55",
+      "description": "تعلم RDS في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس RDS في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن RDS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ RDS في AWS\nprint('Hello from AWS - RDS!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-55-1",
+          "title": "تمرين أساسي: RDS",
+          "description": "قم بتطبيق ما تعلمته عن RDS في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن RDS في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن RDS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن RDS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-55-2",
+          "title": "تمرين متوسط: RDS",
+          "description": "حل التمرين الثاني حول RDS في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول RDS في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن RDS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن RDS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-55-3",
+          "title": "تمرين متقدم: RDS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ RDS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم RDS في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - RDS'\nprint(my_function())",
+          "expected_output": "AWS - RDS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم RDS؟",
+        "options": [
+          "تطبيق RDS في AWS",
+          "تجاهل RDS في AWS",
+          "إزالة RDS من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم RDS هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن RDS"
+        }
+      ]
+    },
+    {
+      "id": "aws-56",
+      "title": "AWS: CloudFront - الجزء 56",
+      "description": "تعلم CloudFront في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudFront في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudFront. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudFront في AWS\nprint('Hello from AWS - CloudFront!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-56-1",
+          "title": "تمرين أساسي: CloudFront",
+          "description": "قم بتطبيق ما تعلمته عن CloudFront في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudFront في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudFront",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudFront",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-56-2",
+          "title": "تمرين متوسط: CloudFront",
+          "description": "حل التمرين الثاني حول CloudFront في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudFront في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFront",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFront",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-56-3",
+          "title": "تمرين متقدم: CloudFront",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudFront.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudFront في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudFront'\nprint(my_function())",
+          "expected_output": "AWS - CloudFront",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudFront؟",
+        "options": [
+          "تطبيق CloudFront في AWS",
+          "تجاهل CloudFront في AWS",
+          "إزالة CloudFront من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudFront هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudFront"
+        }
+      ]
+    },
+    {
+      "id": "aws-57",
+      "title": "AWS: Route53 - الجزء 57",
+      "description": "تعلم Route53 في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Route53 في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Route53. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Route53 في AWS\nprint('Hello from AWS - Route53!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-57-1",
+          "title": "تمرين أساسي: Route53",
+          "description": "قم بتطبيق ما تعلمته عن Route53 في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Route53 في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Route53",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Route53",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-57-2",
+          "title": "تمرين متوسط: Route53",
+          "description": "حل التمرين الثاني حول Route53 في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Route53 في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Route53",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Route53",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-57-3",
+          "title": "تمرين متقدم: Route53",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Route53.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Route53 في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - Route53'\nprint(my_function())",
+          "expected_output": "AWS - Route53",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم Route53؟",
+        "options": [
+          "تطبيق Route53 في AWS",
+          "تجاهل Route53 في AWS",
+          "إزالة Route53 من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Route53 هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Route53"
+        }
+      ]
+    },
+    {
+      "id": "aws-58",
+      "title": "AWS: CloudFormation - الجزء 58",
+      "description": "تعلم CloudFormation في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudFormation في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudFormation. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudFormation في AWS\nprint('Hello from AWS - CloudFormation!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-58-1",
+          "title": "تمرين أساسي: CloudFormation",
+          "description": "قم بتطبيق ما تعلمته عن CloudFormation في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudFormation في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudFormation",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudFormation",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-58-2",
+          "title": "تمرين متوسط: CloudFormation",
+          "description": "حل التمرين الثاني حول CloudFormation في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudFormation في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFormation",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudFormation",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-58-3",
+          "title": "تمرين متقدم: CloudFormation",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudFormation.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudFormation في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudFormation'\nprint(my_function())",
+          "expected_output": "AWS - CloudFormation",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudFormation؟",
+        "options": [
+          "تطبيق CloudFormation في AWS",
+          "تجاهل CloudFormation في AWS",
+          "إزالة CloudFormation من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudFormation هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudFormation"
+        }
+      ]
+    },
+    {
+      "id": "aws-59",
+      "title": "AWS: IAM - الجزء 59",
+      "description": "تعلم IAM في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس IAM في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن IAM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ IAM في AWS\nprint('Hello from AWS - IAM!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-59-1",
+          "title": "تمرين أساسي: IAM",
+          "description": "قم بتطبيق ما تعلمته عن IAM في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن IAM في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن IAM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-59-2",
+          "title": "تمرين متوسط: IAM",
+          "description": "حل التمرين الثاني حول IAM في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول IAM في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن IAM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-59-3",
+          "title": "تمرين متقدم: IAM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ IAM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم IAM في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - IAM'\nprint(my_function())",
+          "expected_output": "AWS - IAM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم IAM؟",
+        "options": [
+          "تطبيق IAM في AWS",
+          "تجاهل IAM في AWS",
+          "إزالة IAM من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم IAM هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن IAM"
+        }
+      ]
+    },
+    {
+      "id": "aws-60",
+      "title": "AWS: CloudWatch - الجزء 60",
+      "description": "تعلم CloudWatch في AWS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CloudWatch في AWS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CloudWatch. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CloudWatch في AWS\nprint('Hello from AWS - CloudWatch!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-aws-60-1",
+          "title": "تمرين أساسي: CloudWatch",
+          "description": "قم بتطبيق ما تعلمته عن CloudWatch في AWS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CloudWatch في AWS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CloudWatch",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CloudWatch",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-aws-60-2",
+          "title": "تمرين متوسط: CloudWatch",
+          "description": "حل التمرين الثاني حول CloudWatch في AWS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CloudWatch في AWS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود AWS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudWatch",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CloudWatch",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-aws-60-3",
+          "title": "تمرين متقدم: CloudWatch",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CloudWatch.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CloudWatch في AWS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'AWS - CloudWatch'\nprint(my_function())",
+          "expected_output": "AWS - CloudWatch",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في AWS، أي من التالي يتعلق بمفهوم CloudWatch؟",
+        "options": [
+          "تطبيق CloudWatch في AWS",
+          "تجاهل CloudWatch في AWS",
+          "إزالة CloudWatch من AWS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CloudWatch هو أحد المفاهيم الأساسية في AWS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CloudWatch"
+        }
+      ]
+    }
+  ]
+}

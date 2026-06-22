@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "agile-1",
+      "title": "Agile: سكروم - الجزء 1",
+      "description": "تعلم سكروم في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس سكروم في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن سكروم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ سكروم في Agile\nprint('Hello from Agile - سكروم!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-1-1",
+          "title": "تمرين أساسي: سكروم",
+          "description": "قم بتطبيق ما تعلمته عن سكروم في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن سكروم في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن سكروم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن سكروم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-1-2",
+          "title": "تمرين متوسط: سكروم",
+          "description": "حل التمرين الثاني حول سكروم في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول سكروم في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سكروم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سكروم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-1-3",
+          "title": "تمرين متقدم: سكروم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ سكروم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم سكروم في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - سكروم'\nprint(my_function())",
+          "expected_output": "Agile - سكروم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم سكروم؟",
+        "options": [
+          "تطبيق سكروم في Agile",
+          "تجاهل سكروم في Agile",
+          "إزالة سكروم من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم سكروم هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن سكروم"
+        }
+      ]
+    },
+    {
+      "id": "agile-2",
+      "title": "Agile: Kanban - الجزء 2",
+      "description": "تعلم Kanban في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Kanban في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Kanban. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Kanban في Agile\nprint('Hello from Agile - Kanban!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-2-1",
+          "title": "تمرين أساسي: Kanban",
+          "description": "قم بتطبيق ما تعلمته عن Kanban في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Kanban في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Kanban",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Kanban",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-2-2",
+          "title": "تمرين متوسط: Kanban",
+          "description": "حل التمرين الثاني حول Kanban في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Kanban في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kanban",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kanban",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-2-3",
+          "title": "تمرين متقدم: Kanban",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Kanban.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Kanban في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - Kanban'\nprint(my_function())",
+          "expected_output": "Agile - Kanban",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم Kanban؟",
+        "options": [
+          "تطبيق Kanban في Agile",
+          "تجاهل Kanban في Agile",
+          "إزالة Kanban من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Kanban هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Kanban"
+        }
+      ]
+    },
+    {
+      "id": "agile-3",
+      "title": "Agile: سباقات - الجزء 3",
+      "description": "تعلم سباقات في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس سباقات في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن سباقات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ سباقات في Agile\nprint('Hello from Agile - سباقات!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-3-1",
+          "title": "تمرين أساسي: سباقات",
+          "description": "قم بتطبيق ما تعلمته عن سباقات في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن سباقات في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن سباقات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن سباقات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-3-2",
+          "title": "تمرين متوسط: سباقات",
+          "description": "حل التمرين الثاني حول سباقات في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول سباقات في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سباقات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سباقات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-3-3",
+          "title": "تمرين متقدم: سباقات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ سباقات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم سباقات في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - سباقات'\nprint(my_function())",
+          "expected_output": "Agile - سباقات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم سباقات؟",
+        "options": [
+          "تطبيق سباقات في Agile",
+          "تجاهل سباقات في Agile",
+          "إزالة سباقات من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم سباقات هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن سباقات"
+        }
+      ]
+    },
+    {
+      "id": "agile-4",
+      "title": "Agile: قصص المستخدم - الجزء 4",
+      "description": "تعلم قصص المستخدم في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس قصص المستخدم في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن قصص المستخدم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ قصص المستخدم في Agile\nprint('Hello from Agile - قصص المستخدم!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-4-1",
+          "title": "تمرين أساسي: قصص المستخدم",
+          "description": "قم بتطبيق ما تعلمته عن قصص المستخدم في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن قصص المستخدم في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن قصص المستخدم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن قصص المستخدم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-4-2",
+          "title": "تمرين متوسط: قصص المستخدم",
+          "description": "حل التمرين الثاني حول قصص المستخدم في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول قصص المستخدم في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قصص المستخدم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قصص المستخدم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-4-3",
+          "title": "تمرين متقدم: قصص المستخدم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ قصص المستخدم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم قصص المستخدم في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - قصص المستخدم'\nprint(my_function())",
+          "expected_output": "Agile - قصص المستخدم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم قصص المستخدم؟",
+        "options": [
+          "تطبيق قصص المستخدم في Agile",
+          "تجاهل قصص المستخدم في Agile",
+          "إزالة قصص المستخدم من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم قصص المستخدم هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن قصص المستخدم"
+        }
+      ]
+    },
+    {
+      "id": "agile-5",
+      "title": "Agile: التخطيط - الجزء 5",
+      "description": "تعلم التخطيط في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التخطيط في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التخطيط. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التخطيط في Agile\nprint('Hello from Agile - التخطيط!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-5-1",
+          "title": "تمرين أساسي: التخطيط",
+          "description": "قم بتطبيق ما تعلمته عن التخطيط في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التخطيط في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التخطيط",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التخطيط",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-5-2",
+          "title": "تمرين متوسط: التخطيط",
+          "description": "حل التمرين الثاني حول التخطيط في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التخطيط في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخطيط",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخطيط",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-5-3",
+          "title": "تمرين متقدم: التخطيط",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التخطيط.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التخطيط في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التخطيط'\nprint(my_function())",
+          "expected_output": "Agile - التخطيط",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التخطيط؟",
+        "options": [
+          "تطبيق التخطيط في Agile",
+          "تجاهل التخطيط في Agile",
+          "إزالة التخطيط من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التخطيط هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التخطيط"
+        }
+      ]
+    },
+    {
+      "id": "agile-6",
+      "title": "Agile: المراجعة - الجزء 6",
+      "description": "تعلم المراجعة في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراجعة في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراجعة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراجعة في Agile\nprint('Hello from Agile - المراجعة!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-6-1",
+          "title": "تمرين أساسي: المراجعة",
+          "description": "قم بتطبيق ما تعلمته عن المراجعة في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراجعة في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراجعة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراجعة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-6-2",
+          "title": "تمرين متوسط: المراجعة",
+          "description": "حل التمرين الثاني حول المراجعة في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراجعة في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراجعة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراجعة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-6-3",
+          "title": "تمرين متقدم: المراجعة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراجعة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراجعة في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - المراجعة'\nprint(my_function())",
+          "expected_output": "Agile - المراجعة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم المراجعة؟",
+        "options": [
+          "تطبيق المراجعة في Agile",
+          "تجاهل المراجعة في Agile",
+          "إزالة المراجعة من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراجعة هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراجعة"
+        }
+      ]
+    },
+    {
+      "id": "agile-7",
+      "title": "Agile: الأثر رجعي - الجزء 7",
+      "description": "تعلم الأثر رجعي في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأثر رجعي في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأثر رجعي. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأثر رجعي في Agile\nprint('Hello from Agile - الأثر رجعي!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-7-1",
+          "title": "تمرين أساسي: الأثر رجعي",
+          "description": "قم بتطبيق ما تعلمته عن الأثر رجعي في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأثر رجعي في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأثر رجعي",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأثر رجعي",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-7-2",
+          "title": "تمرين متوسط: الأثر رجعي",
+          "description": "حل التمرين الثاني حول الأثر رجعي في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأثر رجعي في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأثر رجعي",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأثر رجعي",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-7-3",
+          "title": "تمرين متقدم: الأثر رجعي",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأثر رجعي.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأثر رجعي في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - الأثر رجعي'\nprint(my_function())",
+          "expected_output": "Agile - الأثر رجعي",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم الأثر رجعي؟",
+        "options": [
+          "تطبيق الأثر رجعي في Agile",
+          "تجاهل الأثر رجعي في Agile",
+          "إزالة الأثر رجعي من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأثر رجعي هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأثر رجعي"
+        }
+      ]
+    },
+    {
+      "id": "agile-8",
+      "title": "Agile: القيادة - الجزء 8",
+      "description": "تعلم القيادة في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس القيادة في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن القيادة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ القيادة في Agile\nprint('Hello from Agile - القيادة!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-8-1",
+          "title": "تمرين أساسي: القيادة",
+          "description": "قم بتطبيق ما تعلمته عن القيادة في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن القيادة في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن القيادة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن القيادة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-8-2",
+          "title": "تمرين متوسط: القيادة",
+          "description": "حل التمرين الثاني حول القيادة في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول القيادة في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القيادة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القيادة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-8-3",
+          "title": "تمرين متقدم: القيادة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ القيادة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم القيادة في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - القيادة'\nprint(my_function())",
+          "expected_output": "Agile - القيادة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم القيادة؟",
+        "options": [
+          "تطبيق القيادة في Agile",
+          "تجاهل القيادة في Agile",
+          "إزالة القيادة من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم القيادة هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن القيادة"
+        }
+      ]
+    },
+    {
+      "id": "agile-9",
+      "title": "Agile: التعاون - الجزء 9",
+      "description": "تعلم التعاون في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التعاون في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التعاون. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التعاون في Agile\nprint('Hello from Agile - التعاون!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-9-1",
+          "title": "تمرين أساسي: التعاون",
+          "description": "قم بتطبيق ما تعلمته عن التعاون في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التعاون في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التعاون",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التعاون",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-9-2",
+          "title": "تمرين متوسط: التعاون",
+          "description": "حل التمرين الثاني حول التعاون في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التعاون في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التعاون",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التعاون",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-9-3",
+          "title": "تمرين متقدم: التعاون",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التعاون.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التعاون في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التعاون'\nprint(my_function())",
+          "expected_output": "Agile - التعاون",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التعاون؟",
+        "options": [
+          "تطبيق التعاون في Agile",
+          "تجاهل التعاون في Agile",
+          "إزالة التعاون من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التعاون هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التعاون"
+        }
+      ]
+    },
+    {
+      "id": "agile-10",
+      "title": "Agile: التسليم المستمر - الجزء 10",
+      "description": "تعلم التسليم المستمر في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التسليم المستمر في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التسليم المستمر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التسليم المستمر في Agile\nprint('Hello from Agile - التسليم المستمر!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-10-1",
+          "title": "تمرين أساسي: التسليم المستمر",
+          "description": "قم بتطبيق ما تعلمته عن التسليم المستمر في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التسليم المستمر في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التسليم المستمر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التسليم المستمر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-10-2",
+          "title": "تمرين متوسط: التسليم المستمر",
+          "description": "حل التمرين الثاني حول التسليم المستمر في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التسليم المستمر في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم المستمر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم المستمر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-10-3",
+          "title": "تمرين متقدم: التسليم المستمر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التسليم المستمر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التسليم المستمر في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التسليم المستمر'\nprint(my_function())",
+          "expected_output": "Agile - التسليم المستمر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التسليم المستمر؟",
+        "options": [
+          "تطبيق التسليم المستمر في Agile",
+          "تجاهل التسليم المستمر في Agile",
+          "إزالة التسليم المستمر من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التسليم المستمر هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التسليم المستمر"
+        }
+      ]
+    },
+    {
+      "id": "agile-11",
+      "title": "Agile: سكروم - الجزء 11",
+      "description": "تعلم سكروم في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس سكروم في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن سكروم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ سكروم في Agile\nprint('Hello from Agile - سكروم!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-11-1",
+          "title": "تمرين أساسي: سكروم",
+          "description": "قم بتطبيق ما تعلمته عن سكروم في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن سكروم في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن سكروم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن سكروم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-11-2",
+          "title": "تمرين متوسط: سكروم",
+          "description": "حل التمرين الثاني حول سكروم في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول سكروم في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سكروم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سكروم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-11-3",
+          "title": "تمرين متقدم: سكروم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ سكروم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم سكروم في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - سكروم'\nprint(my_function())",
+          "expected_output": "Agile - سكروم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم سكروم؟",
+        "options": [
+          "تطبيق سكروم في Agile",
+          "تجاهل سكروم في Agile",
+          "إزالة سكروم من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم سكروم هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن سكروم"
+        }
+      ]
+    },
+    {
+      "id": "agile-12",
+      "title": "Agile: Kanban - الجزء 12",
+      "description": "تعلم Kanban في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Kanban في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Kanban. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Kanban في Agile\nprint('Hello from Agile - Kanban!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-12-1",
+          "title": "تمرين أساسي: Kanban",
+          "description": "قم بتطبيق ما تعلمته عن Kanban في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Kanban في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Kanban",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Kanban",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-12-2",
+          "title": "تمرين متوسط: Kanban",
+          "description": "حل التمرين الثاني حول Kanban في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Kanban في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kanban",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kanban",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-12-3",
+          "title": "تمرين متقدم: Kanban",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Kanban.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Kanban في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - Kanban'\nprint(my_function())",
+          "expected_output": "Agile - Kanban",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم Kanban؟",
+        "options": [
+          "تطبيق Kanban في Agile",
+          "تجاهل Kanban في Agile",
+          "إزالة Kanban من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Kanban هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Kanban"
+        }
+      ]
+    },
+    {
+      "id": "agile-13",
+      "title": "Agile: سباقات - الجزء 13",
+      "description": "تعلم سباقات في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس سباقات في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن سباقات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ سباقات في Agile\nprint('Hello from Agile - سباقات!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-13-1",
+          "title": "تمرين أساسي: سباقات",
+          "description": "قم بتطبيق ما تعلمته عن سباقات في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن سباقات في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن سباقات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن سباقات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-13-2",
+          "title": "تمرين متوسط: سباقات",
+          "description": "حل التمرين الثاني حول سباقات في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول سباقات في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سباقات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سباقات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-13-3",
+          "title": "تمرين متقدم: سباقات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ سباقات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم سباقات في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - سباقات'\nprint(my_function())",
+          "expected_output": "Agile - سباقات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم سباقات؟",
+        "options": [
+          "تطبيق سباقات في Agile",
+          "تجاهل سباقات في Agile",
+          "إزالة سباقات من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم سباقات هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن سباقات"
+        }
+      ]
+    },
+    {
+      "id": "agile-14",
+      "title": "Agile: قصص المستخدم - الجزء 14",
+      "description": "تعلم قصص المستخدم في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس قصص المستخدم في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن قصص المستخدم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ قصص المستخدم في Agile\nprint('Hello from Agile - قصص المستخدم!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-14-1",
+          "title": "تمرين أساسي: قصص المستخدم",
+          "description": "قم بتطبيق ما تعلمته عن قصص المستخدم في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن قصص المستخدم في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن قصص المستخدم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن قصص المستخدم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-14-2",
+          "title": "تمرين متوسط: قصص المستخدم",
+          "description": "حل التمرين الثاني حول قصص المستخدم في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول قصص المستخدم في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قصص المستخدم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قصص المستخدم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-14-3",
+          "title": "تمرين متقدم: قصص المستخدم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ قصص المستخدم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم قصص المستخدم في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - قصص المستخدم'\nprint(my_function())",
+          "expected_output": "Agile - قصص المستخدم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم قصص المستخدم؟",
+        "options": [
+          "تطبيق قصص المستخدم في Agile",
+          "تجاهل قصص المستخدم في Agile",
+          "إزالة قصص المستخدم من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم قصص المستخدم هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن قصص المستخدم"
+        }
+      ]
+    },
+    {
+      "id": "agile-15",
+      "title": "Agile: التخطيط - الجزء 15",
+      "description": "تعلم التخطيط في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التخطيط في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التخطيط. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التخطيط في Agile\nprint('Hello from Agile - التخطيط!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-15-1",
+          "title": "تمرين أساسي: التخطيط",
+          "description": "قم بتطبيق ما تعلمته عن التخطيط في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التخطيط في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التخطيط",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التخطيط",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-15-2",
+          "title": "تمرين متوسط: التخطيط",
+          "description": "حل التمرين الثاني حول التخطيط في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التخطيط في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخطيط",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخطيط",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-15-3",
+          "title": "تمرين متقدم: التخطيط",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التخطيط.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التخطيط في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التخطيط'\nprint(my_function())",
+          "expected_output": "Agile - التخطيط",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التخطيط؟",
+        "options": [
+          "تطبيق التخطيط في Agile",
+          "تجاهل التخطيط في Agile",
+          "إزالة التخطيط من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التخطيط هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التخطيط"
+        }
+      ]
+    },
+    {
+      "id": "agile-16",
+      "title": "Agile: المراجعة - الجزء 16",
+      "description": "تعلم المراجعة في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراجعة في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراجعة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراجعة في Agile\nprint('Hello from Agile - المراجعة!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-16-1",
+          "title": "تمرين أساسي: المراجعة",
+          "description": "قم بتطبيق ما تعلمته عن المراجعة في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراجعة في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراجعة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراجعة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-16-2",
+          "title": "تمرين متوسط: المراجعة",
+          "description": "حل التمرين الثاني حول المراجعة في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراجعة في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراجعة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراجعة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-16-3",
+          "title": "تمرين متقدم: المراجعة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراجعة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراجعة في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - المراجعة'\nprint(my_function())",
+          "expected_output": "Agile - المراجعة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم المراجعة؟",
+        "options": [
+          "تطبيق المراجعة في Agile",
+          "تجاهل المراجعة في Agile",
+          "إزالة المراجعة من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراجعة هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراجعة"
+        }
+      ]
+    },
+    {
+      "id": "agile-17",
+      "title": "Agile: الأثر رجعي - الجزء 17",
+      "description": "تعلم الأثر رجعي في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأثر رجعي في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأثر رجعي. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأثر رجعي في Agile\nprint('Hello from Agile - الأثر رجعي!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-17-1",
+          "title": "تمرين أساسي: الأثر رجعي",
+          "description": "قم بتطبيق ما تعلمته عن الأثر رجعي في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأثر رجعي في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأثر رجعي",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأثر رجعي",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-17-2",
+          "title": "تمرين متوسط: الأثر رجعي",
+          "description": "حل التمرين الثاني حول الأثر رجعي في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأثر رجعي في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأثر رجعي",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأثر رجعي",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-17-3",
+          "title": "تمرين متقدم: الأثر رجعي",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأثر رجعي.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأثر رجعي في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - الأثر رجعي'\nprint(my_function())",
+          "expected_output": "Agile - الأثر رجعي",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم الأثر رجعي؟",
+        "options": [
+          "تطبيق الأثر رجعي في Agile",
+          "تجاهل الأثر رجعي في Agile",
+          "إزالة الأثر رجعي من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأثر رجعي هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأثر رجعي"
+        }
+      ]
+    },
+    {
+      "id": "agile-18",
+      "title": "Agile: القيادة - الجزء 18",
+      "description": "تعلم القيادة في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس القيادة في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن القيادة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ القيادة في Agile\nprint('Hello from Agile - القيادة!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-18-1",
+          "title": "تمرين أساسي: القيادة",
+          "description": "قم بتطبيق ما تعلمته عن القيادة في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن القيادة في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن القيادة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن القيادة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-18-2",
+          "title": "تمرين متوسط: القيادة",
+          "description": "حل التمرين الثاني حول القيادة في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول القيادة في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القيادة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القيادة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-18-3",
+          "title": "تمرين متقدم: القيادة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ القيادة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم القيادة في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - القيادة'\nprint(my_function())",
+          "expected_output": "Agile - القيادة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم القيادة؟",
+        "options": [
+          "تطبيق القيادة في Agile",
+          "تجاهل القيادة في Agile",
+          "إزالة القيادة من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم القيادة هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن القيادة"
+        }
+      ]
+    },
+    {
+      "id": "agile-19",
+      "title": "Agile: التعاون - الجزء 19",
+      "description": "تعلم التعاون في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التعاون في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التعاون. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التعاون في Agile\nprint('Hello from Agile - التعاون!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-19-1",
+          "title": "تمرين أساسي: التعاون",
+          "description": "قم بتطبيق ما تعلمته عن التعاون في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التعاون في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التعاون",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التعاون",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-19-2",
+          "title": "تمرين متوسط: التعاون",
+          "description": "حل التمرين الثاني حول التعاون في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التعاون في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التعاون",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التعاون",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-19-3",
+          "title": "تمرين متقدم: التعاون",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التعاون.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التعاون في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التعاون'\nprint(my_function())",
+          "expected_output": "Agile - التعاون",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التعاون؟",
+        "options": [
+          "تطبيق التعاون في Agile",
+          "تجاهل التعاون في Agile",
+          "إزالة التعاون من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التعاون هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التعاون"
+        }
+      ]
+    },
+    {
+      "id": "agile-20",
+      "title": "Agile: التسليم المستمر - الجزء 20",
+      "description": "تعلم التسليم المستمر في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التسليم المستمر في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التسليم المستمر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التسليم المستمر في Agile\nprint('Hello from Agile - التسليم المستمر!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-20-1",
+          "title": "تمرين أساسي: التسليم المستمر",
+          "description": "قم بتطبيق ما تعلمته عن التسليم المستمر في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التسليم المستمر في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التسليم المستمر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التسليم المستمر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-20-2",
+          "title": "تمرين متوسط: التسليم المستمر",
+          "description": "حل التمرين الثاني حول التسليم المستمر في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التسليم المستمر في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم المستمر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم المستمر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-20-3",
+          "title": "تمرين متقدم: التسليم المستمر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التسليم المستمر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التسليم المستمر في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التسليم المستمر'\nprint(my_function())",
+          "expected_output": "Agile - التسليم المستمر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التسليم المستمر؟",
+        "options": [
+          "تطبيق التسليم المستمر في Agile",
+          "تجاهل التسليم المستمر في Agile",
+          "إزالة التسليم المستمر من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التسليم المستمر هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التسليم المستمر"
+        }
+      ]
+    },
+    {
+      "id": "agile-21",
+      "title": "Agile: سكروم - الجزء 21",
+      "description": "تعلم سكروم في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس سكروم في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن سكروم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ سكروم في Agile\nprint('Hello from Agile - سكروم!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-21-1",
+          "title": "تمرين أساسي: سكروم",
+          "description": "قم بتطبيق ما تعلمته عن سكروم في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن سكروم في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن سكروم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن سكروم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-21-2",
+          "title": "تمرين متوسط: سكروم",
+          "description": "حل التمرين الثاني حول سكروم في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول سكروم في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سكروم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سكروم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-21-3",
+          "title": "تمرين متقدم: سكروم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ سكروم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم سكروم في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - سكروم'\nprint(my_function())",
+          "expected_output": "Agile - سكروم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم سكروم؟",
+        "options": [
+          "تطبيق سكروم في Agile",
+          "تجاهل سكروم في Agile",
+          "إزالة سكروم من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم سكروم هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن سكروم"
+        }
+      ]
+    },
+    {
+      "id": "agile-22",
+      "title": "Agile: Kanban - الجزء 22",
+      "description": "تعلم Kanban في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Kanban في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Kanban. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Kanban في Agile\nprint('Hello from Agile - Kanban!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-22-1",
+          "title": "تمرين أساسي: Kanban",
+          "description": "قم بتطبيق ما تعلمته عن Kanban في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Kanban في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Kanban",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Kanban",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-22-2",
+          "title": "تمرين متوسط: Kanban",
+          "description": "حل التمرين الثاني حول Kanban في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Kanban في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kanban",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kanban",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-22-3",
+          "title": "تمرين متقدم: Kanban",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Kanban.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Kanban في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - Kanban'\nprint(my_function())",
+          "expected_output": "Agile - Kanban",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم Kanban؟",
+        "options": [
+          "تطبيق Kanban في Agile",
+          "تجاهل Kanban في Agile",
+          "إزالة Kanban من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Kanban هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Kanban"
+        }
+      ]
+    },
+    {
+      "id": "agile-23",
+      "title": "Agile: سباقات - الجزء 23",
+      "description": "تعلم سباقات في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس سباقات في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن سباقات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ سباقات في Agile\nprint('Hello from Agile - سباقات!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-23-1",
+          "title": "تمرين أساسي: سباقات",
+          "description": "قم بتطبيق ما تعلمته عن سباقات في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن سباقات في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن سباقات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن سباقات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-23-2",
+          "title": "تمرين متوسط: سباقات",
+          "description": "حل التمرين الثاني حول سباقات في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول سباقات في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سباقات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سباقات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-23-3",
+          "title": "تمرين متقدم: سباقات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ سباقات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم سباقات في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - سباقات'\nprint(my_function())",
+          "expected_output": "Agile - سباقات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم سباقات؟",
+        "options": [
+          "تطبيق سباقات في Agile",
+          "تجاهل سباقات في Agile",
+          "إزالة سباقات من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم سباقات هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن سباقات"
+        }
+      ]
+    },
+    {
+      "id": "agile-24",
+      "title": "Agile: قصص المستخدم - الجزء 24",
+      "description": "تعلم قصص المستخدم في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس قصص المستخدم في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن قصص المستخدم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ قصص المستخدم في Agile\nprint('Hello from Agile - قصص المستخدم!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-24-1",
+          "title": "تمرين أساسي: قصص المستخدم",
+          "description": "قم بتطبيق ما تعلمته عن قصص المستخدم في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن قصص المستخدم في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن قصص المستخدم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن قصص المستخدم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-24-2",
+          "title": "تمرين متوسط: قصص المستخدم",
+          "description": "حل التمرين الثاني حول قصص المستخدم في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول قصص المستخدم في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قصص المستخدم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قصص المستخدم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-24-3",
+          "title": "تمرين متقدم: قصص المستخدم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ قصص المستخدم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم قصص المستخدم في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - قصص المستخدم'\nprint(my_function())",
+          "expected_output": "Agile - قصص المستخدم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم قصص المستخدم؟",
+        "options": [
+          "تطبيق قصص المستخدم في Agile",
+          "تجاهل قصص المستخدم في Agile",
+          "إزالة قصص المستخدم من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم قصص المستخدم هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن قصص المستخدم"
+        }
+      ]
+    },
+    {
+      "id": "agile-25",
+      "title": "Agile: التخطيط - الجزء 25",
+      "description": "تعلم التخطيط في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التخطيط في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التخطيط. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التخطيط في Agile\nprint('Hello from Agile - التخطيط!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-25-1",
+          "title": "تمرين أساسي: التخطيط",
+          "description": "قم بتطبيق ما تعلمته عن التخطيط في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التخطيط في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التخطيط",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التخطيط",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-25-2",
+          "title": "تمرين متوسط: التخطيط",
+          "description": "حل التمرين الثاني حول التخطيط في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التخطيط في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخطيط",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخطيط",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-25-3",
+          "title": "تمرين متقدم: التخطيط",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التخطيط.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التخطيط في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التخطيط'\nprint(my_function())",
+          "expected_output": "Agile - التخطيط",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التخطيط؟",
+        "options": [
+          "تطبيق التخطيط في Agile",
+          "تجاهل التخطيط في Agile",
+          "إزالة التخطيط من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التخطيط هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التخطيط"
+        }
+      ]
+    },
+    {
+      "id": "agile-26",
+      "title": "Agile: المراجعة - الجزء 26",
+      "description": "تعلم المراجعة في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراجعة في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراجعة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراجعة في Agile\nprint('Hello from Agile - المراجعة!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-26-1",
+          "title": "تمرين أساسي: المراجعة",
+          "description": "قم بتطبيق ما تعلمته عن المراجعة في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراجعة في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراجعة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراجعة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-26-2",
+          "title": "تمرين متوسط: المراجعة",
+          "description": "حل التمرين الثاني حول المراجعة في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراجعة في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراجعة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراجعة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-26-3",
+          "title": "تمرين متقدم: المراجعة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراجعة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراجعة في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - المراجعة'\nprint(my_function())",
+          "expected_output": "Agile - المراجعة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم المراجعة؟",
+        "options": [
+          "تطبيق المراجعة في Agile",
+          "تجاهل المراجعة في Agile",
+          "إزالة المراجعة من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراجعة هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراجعة"
+        }
+      ]
+    },
+    {
+      "id": "agile-27",
+      "title": "Agile: الأثر رجعي - الجزء 27",
+      "description": "تعلم الأثر رجعي في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأثر رجعي في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأثر رجعي. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأثر رجعي في Agile\nprint('Hello from Agile - الأثر رجعي!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-27-1",
+          "title": "تمرين أساسي: الأثر رجعي",
+          "description": "قم بتطبيق ما تعلمته عن الأثر رجعي في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأثر رجعي في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأثر رجعي",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأثر رجعي",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-27-2",
+          "title": "تمرين متوسط: الأثر رجعي",
+          "description": "حل التمرين الثاني حول الأثر رجعي في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأثر رجعي في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأثر رجعي",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأثر رجعي",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-27-3",
+          "title": "تمرين متقدم: الأثر رجعي",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأثر رجعي.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأثر رجعي في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - الأثر رجعي'\nprint(my_function())",
+          "expected_output": "Agile - الأثر رجعي",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم الأثر رجعي؟",
+        "options": [
+          "تطبيق الأثر رجعي في Agile",
+          "تجاهل الأثر رجعي في Agile",
+          "إزالة الأثر رجعي من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأثر رجعي هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأثر رجعي"
+        }
+      ]
+    },
+    {
+      "id": "agile-28",
+      "title": "Agile: القيادة - الجزء 28",
+      "description": "تعلم القيادة في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس القيادة في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن القيادة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ القيادة في Agile\nprint('Hello from Agile - القيادة!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-28-1",
+          "title": "تمرين أساسي: القيادة",
+          "description": "قم بتطبيق ما تعلمته عن القيادة في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن القيادة في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن القيادة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن القيادة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-28-2",
+          "title": "تمرين متوسط: القيادة",
+          "description": "حل التمرين الثاني حول القيادة في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول القيادة في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القيادة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القيادة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-28-3",
+          "title": "تمرين متقدم: القيادة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ القيادة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم القيادة في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - القيادة'\nprint(my_function())",
+          "expected_output": "Agile - القيادة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم القيادة؟",
+        "options": [
+          "تطبيق القيادة في Agile",
+          "تجاهل القيادة في Agile",
+          "إزالة القيادة من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم القيادة هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن القيادة"
+        }
+      ]
+    },
+    {
+      "id": "agile-29",
+      "title": "Agile: التعاون - الجزء 29",
+      "description": "تعلم التعاون في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التعاون في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التعاون. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التعاون في Agile\nprint('Hello from Agile - التعاون!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-29-1",
+          "title": "تمرين أساسي: التعاون",
+          "description": "قم بتطبيق ما تعلمته عن التعاون في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التعاون في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التعاون",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التعاون",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-29-2",
+          "title": "تمرين متوسط: التعاون",
+          "description": "حل التمرين الثاني حول التعاون في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التعاون في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التعاون",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التعاون",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-29-3",
+          "title": "تمرين متقدم: التعاون",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التعاون.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التعاون في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التعاون'\nprint(my_function())",
+          "expected_output": "Agile - التعاون",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التعاون؟",
+        "options": [
+          "تطبيق التعاون في Agile",
+          "تجاهل التعاون في Agile",
+          "إزالة التعاون من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التعاون هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التعاون"
+        }
+      ]
+    },
+    {
+      "id": "agile-30",
+      "title": "Agile: التسليم المستمر - الجزء 30",
+      "description": "تعلم التسليم المستمر في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التسليم المستمر في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التسليم المستمر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التسليم المستمر في Agile\nprint('Hello from Agile - التسليم المستمر!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-30-1",
+          "title": "تمرين أساسي: التسليم المستمر",
+          "description": "قم بتطبيق ما تعلمته عن التسليم المستمر في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التسليم المستمر في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التسليم المستمر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التسليم المستمر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-30-2",
+          "title": "تمرين متوسط: التسليم المستمر",
+          "description": "حل التمرين الثاني حول التسليم المستمر في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التسليم المستمر في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم المستمر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم المستمر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-30-3",
+          "title": "تمرين متقدم: التسليم المستمر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التسليم المستمر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التسليم المستمر في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التسليم المستمر'\nprint(my_function())",
+          "expected_output": "Agile - التسليم المستمر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التسليم المستمر؟",
+        "options": [
+          "تطبيق التسليم المستمر في Agile",
+          "تجاهل التسليم المستمر في Agile",
+          "إزالة التسليم المستمر من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التسليم المستمر هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التسليم المستمر"
+        }
+      ]
+    },
+    {
+      "id": "agile-31",
+      "title": "Agile: سكروم - الجزء 31",
+      "description": "تعلم سكروم في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس سكروم في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن سكروم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ سكروم في Agile\nprint('Hello from Agile - سكروم!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-31-1",
+          "title": "تمرين أساسي: سكروم",
+          "description": "قم بتطبيق ما تعلمته عن سكروم في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن سكروم في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن سكروم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن سكروم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-31-2",
+          "title": "تمرين متوسط: سكروم",
+          "description": "حل التمرين الثاني حول سكروم في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول سكروم في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سكروم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سكروم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-31-3",
+          "title": "تمرين متقدم: سكروم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ سكروم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم سكروم في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - سكروم'\nprint(my_function())",
+          "expected_output": "Agile - سكروم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم سكروم؟",
+        "options": [
+          "تطبيق سكروم في Agile",
+          "تجاهل سكروم في Agile",
+          "إزالة سكروم من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم سكروم هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن سكروم"
+        }
+      ]
+    },
+    {
+      "id": "agile-32",
+      "title": "Agile: Kanban - الجزء 32",
+      "description": "تعلم Kanban في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Kanban في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Kanban. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Kanban في Agile\nprint('Hello from Agile - Kanban!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-32-1",
+          "title": "تمرين أساسي: Kanban",
+          "description": "قم بتطبيق ما تعلمته عن Kanban في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Kanban في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Kanban",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Kanban",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-32-2",
+          "title": "تمرين متوسط: Kanban",
+          "description": "حل التمرين الثاني حول Kanban في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Kanban في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kanban",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kanban",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-32-3",
+          "title": "تمرين متقدم: Kanban",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Kanban.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Kanban في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - Kanban'\nprint(my_function())",
+          "expected_output": "Agile - Kanban",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم Kanban؟",
+        "options": [
+          "تطبيق Kanban في Agile",
+          "تجاهل Kanban في Agile",
+          "إزالة Kanban من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Kanban هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Kanban"
+        }
+      ]
+    },
+    {
+      "id": "agile-33",
+      "title": "Agile: سباقات - الجزء 33",
+      "description": "تعلم سباقات في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس سباقات في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن سباقات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ سباقات في Agile\nprint('Hello from Agile - سباقات!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-33-1",
+          "title": "تمرين أساسي: سباقات",
+          "description": "قم بتطبيق ما تعلمته عن سباقات في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن سباقات في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن سباقات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن سباقات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-33-2",
+          "title": "تمرين متوسط: سباقات",
+          "description": "حل التمرين الثاني حول سباقات في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول سباقات في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سباقات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سباقات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-33-3",
+          "title": "تمرين متقدم: سباقات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ سباقات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم سباقات في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - سباقات'\nprint(my_function())",
+          "expected_output": "Agile - سباقات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم سباقات؟",
+        "options": [
+          "تطبيق سباقات في Agile",
+          "تجاهل سباقات في Agile",
+          "إزالة سباقات من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم سباقات هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن سباقات"
+        }
+      ]
+    },
+    {
+      "id": "agile-34",
+      "title": "Agile: قصص المستخدم - الجزء 34",
+      "description": "تعلم قصص المستخدم في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس قصص المستخدم في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن قصص المستخدم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ قصص المستخدم في Agile\nprint('Hello from Agile - قصص المستخدم!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-34-1",
+          "title": "تمرين أساسي: قصص المستخدم",
+          "description": "قم بتطبيق ما تعلمته عن قصص المستخدم في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن قصص المستخدم في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن قصص المستخدم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن قصص المستخدم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-34-2",
+          "title": "تمرين متوسط: قصص المستخدم",
+          "description": "حل التمرين الثاني حول قصص المستخدم في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول قصص المستخدم في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قصص المستخدم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قصص المستخدم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-34-3",
+          "title": "تمرين متقدم: قصص المستخدم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ قصص المستخدم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم قصص المستخدم في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - قصص المستخدم'\nprint(my_function())",
+          "expected_output": "Agile - قصص المستخدم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم قصص المستخدم؟",
+        "options": [
+          "تطبيق قصص المستخدم في Agile",
+          "تجاهل قصص المستخدم في Agile",
+          "إزالة قصص المستخدم من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم قصص المستخدم هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن قصص المستخدم"
+        }
+      ]
+    },
+    {
+      "id": "agile-35",
+      "title": "Agile: التخطيط - الجزء 35",
+      "description": "تعلم التخطيط في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التخطيط في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التخطيط. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التخطيط في Agile\nprint('Hello from Agile - التخطيط!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-35-1",
+          "title": "تمرين أساسي: التخطيط",
+          "description": "قم بتطبيق ما تعلمته عن التخطيط في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التخطيط في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التخطيط",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التخطيط",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-35-2",
+          "title": "تمرين متوسط: التخطيط",
+          "description": "حل التمرين الثاني حول التخطيط في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التخطيط في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخطيط",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخطيط",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-35-3",
+          "title": "تمرين متقدم: التخطيط",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التخطيط.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التخطيط في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التخطيط'\nprint(my_function())",
+          "expected_output": "Agile - التخطيط",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التخطيط؟",
+        "options": [
+          "تطبيق التخطيط في Agile",
+          "تجاهل التخطيط في Agile",
+          "إزالة التخطيط من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التخطيط هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التخطيط"
+        }
+      ]
+    },
+    {
+      "id": "agile-36",
+      "title": "Agile: المراجعة - الجزء 36",
+      "description": "تعلم المراجعة في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراجعة في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراجعة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراجعة في Agile\nprint('Hello from Agile - المراجعة!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-36-1",
+          "title": "تمرين أساسي: المراجعة",
+          "description": "قم بتطبيق ما تعلمته عن المراجعة في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراجعة في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراجعة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراجعة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-36-2",
+          "title": "تمرين متوسط: المراجعة",
+          "description": "حل التمرين الثاني حول المراجعة في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراجعة في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراجعة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراجعة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-36-3",
+          "title": "تمرين متقدم: المراجعة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراجعة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراجعة في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - المراجعة'\nprint(my_function())",
+          "expected_output": "Agile - المراجعة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم المراجعة؟",
+        "options": [
+          "تطبيق المراجعة في Agile",
+          "تجاهل المراجعة في Agile",
+          "إزالة المراجعة من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراجعة هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراجعة"
+        }
+      ]
+    },
+    {
+      "id": "agile-37",
+      "title": "Agile: الأثر رجعي - الجزء 37",
+      "description": "تعلم الأثر رجعي في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأثر رجعي في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأثر رجعي. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأثر رجعي في Agile\nprint('Hello from Agile - الأثر رجعي!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-37-1",
+          "title": "تمرين أساسي: الأثر رجعي",
+          "description": "قم بتطبيق ما تعلمته عن الأثر رجعي في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأثر رجعي في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأثر رجعي",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأثر رجعي",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-37-2",
+          "title": "تمرين متوسط: الأثر رجعي",
+          "description": "حل التمرين الثاني حول الأثر رجعي في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأثر رجعي في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأثر رجعي",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأثر رجعي",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-37-3",
+          "title": "تمرين متقدم: الأثر رجعي",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأثر رجعي.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأثر رجعي في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - الأثر رجعي'\nprint(my_function())",
+          "expected_output": "Agile - الأثر رجعي",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم الأثر رجعي؟",
+        "options": [
+          "تطبيق الأثر رجعي في Agile",
+          "تجاهل الأثر رجعي في Agile",
+          "إزالة الأثر رجعي من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأثر رجعي هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأثر رجعي"
+        }
+      ]
+    },
+    {
+      "id": "agile-38",
+      "title": "Agile: القيادة - الجزء 38",
+      "description": "تعلم القيادة في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس القيادة في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن القيادة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ القيادة في Agile\nprint('Hello from Agile - القيادة!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-38-1",
+          "title": "تمرين أساسي: القيادة",
+          "description": "قم بتطبيق ما تعلمته عن القيادة في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن القيادة في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن القيادة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن القيادة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-38-2",
+          "title": "تمرين متوسط: القيادة",
+          "description": "حل التمرين الثاني حول القيادة في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول القيادة في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القيادة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القيادة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-38-3",
+          "title": "تمرين متقدم: القيادة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ القيادة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم القيادة في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - القيادة'\nprint(my_function())",
+          "expected_output": "Agile - القيادة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم القيادة؟",
+        "options": [
+          "تطبيق القيادة في Agile",
+          "تجاهل القيادة في Agile",
+          "إزالة القيادة من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم القيادة هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن القيادة"
+        }
+      ]
+    },
+    {
+      "id": "agile-39",
+      "title": "Agile: التعاون - الجزء 39",
+      "description": "تعلم التعاون في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التعاون في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التعاون. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التعاون في Agile\nprint('Hello from Agile - التعاون!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-39-1",
+          "title": "تمرين أساسي: التعاون",
+          "description": "قم بتطبيق ما تعلمته عن التعاون في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التعاون في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التعاون",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التعاون",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-39-2",
+          "title": "تمرين متوسط: التعاون",
+          "description": "حل التمرين الثاني حول التعاون في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التعاون في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التعاون",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التعاون",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-39-3",
+          "title": "تمرين متقدم: التعاون",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التعاون.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التعاون في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التعاون'\nprint(my_function())",
+          "expected_output": "Agile - التعاون",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التعاون؟",
+        "options": [
+          "تطبيق التعاون في Agile",
+          "تجاهل التعاون في Agile",
+          "إزالة التعاون من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التعاون هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التعاون"
+        }
+      ]
+    },
+    {
+      "id": "agile-40",
+      "title": "Agile: التسليم المستمر - الجزء 40",
+      "description": "تعلم التسليم المستمر في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التسليم المستمر في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التسليم المستمر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التسليم المستمر في Agile\nprint('Hello from Agile - التسليم المستمر!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-40-1",
+          "title": "تمرين أساسي: التسليم المستمر",
+          "description": "قم بتطبيق ما تعلمته عن التسليم المستمر في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التسليم المستمر في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التسليم المستمر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التسليم المستمر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-40-2",
+          "title": "تمرين متوسط: التسليم المستمر",
+          "description": "حل التمرين الثاني حول التسليم المستمر في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التسليم المستمر في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم المستمر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم المستمر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-40-3",
+          "title": "تمرين متقدم: التسليم المستمر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التسليم المستمر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التسليم المستمر في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التسليم المستمر'\nprint(my_function())",
+          "expected_output": "Agile - التسليم المستمر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التسليم المستمر؟",
+        "options": [
+          "تطبيق التسليم المستمر في Agile",
+          "تجاهل التسليم المستمر في Agile",
+          "إزالة التسليم المستمر من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التسليم المستمر هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التسليم المستمر"
+        }
+      ]
+    },
+    {
+      "id": "agile-41",
+      "title": "Agile: سكروم - الجزء 41",
+      "description": "تعلم سكروم في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس سكروم في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن سكروم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ سكروم في Agile\nprint('Hello from Agile - سكروم!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-41-1",
+          "title": "تمرين أساسي: سكروم",
+          "description": "قم بتطبيق ما تعلمته عن سكروم في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن سكروم في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن سكروم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن سكروم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-41-2",
+          "title": "تمرين متوسط: سكروم",
+          "description": "حل التمرين الثاني حول سكروم في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول سكروم في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سكروم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سكروم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-41-3",
+          "title": "تمرين متقدم: سكروم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ سكروم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم سكروم في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - سكروم'\nprint(my_function())",
+          "expected_output": "Agile - سكروم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم سكروم؟",
+        "options": [
+          "تطبيق سكروم في Agile",
+          "تجاهل سكروم في Agile",
+          "إزالة سكروم من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم سكروم هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن سكروم"
+        }
+      ]
+    },
+    {
+      "id": "agile-42",
+      "title": "Agile: Kanban - الجزء 42",
+      "description": "تعلم Kanban في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Kanban في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Kanban. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Kanban في Agile\nprint('Hello from Agile - Kanban!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-42-1",
+          "title": "تمرين أساسي: Kanban",
+          "description": "قم بتطبيق ما تعلمته عن Kanban في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Kanban في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Kanban",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Kanban",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-42-2",
+          "title": "تمرين متوسط: Kanban",
+          "description": "حل التمرين الثاني حول Kanban في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Kanban في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kanban",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kanban",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-42-3",
+          "title": "تمرين متقدم: Kanban",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Kanban.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Kanban في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - Kanban'\nprint(my_function())",
+          "expected_output": "Agile - Kanban",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم Kanban؟",
+        "options": [
+          "تطبيق Kanban في Agile",
+          "تجاهل Kanban في Agile",
+          "إزالة Kanban من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Kanban هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Kanban"
+        }
+      ]
+    },
+    {
+      "id": "agile-43",
+      "title": "Agile: سباقات - الجزء 43",
+      "description": "تعلم سباقات في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس سباقات في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن سباقات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ سباقات في Agile\nprint('Hello from Agile - سباقات!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-43-1",
+          "title": "تمرين أساسي: سباقات",
+          "description": "قم بتطبيق ما تعلمته عن سباقات في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن سباقات في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن سباقات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن سباقات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-43-2",
+          "title": "تمرين متوسط: سباقات",
+          "description": "حل التمرين الثاني حول سباقات في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول سباقات في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سباقات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سباقات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-43-3",
+          "title": "تمرين متقدم: سباقات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ سباقات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم سباقات في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - سباقات'\nprint(my_function())",
+          "expected_output": "Agile - سباقات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم سباقات؟",
+        "options": [
+          "تطبيق سباقات في Agile",
+          "تجاهل سباقات في Agile",
+          "إزالة سباقات من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم سباقات هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن سباقات"
+        }
+      ]
+    },
+    {
+      "id": "agile-44",
+      "title": "Agile: قصص المستخدم - الجزء 44",
+      "description": "تعلم قصص المستخدم في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس قصص المستخدم في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن قصص المستخدم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ قصص المستخدم في Agile\nprint('Hello from Agile - قصص المستخدم!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-44-1",
+          "title": "تمرين أساسي: قصص المستخدم",
+          "description": "قم بتطبيق ما تعلمته عن قصص المستخدم في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن قصص المستخدم في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن قصص المستخدم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن قصص المستخدم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-44-2",
+          "title": "تمرين متوسط: قصص المستخدم",
+          "description": "حل التمرين الثاني حول قصص المستخدم في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول قصص المستخدم في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قصص المستخدم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قصص المستخدم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-44-3",
+          "title": "تمرين متقدم: قصص المستخدم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ قصص المستخدم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم قصص المستخدم في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - قصص المستخدم'\nprint(my_function())",
+          "expected_output": "Agile - قصص المستخدم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم قصص المستخدم؟",
+        "options": [
+          "تطبيق قصص المستخدم في Agile",
+          "تجاهل قصص المستخدم في Agile",
+          "إزالة قصص المستخدم من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم قصص المستخدم هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن قصص المستخدم"
+        }
+      ]
+    },
+    {
+      "id": "agile-45",
+      "title": "Agile: التخطيط - الجزء 45",
+      "description": "تعلم التخطيط في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التخطيط في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التخطيط. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التخطيط في Agile\nprint('Hello from Agile - التخطيط!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-45-1",
+          "title": "تمرين أساسي: التخطيط",
+          "description": "قم بتطبيق ما تعلمته عن التخطيط في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التخطيط في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التخطيط",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التخطيط",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-45-2",
+          "title": "تمرين متوسط: التخطيط",
+          "description": "حل التمرين الثاني حول التخطيط في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التخطيط في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخطيط",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخطيط",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-45-3",
+          "title": "تمرين متقدم: التخطيط",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التخطيط.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التخطيط في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التخطيط'\nprint(my_function())",
+          "expected_output": "Agile - التخطيط",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التخطيط؟",
+        "options": [
+          "تطبيق التخطيط في Agile",
+          "تجاهل التخطيط في Agile",
+          "إزالة التخطيط من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التخطيط هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التخطيط"
+        }
+      ]
+    },
+    {
+      "id": "agile-46",
+      "title": "Agile: المراجعة - الجزء 46",
+      "description": "تعلم المراجعة في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراجعة في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراجعة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراجعة في Agile\nprint('Hello from Agile - المراجعة!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-46-1",
+          "title": "تمرين أساسي: المراجعة",
+          "description": "قم بتطبيق ما تعلمته عن المراجعة في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراجعة في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراجعة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراجعة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-46-2",
+          "title": "تمرين متوسط: المراجعة",
+          "description": "حل التمرين الثاني حول المراجعة في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراجعة في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراجعة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراجعة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-46-3",
+          "title": "تمرين متقدم: المراجعة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراجعة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراجعة في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - المراجعة'\nprint(my_function())",
+          "expected_output": "Agile - المراجعة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم المراجعة؟",
+        "options": [
+          "تطبيق المراجعة في Agile",
+          "تجاهل المراجعة في Agile",
+          "إزالة المراجعة من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراجعة هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراجعة"
+        }
+      ]
+    },
+    {
+      "id": "agile-47",
+      "title": "Agile: الأثر رجعي - الجزء 47",
+      "description": "تعلم الأثر رجعي في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأثر رجعي في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأثر رجعي. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأثر رجعي في Agile\nprint('Hello from Agile - الأثر رجعي!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-47-1",
+          "title": "تمرين أساسي: الأثر رجعي",
+          "description": "قم بتطبيق ما تعلمته عن الأثر رجعي في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأثر رجعي في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأثر رجعي",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأثر رجعي",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-47-2",
+          "title": "تمرين متوسط: الأثر رجعي",
+          "description": "حل التمرين الثاني حول الأثر رجعي في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأثر رجعي في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأثر رجعي",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأثر رجعي",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-47-3",
+          "title": "تمرين متقدم: الأثر رجعي",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأثر رجعي.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأثر رجعي في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - الأثر رجعي'\nprint(my_function())",
+          "expected_output": "Agile - الأثر رجعي",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم الأثر رجعي؟",
+        "options": [
+          "تطبيق الأثر رجعي في Agile",
+          "تجاهل الأثر رجعي في Agile",
+          "إزالة الأثر رجعي من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأثر رجعي هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأثر رجعي"
+        }
+      ]
+    },
+    {
+      "id": "agile-48",
+      "title": "Agile: القيادة - الجزء 48",
+      "description": "تعلم القيادة في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس القيادة في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن القيادة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ القيادة في Agile\nprint('Hello from Agile - القيادة!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-48-1",
+          "title": "تمرين أساسي: القيادة",
+          "description": "قم بتطبيق ما تعلمته عن القيادة في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن القيادة في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن القيادة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن القيادة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-48-2",
+          "title": "تمرين متوسط: القيادة",
+          "description": "حل التمرين الثاني حول القيادة في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول القيادة في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القيادة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القيادة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-48-3",
+          "title": "تمرين متقدم: القيادة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ القيادة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم القيادة في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - القيادة'\nprint(my_function())",
+          "expected_output": "Agile - القيادة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم القيادة؟",
+        "options": [
+          "تطبيق القيادة في Agile",
+          "تجاهل القيادة في Agile",
+          "إزالة القيادة من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم القيادة هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن القيادة"
+        }
+      ]
+    },
+    {
+      "id": "agile-49",
+      "title": "Agile: التعاون - الجزء 49",
+      "description": "تعلم التعاون في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التعاون في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التعاون. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التعاون في Agile\nprint('Hello from Agile - التعاون!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-49-1",
+          "title": "تمرين أساسي: التعاون",
+          "description": "قم بتطبيق ما تعلمته عن التعاون في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التعاون في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التعاون",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التعاون",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-49-2",
+          "title": "تمرين متوسط: التعاون",
+          "description": "حل التمرين الثاني حول التعاون في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التعاون في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التعاون",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التعاون",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-49-3",
+          "title": "تمرين متقدم: التعاون",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التعاون.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التعاون في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التعاون'\nprint(my_function())",
+          "expected_output": "Agile - التعاون",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التعاون؟",
+        "options": [
+          "تطبيق التعاون في Agile",
+          "تجاهل التعاون في Agile",
+          "إزالة التعاون من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التعاون هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التعاون"
+        }
+      ]
+    },
+    {
+      "id": "agile-50",
+      "title": "Agile: التسليم المستمر - الجزء 50",
+      "description": "تعلم التسليم المستمر في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التسليم المستمر في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التسليم المستمر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التسليم المستمر في Agile\nprint('Hello from Agile - التسليم المستمر!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-50-1",
+          "title": "تمرين أساسي: التسليم المستمر",
+          "description": "قم بتطبيق ما تعلمته عن التسليم المستمر في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التسليم المستمر في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التسليم المستمر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التسليم المستمر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-50-2",
+          "title": "تمرين متوسط: التسليم المستمر",
+          "description": "حل التمرين الثاني حول التسليم المستمر في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التسليم المستمر في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم المستمر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم المستمر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-50-3",
+          "title": "تمرين متقدم: التسليم المستمر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التسليم المستمر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التسليم المستمر في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التسليم المستمر'\nprint(my_function())",
+          "expected_output": "Agile - التسليم المستمر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التسليم المستمر؟",
+        "options": [
+          "تطبيق التسليم المستمر في Agile",
+          "تجاهل التسليم المستمر في Agile",
+          "إزالة التسليم المستمر من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التسليم المستمر هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التسليم المستمر"
+        }
+      ]
+    },
+    {
+      "id": "agile-51",
+      "title": "Agile: سكروم - الجزء 51",
+      "description": "تعلم سكروم في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس سكروم في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن سكروم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ سكروم في Agile\nprint('Hello from Agile - سكروم!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-51-1",
+          "title": "تمرين أساسي: سكروم",
+          "description": "قم بتطبيق ما تعلمته عن سكروم في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن سكروم في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن سكروم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن سكروم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-51-2",
+          "title": "تمرين متوسط: سكروم",
+          "description": "حل التمرين الثاني حول سكروم في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول سكروم في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سكروم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سكروم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-51-3",
+          "title": "تمرين متقدم: سكروم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ سكروم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم سكروم في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - سكروم'\nprint(my_function())",
+          "expected_output": "Agile - سكروم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم سكروم؟",
+        "options": [
+          "تطبيق سكروم في Agile",
+          "تجاهل سكروم في Agile",
+          "إزالة سكروم من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم سكروم هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن سكروم"
+        }
+      ]
+    },
+    {
+      "id": "agile-52",
+      "title": "Agile: Kanban - الجزء 52",
+      "description": "تعلم Kanban في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Kanban في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Kanban. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Kanban في Agile\nprint('Hello from Agile - Kanban!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-52-1",
+          "title": "تمرين أساسي: Kanban",
+          "description": "قم بتطبيق ما تعلمته عن Kanban في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Kanban في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Kanban",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Kanban",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-52-2",
+          "title": "تمرين متوسط: Kanban",
+          "description": "حل التمرين الثاني حول Kanban في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Kanban في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kanban",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Kanban",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-52-3",
+          "title": "تمرين متقدم: Kanban",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Kanban.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Kanban في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - Kanban'\nprint(my_function())",
+          "expected_output": "Agile - Kanban",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم Kanban؟",
+        "options": [
+          "تطبيق Kanban في Agile",
+          "تجاهل Kanban في Agile",
+          "إزالة Kanban من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Kanban هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Kanban"
+        }
+      ]
+    },
+    {
+      "id": "agile-53",
+      "title": "Agile: سباقات - الجزء 53",
+      "description": "تعلم سباقات في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس سباقات في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن سباقات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ سباقات في Agile\nprint('Hello from Agile - سباقات!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-53-1",
+          "title": "تمرين أساسي: سباقات",
+          "description": "قم بتطبيق ما تعلمته عن سباقات في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن سباقات في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن سباقات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن سباقات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-53-2",
+          "title": "تمرين متوسط: سباقات",
+          "description": "حل التمرين الثاني حول سباقات في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول سباقات في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سباقات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن سباقات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-53-3",
+          "title": "تمرين متقدم: سباقات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ سباقات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم سباقات في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - سباقات'\nprint(my_function())",
+          "expected_output": "Agile - سباقات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم سباقات؟",
+        "options": [
+          "تطبيق سباقات في Agile",
+          "تجاهل سباقات في Agile",
+          "إزالة سباقات من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم سباقات هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن سباقات"
+        }
+      ]
+    },
+    {
+      "id": "agile-54",
+      "title": "Agile: قصص المستخدم - الجزء 54",
+      "description": "تعلم قصص المستخدم في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس قصص المستخدم في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن قصص المستخدم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ قصص المستخدم في Agile\nprint('Hello from Agile - قصص المستخدم!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-54-1",
+          "title": "تمرين أساسي: قصص المستخدم",
+          "description": "قم بتطبيق ما تعلمته عن قصص المستخدم في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن قصص المستخدم في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن قصص المستخدم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن قصص المستخدم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-54-2",
+          "title": "تمرين متوسط: قصص المستخدم",
+          "description": "حل التمرين الثاني حول قصص المستخدم في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول قصص المستخدم في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قصص المستخدم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قصص المستخدم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-54-3",
+          "title": "تمرين متقدم: قصص المستخدم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ قصص المستخدم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم قصص المستخدم في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - قصص المستخدم'\nprint(my_function())",
+          "expected_output": "Agile - قصص المستخدم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم قصص المستخدم؟",
+        "options": [
+          "تطبيق قصص المستخدم في Agile",
+          "تجاهل قصص المستخدم في Agile",
+          "إزالة قصص المستخدم من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم قصص المستخدم هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن قصص المستخدم"
+        }
+      ]
+    },
+    {
+      "id": "agile-55",
+      "title": "Agile: التخطيط - الجزء 55",
+      "description": "تعلم التخطيط في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التخطيط في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التخطيط. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التخطيط في Agile\nprint('Hello from Agile - التخطيط!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-55-1",
+          "title": "تمرين أساسي: التخطيط",
+          "description": "قم بتطبيق ما تعلمته عن التخطيط في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التخطيط في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التخطيط",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التخطيط",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-55-2",
+          "title": "تمرين متوسط: التخطيط",
+          "description": "حل التمرين الثاني حول التخطيط في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التخطيط في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخطيط",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخطيط",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-55-3",
+          "title": "تمرين متقدم: التخطيط",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التخطيط.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التخطيط في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التخطيط'\nprint(my_function())",
+          "expected_output": "Agile - التخطيط",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التخطيط؟",
+        "options": [
+          "تطبيق التخطيط في Agile",
+          "تجاهل التخطيط في Agile",
+          "إزالة التخطيط من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التخطيط هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التخطيط"
+        }
+      ]
+    },
+    {
+      "id": "agile-56",
+      "title": "Agile: المراجعة - الجزء 56",
+      "description": "تعلم المراجعة في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراجعة في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراجعة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراجعة في Agile\nprint('Hello from Agile - المراجعة!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-56-1",
+          "title": "تمرين أساسي: المراجعة",
+          "description": "قم بتطبيق ما تعلمته عن المراجعة في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراجعة في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراجعة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراجعة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-56-2",
+          "title": "تمرين متوسط: المراجعة",
+          "description": "حل التمرين الثاني حول المراجعة في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراجعة في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراجعة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراجعة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-56-3",
+          "title": "تمرين متقدم: المراجعة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراجعة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراجعة في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - المراجعة'\nprint(my_function())",
+          "expected_output": "Agile - المراجعة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم المراجعة؟",
+        "options": [
+          "تطبيق المراجعة في Agile",
+          "تجاهل المراجعة في Agile",
+          "إزالة المراجعة من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراجعة هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراجعة"
+        }
+      ]
+    },
+    {
+      "id": "agile-57",
+      "title": "Agile: الأثر رجعي - الجزء 57",
+      "description": "تعلم الأثر رجعي في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأثر رجعي في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأثر رجعي. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأثر رجعي في Agile\nprint('Hello from Agile - الأثر رجعي!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-57-1",
+          "title": "تمرين أساسي: الأثر رجعي",
+          "description": "قم بتطبيق ما تعلمته عن الأثر رجعي في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأثر رجعي في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأثر رجعي",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأثر رجعي",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-57-2",
+          "title": "تمرين متوسط: الأثر رجعي",
+          "description": "حل التمرين الثاني حول الأثر رجعي في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأثر رجعي في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأثر رجعي",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأثر رجعي",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-57-3",
+          "title": "تمرين متقدم: الأثر رجعي",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأثر رجعي.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأثر رجعي في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - الأثر رجعي'\nprint(my_function())",
+          "expected_output": "Agile - الأثر رجعي",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم الأثر رجعي؟",
+        "options": [
+          "تطبيق الأثر رجعي في Agile",
+          "تجاهل الأثر رجعي في Agile",
+          "إزالة الأثر رجعي من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأثر رجعي هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأثر رجعي"
+        }
+      ]
+    },
+    {
+      "id": "agile-58",
+      "title": "Agile: القيادة - الجزء 58",
+      "description": "تعلم القيادة في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس القيادة في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن القيادة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ القيادة في Agile\nprint('Hello from Agile - القيادة!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-58-1",
+          "title": "تمرين أساسي: القيادة",
+          "description": "قم بتطبيق ما تعلمته عن القيادة في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن القيادة في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن القيادة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن القيادة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-58-2",
+          "title": "تمرين متوسط: القيادة",
+          "description": "حل التمرين الثاني حول القيادة في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول القيادة في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القيادة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القيادة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-58-3",
+          "title": "تمرين متقدم: القيادة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ القيادة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم القيادة في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - القيادة'\nprint(my_function())",
+          "expected_output": "Agile - القيادة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم القيادة؟",
+        "options": [
+          "تطبيق القيادة في Agile",
+          "تجاهل القيادة في Agile",
+          "إزالة القيادة من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم القيادة هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن القيادة"
+        }
+      ]
+    },
+    {
+      "id": "agile-59",
+      "title": "Agile: التعاون - الجزء 59",
+      "description": "تعلم التعاون في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التعاون في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التعاون. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التعاون في Agile\nprint('Hello from Agile - التعاون!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-59-1",
+          "title": "تمرين أساسي: التعاون",
+          "description": "قم بتطبيق ما تعلمته عن التعاون في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التعاون في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التعاون",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التعاون",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-59-2",
+          "title": "تمرين متوسط: التعاون",
+          "description": "حل التمرين الثاني حول التعاون في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التعاون في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التعاون",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التعاون",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-59-3",
+          "title": "تمرين متقدم: التعاون",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التعاون.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التعاون في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التعاون'\nprint(my_function())",
+          "expected_output": "Agile - التعاون",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التعاون؟",
+        "options": [
+          "تطبيق التعاون في Agile",
+          "تجاهل التعاون في Agile",
+          "إزالة التعاون من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التعاون هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التعاون"
+        }
+      ]
+    },
+    {
+      "id": "agile-60",
+      "title": "Agile: التسليم المستمر - الجزء 60",
+      "description": "تعلم التسليم المستمر في Agile بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التسليم المستمر في Agile. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التسليم المستمر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التسليم المستمر في Agile\nprint('Hello from Agile - التسليم المستمر!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-agile-60-1",
+          "title": "تمرين أساسي: التسليم المستمر",
+          "description": "قم بتطبيق ما تعلمته عن التسليم المستمر في Agile. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التسليم المستمر في Agile. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التسليم المستمر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التسليم المستمر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-agile-60-2",
+          "title": "تمرين متوسط: التسليم المستمر",
+          "description": "حل التمرين الثاني حول التسليم المستمر في Agile. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التسليم المستمر في Agile. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Agile هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم المستمر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التسليم المستمر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-agile-60-3",
+          "title": "تمرين متقدم: التسليم المستمر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التسليم المستمر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التسليم المستمر في Agile.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Agile - التسليم المستمر'\nprint(my_function())",
+          "expected_output": "Agile - التسليم المستمر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Agile، أي من التالي يتعلق بمفهوم التسليم المستمر؟",
+        "options": [
+          "تطبيق التسليم المستمر في Agile",
+          "تجاهل التسليم المستمر في Agile",
+          "إزالة التسليم المستمر من Agile",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التسليم المستمر هو أحد المفاهيم الأساسية في Agile وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التسليم المستمر"
+        }
+      ]
+    }
+  ]
+}

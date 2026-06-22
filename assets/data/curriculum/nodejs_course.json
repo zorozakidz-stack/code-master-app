@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "nodejs-1",
+      "title": "Node.js: الأساسيات - الجزء 1",
+      "description": "تعلم الأساسيات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأساسيات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأساسيات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأساسيات في Node.js\nprint('Hello from Node.js - الأساسيات!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-1-1",
+          "title": "تمرين أساسي: الأساسيات",
+          "description": "قم بتطبيق ما تعلمته عن الأساسيات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأساسيات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأساسيات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأساسيات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-1-2",
+          "title": "تمرين متوسط: الأساسيات",
+          "description": "حل التمرين الثاني حول الأساسيات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأساسيات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأساسيات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأساسيات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-1-3",
+          "title": "تمرين متقدم: الأساسيات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأساسيات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأساسيات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الأساسيات'\nprint(my_function())",
+          "expected_output": "Node.js - الأساسيات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الأساسيات؟",
+        "options": [
+          "تطبيق الأساسيات في Node.js",
+          "تجاهل الأساسيات في Node.js",
+          "إزالة الأساسيات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأساسيات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأساسيات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-2",
+      "title": "Node.js: الوحدات - الجزء 2",
+      "description": "تعلم الوحدات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الوحدات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الوحدات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الوحدات في Node.js\nprint('Hello from Node.js - الوحدات!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-2-1",
+          "title": "تمرين أساسي: الوحدات",
+          "description": "قم بتطبيق ما تعلمته عن الوحدات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الوحدات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الوحدات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الوحدات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-2-2",
+          "title": "تمرين متوسط: الوحدات",
+          "description": "حل التمرين الثاني حول الوحدات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الوحدات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوحدات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوحدات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-2-3",
+          "title": "تمرين متقدم: الوحدات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الوحدات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الوحدات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الوحدات'\nprint(my_function())",
+          "expected_output": "Node.js - الوحدات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الوحدات؟",
+        "options": [
+          "تطبيق الوحدات في Node.js",
+          "تجاهل الوحدات في Node.js",
+          "إزالة الوحدات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الوحدات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الوحدات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-3",
+      "title": "Node.js: Express - الجزء 3",
+      "description": "تعلم Express في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Express في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Express. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Express في Node.js\nprint('Hello from Node.js - Express!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-3-1",
+          "title": "تمرين أساسي: Express",
+          "description": "قم بتطبيق ما تعلمته عن Express في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Express في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Express",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Express",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-3-2",
+          "title": "تمرين متوسط: Express",
+          "description": "حل التمرين الثاني حول Express في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Express في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Express",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Express",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-3-3",
+          "title": "تمرين متقدم: Express",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Express.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Express في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - Express'\nprint(my_function())",
+          "expected_output": "Node.js - Express",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم Express؟",
+        "options": [
+          "تطبيق Express في Node.js",
+          "تجاهل Express في Node.js",
+          "إزالة Express من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Express هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Express"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-4",
+      "title": "Node.js: قواعد البيانات - الجزء 4",
+      "description": "تعلم قواعد البيانات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس قواعد البيانات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن قواعد البيانات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ قواعد البيانات في Node.js\nprint('Hello from Node.js - قواعد البيانات!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-4-1",
+          "title": "تمرين أساسي: قواعد البيانات",
+          "description": "قم بتطبيق ما تعلمته عن قواعد البيانات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن قواعد البيانات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن قواعد البيانات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن قواعد البيانات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-4-2",
+          "title": "تمرين متوسط: قواعد البيانات",
+          "description": "حل التمرين الثاني حول قواعد البيانات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول قواعد البيانات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قواعد البيانات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قواعد البيانات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-4-3",
+          "title": "تمرين متقدم: قواعد البيانات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ قواعد البيانات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم قواعد البيانات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - قواعد البيانات'\nprint(my_function())",
+          "expected_output": "Node.js - قواعد البيانات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم قواعد البيانات؟",
+        "options": [
+          "تطبيق قواعد البيانات في Node.js",
+          "تجاهل قواعد البيانات في Node.js",
+          "إزالة قواعد البيانات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم قواعد البيانات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن قواعد البيانات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-5",
+      "title": "Node.js: المصادقة - الجزء 5",
+      "description": "تعلم المصادقة في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصادقة في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصادقة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصادقة في Node.js\nprint('Hello from Node.js - المصادقة!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-5-1",
+          "title": "تمرين أساسي: المصادقة",
+          "description": "قم بتطبيق ما تعلمته عن المصادقة في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصادقة في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-5-2",
+          "title": "تمرين متوسط: المصادقة",
+          "description": "حل التمرين الثاني حول المصادقة في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصادقة في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-5-3",
+          "title": "تمرين متقدم: المصادقة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصادقة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصادقة في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - المصادقة'\nprint(my_function())",
+          "expected_output": "Node.js - المصادقة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم المصادقة؟",
+        "options": [
+          "تطبيق المصادقة في Node.js",
+          "تجاهل المصادقة في Node.js",
+          "إزالة المصادقة من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصادقة هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصادقة"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-6",
+      "title": "Node.js: API - الجزء 6",
+      "description": "تعلم API في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في Node.js\nprint('Hello from Node.js - API!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-6-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-6-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-6-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - API'\nprint(my_function())",
+          "expected_output": "Node.js - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في Node.js",
+          "تجاهل API في Node.js",
+          "إزالة API من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-7",
+      "title": "Node.js: Socket.io - الجزء 7",
+      "description": "تعلم Socket.io في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Socket.io في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Socket.io. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Socket.io في Node.js\nprint('Hello from Node.js - Socket.io!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-7-1",
+          "title": "تمرين أساسي: Socket.io",
+          "description": "قم بتطبيق ما تعلمته عن Socket.io في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Socket.io في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Socket.io",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Socket.io",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-7-2",
+          "title": "تمرين متوسط: Socket.io",
+          "description": "حل التمرين الثاني حول Socket.io في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Socket.io في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Socket.io",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Socket.io",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-7-3",
+          "title": "تمرين متقدم: Socket.io",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Socket.io.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Socket.io في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - Socket.io'\nprint(my_function())",
+          "expected_output": "Node.js - Socket.io",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم Socket.io؟",
+        "options": [
+          "تطبيق Socket.io في Node.js",
+          "تجاهل Socket.io في Node.js",
+          "إزالة Socket.io من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Socket.io هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Socket.io"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-8",
+      "title": "Node.js: الأداء - الجزء 8",
+      "description": "تعلم الأداء في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في Node.js\nprint('Hello from Node.js - الأداء!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-8-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-8-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-8-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الأداء'\nprint(my_function())",
+          "expected_output": "Node.js - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في Node.js",
+          "تجاهل الأداء في Node.js",
+          "إزالة الأداء من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-9",
+      "title": "Node.js: الاختبار - الجزء 9",
+      "description": "تعلم الاختبار في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Node.js\nprint('Hello from Node.js - الاختبار!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-9-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-9-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-9-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الاختبار'\nprint(my_function())",
+          "expected_output": "Node.js - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Node.js",
+          "تجاهل الاختبار في Node.js",
+          "إزالة الاختبار من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-10",
+      "title": "Node.js: النشر - الجزء 10",
+      "description": "تعلم النشر في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النشر في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النشر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النشر في Node.js\nprint('Hello from Node.js - النشر!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-10-1",
+          "title": "تمرين أساسي: النشر",
+          "description": "قم بتطبيق ما تعلمته عن النشر في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النشر في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-10-2",
+          "title": "تمرين متوسط: النشر",
+          "description": "حل التمرين الثاني حول النشر في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النشر في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-10-3",
+          "title": "تمرين متقدم: النشر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النشر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النشر في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - النشر'\nprint(my_function())",
+          "expected_output": "Node.js - النشر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم النشر؟",
+        "options": [
+          "تطبيق النشر في Node.js",
+          "تجاهل النشر في Node.js",
+          "إزالة النشر من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النشر هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النشر"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-11",
+      "title": "Node.js: الأساسيات - الجزء 11",
+      "description": "تعلم الأساسيات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأساسيات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأساسيات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأساسيات في Node.js\nprint('Hello from Node.js - الأساسيات!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-11-1",
+          "title": "تمرين أساسي: الأساسيات",
+          "description": "قم بتطبيق ما تعلمته عن الأساسيات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأساسيات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأساسيات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأساسيات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-11-2",
+          "title": "تمرين متوسط: الأساسيات",
+          "description": "حل التمرين الثاني حول الأساسيات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأساسيات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأساسيات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأساسيات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-11-3",
+          "title": "تمرين متقدم: الأساسيات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأساسيات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأساسيات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الأساسيات'\nprint(my_function())",
+          "expected_output": "Node.js - الأساسيات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الأساسيات؟",
+        "options": [
+          "تطبيق الأساسيات في Node.js",
+          "تجاهل الأساسيات في Node.js",
+          "إزالة الأساسيات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأساسيات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأساسيات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-12",
+      "title": "Node.js: الوحدات - الجزء 12",
+      "description": "تعلم الوحدات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الوحدات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الوحدات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الوحدات في Node.js\nprint('Hello from Node.js - الوحدات!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-12-1",
+          "title": "تمرين أساسي: الوحدات",
+          "description": "قم بتطبيق ما تعلمته عن الوحدات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الوحدات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الوحدات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الوحدات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-12-2",
+          "title": "تمرين متوسط: الوحدات",
+          "description": "حل التمرين الثاني حول الوحدات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الوحدات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوحدات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوحدات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-12-3",
+          "title": "تمرين متقدم: الوحدات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الوحدات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الوحدات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الوحدات'\nprint(my_function())",
+          "expected_output": "Node.js - الوحدات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الوحدات؟",
+        "options": [
+          "تطبيق الوحدات في Node.js",
+          "تجاهل الوحدات في Node.js",
+          "إزالة الوحدات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الوحدات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الوحدات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-13",
+      "title": "Node.js: Express - الجزء 13",
+      "description": "تعلم Express في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Express في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Express. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Express في Node.js\nprint('Hello from Node.js - Express!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-13-1",
+          "title": "تمرين أساسي: Express",
+          "description": "قم بتطبيق ما تعلمته عن Express في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Express في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Express",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Express",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-13-2",
+          "title": "تمرين متوسط: Express",
+          "description": "حل التمرين الثاني حول Express في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Express في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Express",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Express",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-13-3",
+          "title": "تمرين متقدم: Express",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Express.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Express في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - Express'\nprint(my_function())",
+          "expected_output": "Node.js - Express",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم Express؟",
+        "options": [
+          "تطبيق Express في Node.js",
+          "تجاهل Express في Node.js",
+          "إزالة Express من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Express هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Express"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-14",
+      "title": "Node.js: قواعد البيانات - الجزء 14",
+      "description": "تعلم قواعد البيانات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس قواعد البيانات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن قواعد البيانات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ قواعد البيانات في Node.js\nprint('Hello from Node.js - قواعد البيانات!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-14-1",
+          "title": "تمرين أساسي: قواعد البيانات",
+          "description": "قم بتطبيق ما تعلمته عن قواعد البيانات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن قواعد البيانات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن قواعد البيانات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن قواعد البيانات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-14-2",
+          "title": "تمرين متوسط: قواعد البيانات",
+          "description": "حل التمرين الثاني حول قواعد البيانات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول قواعد البيانات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قواعد البيانات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قواعد البيانات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-14-3",
+          "title": "تمرين متقدم: قواعد البيانات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ قواعد البيانات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم قواعد البيانات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - قواعد البيانات'\nprint(my_function())",
+          "expected_output": "Node.js - قواعد البيانات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم قواعد البيانات؟",
+        "options": [
+          "تطبيق قواعد البيانات في Node.js",
+          "تجاهل قواعد البيانات في Node.js",
+          "إزالة قواعد البيانات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم قواعد البيانات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن قواعد البيانات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-15",
+      "title": "Node.js: المصادقة - الجزء 15",
+      "description": "تعلم المصادقة في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصادقة في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصادقة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصادقة في Node.js\nprint('Hello from Node.js - المصادقة!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-15-1",
+          "title": "تمرين أساسي: المصادقة",
+          "description": "قم بتطبيق ما تعلمته عن المصادقة في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصادقة في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-15-2",
+          "title": "تمرين متوسط: المصادقة",
+          "description": "حل التمرين الثاني حول المصادقة في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصادقة في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-15-3",
+          "title": "تمرين متقدم: المصادقة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصادقة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصادقة في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - المصادقة'\nprint(my_function())",
+          "expected_output": "Node.js - المصادقة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم المصادقة؟",
+        "options": [
+          "تطبيق المصادقة في Node.js",
+          "تجاهل المصادقة في Node.js",
+          "إزالة المصادقة من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصادقة هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصادقة"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-16",
+      "title": "Node.js: API - الجزء 16",
+      "description": "تعلم API في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في Node.js\nprint('Hello from Node.js - API!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-16-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-16-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-16-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - API'\nprint(my_function())",
+          "expected_output": "Node.js - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في Node.js",
+          "تجاهل API في Node.js",
+          "إزالة API من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-17",
+      "title": "Node.js: Socket.io - الجزء 17",
+      "description": "تعلم Socket.io في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Socket.io في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Socket.io. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Socket.io في Node.js\nprint('Hello from Node.js - Socket.io!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-17-1",
+          "title": "تمرين أساسي: Socket.io",
+          "description": "قم بتطبيق ما تعلمته عن Socket.io في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Socket.io في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Socket.io",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Socket.io",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-17-2",
+          "title": "تمرين متوسط: Socket.io",
+          "description": "حل التمرين الثاني حول Socket.io في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Socket.io في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Socket.io",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Socket.io",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-17-3",
+          "title": "تمرين متقدم: Socket.io",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Socket.io.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Socket.io في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - Socket.io'\nprint(my_function())",
+          "expected_output": "Node.js - Socket.io",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم Socket.io؟",
+        "options": [
+          "تطبيق Socket.io في Node.js",
+          "تجاهل Socket.io في Node.js",
+          "إزالة Socket.io من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Socket.io هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Socket.io"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-18",
+      "title": "Node.js: الأداء - الجزء 18",
+      "description": "تعلم الأداء في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في Node.js\nprint('Hello from Node.js - الأداء!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-18-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-18-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-18-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الأداء'\nprint(my_function())",
+          "expected_output": "Node.js - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في Node.js",
+          "تجاهل الأداء في Node.js",
+          "إزالة الأداء من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-19",
+      "title": "Node.js: الاختبار - الجزء 19",
+      "description": "تعلم الاختبار في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Node.js\nprint('Hello from Node.js - الاختبار!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-19-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-19-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-19-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الاختبار'\nprint(my_function())",
+          "expected_output": "Node.js - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Node.js",
+          "تجاهل الاختبار في Node.js",
+          "إزالة الاختبار من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-20",
+      "title": "Node.js: النشر - الجزء 20",
+      "description": "تعلم النشر في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النشر في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النشر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النشر في Node.js\nprint('Hello from Node.js - النشر!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-20-1",
+          "title": "تمرين أساسي: النشر",
+          "description": "قم بتطبيق ما تعلمته عن النشر في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النشر في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-20-2",
+          "title": "تمرين متوسط: النشر",
+          "description": "حل التمرين الثاني حول النشر في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النشر في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-20-3",
+          "title": "تمرين متقدم: النشر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النشر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النشر في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - النشر'\nprint(my_function())",
+          "expected_output": "Node.js - النشر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم النشر؟",
+        "options": [
+          "تطبيق النشر في Node.js",
+          "تجاهل النشر في Node.js",
+          "إزالة النشر من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النشر هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النشر"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-21",
+      "title": "Node.js: الأساسيات - الجزء 21",
+      "description": "تعلم الأساسيات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأساسيات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأساسيات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأساسيات في Node.js\nprint('Hello from Node.js - الأساسيات!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-21-1",
+          "title": "تمرين أساسي: الأساسيات",
+          "description": "قم بتطبيق ما تعلمته عن الأساسيات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأساسيات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأساسيات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأساسيات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-21-2",
+          "title": "تمرين متوسط: الأساسيات",
+          "description": "حل التمرين الثاني حول الأساسيات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأساسيات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأساسيات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأساسيات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-21-3",
+          "title": "تمرين متقدم: الأساسيات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأساسيات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأساسيات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الأساسيات'\nprint(my_function())",
+          "expected_output": "Node.js - الأساسيات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الأساسيات؟",
+        "options": [
+          "تطبيق الأساسيات في Node.js",
+          "تجاهل الأساسيات في Node.js",
+          "إزالة الأساسيات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأساسيات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأساسيات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-22",
+      "title": "Node.js: الوحدات - الجزء 22",
+      "description": "تعلم الوحدات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الوحدات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الوحدات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الوحدات في Node.js\nprint('Hello from Node.js - الوحدات!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-22-1",
+          "title": "تمرين أساسي: الوحدات",
+          "description": "قم بتطبيق ما تعلمته عن الوحدات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الوحدات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الوحدات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الوحدات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-22-2",
+          "title": "تمرين متوسط: الوحدات",
+          "description": "حل التمرين الثاني حول الوحدات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الوحدات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوحدات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوحدات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-22-3",
+          "title": "تمرين متقدم: الوحدات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الوحدات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الوحدات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الوحدات'\nprint(my_function())",
+          "expected_output": "Node.js - الوحدات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الوحدات؟",
+        "options": [
+          "تطبيق الوحدات في Node.js",
+          "تجاهل الوحدات في Node.js",
+          "إزالة الوحدات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الوحدات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الوحدات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-23",
+      "title": "Node.js: Express - الجزء 23",
+      "description": "تعلم Express في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Express في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Express. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Express في Node.js\nprint('Hello from Node.js - Express!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-23-1",
+          "title": "تمرين أساسي: Express",
+          "description": "قم بتطبيق ما تعلمته عن Express في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Express في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Express",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Express",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-23-2",
+          "title": "تمرين متوسط: Express",
+          "description": "حل التمرين الثاني حول Express في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Express في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Express",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Express",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-23-3",
+          "title": "تمرين متقدم: Express",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Express.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Express في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - Express'\nprint(my_function())",
+          "expected_output": "Node.js - Express",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم Express؟",
+        "options": [
+          "تطبيق Express في Node.js",
+          "تجاهل Express في Node.js",
+          "إزالة Express من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Express هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Express"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-24",
+      "title": "Node.js: قواعد البيانات - الجزء 24",
+      "description": "تعلم قواعد البيانات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس قواعد البيانات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن قواعد البيانات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ قواعد البيانات في Node.js\nprint('Hello from Node.js - قواعد البيانات!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-24-1",
+          "title": "تمرين أساسي: قواعد البيانات",
+          "description": "قم بتطبيق ما تعلمته عن قواعد البيانات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن قواعد البيانات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن قواعد البيانات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن قواعد البيانات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-24-2",
+          "title": "تمرين متوسط: قواعد البيانات",
+          "description": "حل التمرين الثاني حول قواعد البيانات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول قواعد البيانات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قواعد البيانات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قواعد البيانات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-24-3",
+          "title": "تمرين متقدم: قواعد البيانات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ قواعد البيانات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم قواعد البيانات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - قواعد البيانات'\nprint(my_function())",
+          "expected_output": "Node.js - قواعد البيانات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم قواعد البيانات؟",
+        "options": [
+          "تطبيق قواعد البيانات في Node.js",
+          "تجاهل قواعد البيانات في Node.js",
+          "إزالة قواعد البيانات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم قواعد البيانات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن قواعد البيانات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-25",
+      "title": "Node.js: المصادقة - الجزء 25",
+      "description": "تعلم المصادقة في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصادقة في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصادقة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصادقة في Node.js\nprint('Hello from Node.js - المصادقة!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-25-1",
+          "title": "تمرين أساسي: المصادقة",
+          "description": "قم بتطبيق ما تعلمته عن المصادقة في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصادقة في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-25-2",
+          "title": "تمرين متوسط: المصادقة",
+          "description": "حل التمرين الثاني حول المصادقة في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصادقة في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-25-3",
+          "title": "تمرين متقدم: المصادقة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصادقة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصادقة في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - المصادقة'\nprint(my_function())",
+          "expected_output": "Node.js - المصادقة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم المصادقة؟",
+        "options": [
+          "تطبيق المصادقة في Node.js",
+          "تجاهل المصادقة في Node.js",
+          "إزالة المصادقة من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصادقة هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصادقة"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-26",
+      "title": "Node.js: API - الجزء 26",
+      "description": "تعلم API في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في Node.js\nprint('Hello from Node.js - API!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-26-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-26-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-26-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - API'\nprint(my_function())",
+          "expected_output": "Node.js - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في Node.js",
+          "تجاهل API في Node.js",
+          "إزالة API من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-27",
+      "title": "Node.js: Socket.io - الجزء 27",
+      "description": "تعلم Socket.io في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Socket.io في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Socket.io. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Socket.io في Node.js\nprint('Hello from Node.js - Socket.io!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-27-1",
+          "title": "تمرين أساسي: Socket.io",
+          "description": "قم بتطبيق ما تعلمته عن Socket.io في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Socket.io في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Socket.io",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Socket.io",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-27-2",
+          "title": "تمرين متوسط: Socket.io",
+          "description": "حل التمرين الثاني حول Socket.io في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Socket.io في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Socket.io",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Socket.io",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-27-3",
+          "title": "تمرين متقدم: Socket.io",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Socket.io.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Socket.io في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - Socket.io'\nprint(my_function())",
+          "expected_output": "Node.js - Socket.io",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم Socket.io؟",
+        "options": [
+          "تطبيق Socket.io في Node.js",
+          "تجاهل Socket.io في Node.js",
+          "إزالة Socket.io من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Socket.io هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Socket.io"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-28",
+      "title": "Node.js: الأداء - الجزء 28",
+      "description": "تعلم الأداء في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في Node.js\nprint('Hello from Node.js - الأداء!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-28-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-28-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-28-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الأداء'\nprint(my_function())",
+          "expected_output": "Node.js - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في Node.js",
+          "تجاهل الأداء في Node.js",
+          "إزالة الأداء من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-29",
+      "title": "Node.js: الاختبار - الجزء 29",
+      "description": "تعلم الاختبار في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Node.js\nprint('Hello from Node.js - الاختبار!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-29-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-29-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-29-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الاختبار'\nprint(my_function())",
+          "expected_output": "Node.js - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Node.js",
+          "تجاهل الاختبار في Node.js",
+          "إزالة الاختبار من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-30",
+      "title": "Node.js: النشر - الجزء 30",
+      "description": "تعلم النشر في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النشر في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النشر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النشر في Node.js\nprint('Hello from Node.js - النشر!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-30-1",
+          "title": "تمرين أساسي: النشر",
+          "description": "قم بتطبيق ما تعلمته عن النشر في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النشر في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-30-2",
+          "title": "تمرين متوسط: النشر",
+          "description": "حل التمرين الثاني حول النشر في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النشر في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-30-3",
+          "title": "تمرين متقدم: النشر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النشر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النشر في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - النشر'\nprint(my_function())",
+          "expected_output": "Node.js - النشر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم النشر؟",
+        "options": [
+          "تطبيق النشر في Node.js",
+          "تجاهل النشر في Node.js",
+          "إزالة النشر من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النشر هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النشر"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-31",
+      "title": "Node.js: الأساسيات - الجزء 31",
+      "description": "تعلم الأساسيات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأساسيات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأساسيات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأساسيات في Node.js\nprint('Hello from Node.js - الأساسيات!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-31-1",
+          "title": "تمرين أساسي: الأساسيات",
+          "description": "قم بتطبيق ما تعلمته عن الأساسيات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأساسيات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأساسيات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأساسيات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-31-2",
+          "title": "تمرين متوسط: الأساسيات",
+          "description": "حل التمرين الثاني حول الأساسيات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأساسيات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأساسيات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأساسيات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-31-3",
+          "title": "تمرين متقدم: الأساسيات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأساسيات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأساسيات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الأساسيات'\nprint(my_function())",
+          "expected_output": "Node.js - الأساسيات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الأساسيات؟",
+        "options": [
+          "تطبيق الأساسيات في Node.js",
+          "تجاهل الأساسيات في Node.js",
+          "إزالة الأساسيات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأساسيات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأساسيات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-32",
+      "title": "Node.js: الوحدات - الجزء 32",
+      "description": "تعلم الوحدات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الوحدات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الوحدات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الوحدات في Node.js\nprint('Hello from Node.js - الوحدات!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-32-1",
+          "title": "تمرين أساسي: الوحدات",
+          "description": "قم بتطبيق ما تعلمته عن الوحدات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الوحدات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الوحدات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الوحدات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-32-2",
+          "title": "تمرين متوسط: الوحدات",
+          "description": "حل التمرين الثاني حول الوحدات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الوحدات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوحدات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوحدات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-32-3",
+          "title": "تمرين متقدم: الوحدات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الوحدات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الوحدات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الوحدات'\nprint(my_function())",
+          "expected_output": "Node.js - الوحدات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الوحدات؟",
+        "options": [
+          "تطبيق الوحدات في Node.js",
+          "تجاهل الوحدات في Node.js",
+          "إزالة الوحدات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الوحدات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الوحدات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-33",
+      "title": "Node.js: Express - الجزء 33",
+      "description": "تعلم Express في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Express في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Express. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Express في Node.js\nprint('Hello from Node.js - Express!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-33-1",
+          "title": "تمرين أساسي: Express",
+          "description": "قم بتطبيق ما تعلمته عن Express في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Express في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Express",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Express",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-33-2",
+          "title": "تمرين متوسط: Express",
+          "description": "حل التمرين الثاني حول Express في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Express في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Express",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Express",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-33-3",
+          "title": "تمرين متقدم: Express",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Express.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Express في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - Express'\nprint(my_function())",
+          "expected_output": "Node.js - Express",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم Express؟",
+        "options": [
+          "تطبيق Express في Node.js",
+          "تجاهل Express في Node.js",
+          "إزالة Express من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Express هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Express"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-34",
+      "title": "Node.js: قواعد البيانات - الجزء 34",
+      "description": "تعلم قواعد البيانات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس قواعد البيانات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن قواعد البيانات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ قواعد البيانات في Node.js\nprint('Hello from Node.js - قواعد البيانات!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-34-1",
+          "title": "تمرين أساسي: قواعد البيانات",
+          "description": "قم بتطبيق ما تعلمته عن قواعد البيانات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن قواعد البيانات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن قواعد البيانات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن قواعد البيانات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-34-2",
+          "title": "تمرين متوسط: قواعد البيانات",
+          "description": "حل التمرين الثاني حول قواعد البيانات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول قواعد البيانات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قواعد البيانات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قواعد البيانات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-34-3",
+          "title": "تمرين متقدم: قواعد البيانات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ قواعد البيانات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم قواعد البيانات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - قواعد البيانات'\nprint(my_function())",
+          "expected_output": "Node.js - قواعد البيانات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم قواعد البيانات؟",
+        "options": [
+          "تطبيق قواعد البيانات في Node.js",
+          "تجاهل قواعد البيانات في Node.js",
+          "إزالة قواعد البيانات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم قواعد البيانات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن قواعد البيانات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-35",
+      "title": "Node.js: المصادقة - الجزء 35",
+      "description": "تعلم المصادقة في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصادقة في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصادقة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصادقة في Node.js\nprint('Hello from Node.js - المصادقة!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-35-1",
+          "title": "تمرين أساسي: المصادقة",
+          "description": "قم بتطبيق ما تعلمته عن المصادقة في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصادقة في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-35-2",
+          "title": "تمرين متوسط: المصادقة",
+          "description": "حل التمرين الثاني حول المصادقة في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصادقة في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-35-3",
+          "title": "تمرين متقدم: المصادقة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصادقة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصادقة في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - المصادقة'\nprint(my_function())",
+          "expected_output": "Node.js - المصادقة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم المصادقة؟",
+        "options": [
+          "تطبيق المصادقة في Node.js",
+          "تجاهل المصادقة في Node.js",
+          "إزالة المصادقة من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصادقة هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصادقة"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-36",
+      "title": "Node.js: API - الجزء 36",
+      "description": "تعلم API في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في Node.js\nprint('Hello from Node.js - API!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-36-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-36-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-36-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - API'\nprint(my_function())",
+          "expected_output": "Node.js - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في Node.js",
+          "تجاهل API في Node.js",
+          "إزالة API من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-37",
+      "title": "Node.js: Socket.io - الجزء 37",
+      "description": "تعلم Socket.io في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Socket.io في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Socket.io. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Socket.io في Node.js\nprint('Hello from Node.js - Socket.io!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-37-1",
+          "title": "تمرين أساسي: Socket.io",
+          "description": "قم بتطبيق ما تعلمته عن Socket.io في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Socket.io في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Socket.io",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Socket.io",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-37-2",
+          "title": "تمرين متوسط: Socket.io",
+          "description": "حل التمرين الثاني حول Socket.io في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Socket.io في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Socket.io",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Socket.io",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-37-3",
+          "title": "تمرين متقدم: Socket.io",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Socket.io.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Socket.io في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - Socket.io'\nprint(my_function())",
+          "expected_output": "Node.js - Socket.io",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم Socket.io؟",
+        "options": [
+          "تطبيق Socket.io في Node.js",
+          "تجاهل Socket.io في Node.js",
+          "إزالة Socket.io من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Socket.io هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Socket.io"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-38",
+      "title": "Node.js: الأداء - الجزء 38",
+      "description": "تعلم الأداء في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في Node.js\nprint('Hello from Node.js - الأداء!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-38-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-38-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-38-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الأداء'\nprint(my_function())",
+          "expected_output": "Node.js - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في Node.js",
+          "تجاهل الأداء في Node.js",
+          "إزالة الأداء من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-39",
+      "title": "Node.js: الاختبار - الجزء 39",
+      "description": "تعلم الاختبار في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Node.js\nprint('Hello from Node.js - الاختبار!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-39-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-39-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-39-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الاختبار'\nprint(my_function())",
+          "expected_output": "Node.js - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Node.js",
+          "تجاهل الاختبار في Node.js",
+          "إزالة الاختبار من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-40",
+      "title": "Node.js: النشر - الجزء 40",
+      "description": "تعلم النشر في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النشر في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النشر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النشر في Node.js\nprint('Hello from Node.js - النشر!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-40-1",
+          "title": "تمرين أساسي: النشر",
+          "description": "قم بتطبيق ما تعلمته عن النشر في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النشر في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-40-2",
+          "title": "تمرين متوسط: النشر",
+          "description": "حل التمرين الثاني حول النشر في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النشر في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-40-3",
+          "title": "تمرين متقدم: النشر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النشر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النشر في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - النشر'\nprint(my_function())",
+          "expected_output": "Node.js - النشر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم النشر؟",
+        "options": [
+          "تطبيق النشر في Node.js",
+          "تجاهل النشر في Node.js",
+          "إزالة النشر من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النشر هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النشر"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-41",
+      "title": "Node.js: الأساسيات - الجزء 41",
+      "description": "تعلم الأساسيات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأساسيات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأساسيات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأساسيات في Node.js\nprint('Hello from Node.js - الأساسيات!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-41-1",
+          "title": "تمرين أساسي: الأساسيات",
+          "description": "قم بتطبيق ما تعلمته عن الأساسيات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأساسيات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأساسيات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأساسيات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-41-2",
+          "title": "تمرين متوسط: الأساسيات",
+          "description": "حل التمرين الثاني حول الأساسيات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأساسيات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأساسيات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأساسيات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-41-3",
+          "title": "تمرين متقدم: الأساسيات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأساسيات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأساسيات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الأساسيات'\nprint(my_function())",
+          "expected_output": "Node.js - الأساسيات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الأساسيات؟",
+        "options": [
+          "تطبيق الأساسيات في Node.js",
+          "تجاهل الأساسيات في Node.js",
+          "إزالة الأساسيات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأساسيات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأساسيات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-42",
+      "title": "Node.js: الوحدات - الجزء 42",
+      "description": "تعلم الوحدات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الوحدات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الوحدات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الوحدات في Node.js\nprint('Hello from Node.js - الوحدات!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-42-1",
+          "title": "تمرين أساسي: الوحدات",
+          "description": "قم بتطبيق ما تعلمته عن الوحدات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الوحدات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الوحدات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الوحدات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-42-2",
+          "title": "تمرين متوسط: الوحدات",
+          "description": "حل التمرين الثاني حول الوحدات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الوحدات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوحدات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوحدات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-42-3",
+          "title": "تمرين متقدم: الوحدات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الوحدات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الوحدات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الوحدات'\nprint(my_function())",
+          "expected_output": "Node.js - الوحدات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الوحدات؟",
+        "options": [
+          "تطبيق الوحدات في Node.js",
+          "تجاهل الوحدات في Node.js",
+          "إزالة الوحدات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الوحدات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الوحدات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-43",
+      "title": "Node.js: Express - الجزء 43",
+      "description": "تعلم Express في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Express في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Express. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Express في Node.js\nprint('Hello from Node.js - Express!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-43-1",
+          "title": "تمرين أساسي: Express",
+          "description": "قم بتطبيق ما تعلمته عن Express في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Express في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Express",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Express",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-43-2",
+          "title": "تمرين متوسط: Express",
+          "description": "حل التمرين الثاني حول Express في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Express في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Express",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Express",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-43-3",
+          "title": "تمرين متقدم: Express",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Express.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Express في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - Express'\nprint(my_function())",
+          "expected_output": "Node.js - Express",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم Express؟",
+        "options": [
+          "تطبيق Express في Node.js",
+          "تجاهل Express في Node.js",
+          "إزالة Express من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Express هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Express"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-44",
+      "title": "Node.js: قواعد البيانات - الجزء 44",
+      "description": "تعلم قواعد البيانات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس قواعد البيانات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن قواعد البيانات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ قواعد البيانات في Node.js\nprint('Hello from Node.js - قواعد البيانات!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-44-1",
+          "title": "تمرين أساسي: قواعد البيانات",
+          "description": "قم بتطبيق ما تعلمته عن قواعد البيانات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن قواعد البيانات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن قواعد البيانات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن قواعد البيانات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-44-2",
+          "title": "تمرين متوسط: قواعد البيانات",
+          "description": "حل التمرين الثاني حول قواعد البيانات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول قواعد البيانات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قواعد البيانات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قواعد البيانات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-44-3",
+          "title": "تمرين متقدم: قواعد البيانات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ قواعد البيانات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم قواعد البيانات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - قواعد البيانات'\nprint(my_function())",
+          "expected_output": "Node.js - قواعد البيانات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم قواعد البيانات؟",
+        "options": [
+          "تطبيق قواعد البيانات في Node.js",
+          "تجاهل قواعد البيانات في Node.js",
+          "إزالة قواعد البيانات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم قواعد البيانات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن قواعد البيانات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-45",
+      "title": "Node.js: المصادقة - الجزء 45",
+      "description": "تعلم المصادقة في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصادقة في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصادقة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصادقة في Node.js\nprint('Hello from Node.js - المصادقة!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-45-1",
+          "title": "تمرين أساسي: المصادقة",
+          "description": "قم بتطبيق ما تعلمته عن المصادقة في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصادقة في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-45-2",
+          "title": "تمرين متوسط: المصادقة",
+          "description": "حل التمرين الثاني حول المصادقة في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصادقة في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-45-3",
+          "title": "تمرين متقدم: المصادقة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصادقة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصادقة في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - المصادقة'\nprint(my_function())",
+          "expected_output": "Node.js - المصادقة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم المصادقة؟",
+        "options": [
+          "تطبيق المصادقة في Node.js",
+          "تجاهل المصادقة في Node.js",
+          "إزالة المصادقة من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصادقة هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصادقة"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-46",
+      "title": "Node.js: API - الجزء 46",
+      "description": "تعلم API في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في Node.js\nprint('Hello from Node.js - API!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-46-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-46-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-46-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - API'\nprint(my_function())",
+          "expected_output": "Node.js - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في Node.js",
+          "تجاهل API في Node.js",
+          "إزالة API من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-47",
+      "title": "Node.js: Socket.io - الجزء 47",
+      "description": "تعلم Socket.io في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Socket.io في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Socket.io. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Socket.io في Node.js\nprint('Hello from Node.js - Socket.io!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-47-1",
+          "title": "تمرين أساسي: Socket.io",
+          "description": "قم بتطبيق ما تعلمته عن Socket.io في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Socket.io في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Socket.io",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Socket.io",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-47-2",
+          "title": "تمرين متوسط: Socket.io",
+          "description": "حل التمرين الثاني حول Socket.io في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Socket.io في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Socket.io",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Socket.io",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-47-3",
+          "title": "تمرين متقدم: Socket.io",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Socket.io.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Socket.io في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - Socket.io'\nprint(my_function())",
+          "expected_output": "Node.js - Socket.io",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم Socket.io؟",
+        "options": [
+          "تطبيق Socket.io في Node.js",
+          "تجاهل Socket.io في Node.js",
+          "إزالة Socket.io من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Socket.io هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Socket.io"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-48",
+      "title": "Node.js: الأداء - الجزء 48",
+      "description": "تعلم الأداء في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في Node.js\nprint('Hello from Node.js - الأداء!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-48-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-48-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-48-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الأداء'\nprint(my_function())",
+          "expected_output": "Node.js - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في Node.js",
+          "تجاهل الأداء في Node.js",
+          "إزالة الأداء من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-49",
+      "title": "Node.js: الاختبار - الجزء 49",
+      "description": "تعلم الاختبار في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Node.js\nprint('Hello from Node.js - الاختبار!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-49-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-49-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-49-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الاختبار'\nprint(my_function())",
+          "expected_output": "Node.js - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Node.js",
+          "تجاهل الاختبار في Node.js",
+          "إزالة الاختبار من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-50",
+      "title": "Node.js: النشر - الجزء 50",
+      "description": "تعلم النشر في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النشر في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النشر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النشر في Node.js\nprint('Hello from Node.js - النشر!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-50-1",
+          "title": "تمرين أساسي: النشر",
+          "description": "قم بتطبيق ما تعلمته عن النشر في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النشر في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-50-2",
+          "title": "تمرين متوسط: النشر",
+          "description": "حل التمرين الثاني حول النشر في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النشر في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-50-3",
+          "title": "تمرين متقدم: النشر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النشر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النشر في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - النشر'\nprint(my_function())",
+          "expected_output": "Node.js - النشر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم النشر؟",
+        "options": [
+          "تطبيق النشر في Node.js",
+          "تجاهل النشر في Node.js",
+          "إزالة النشر من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النشر هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النشر"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-51",
+      "title": "Node.js: الأساسيات - الجزء 51",
+      "description": "تعلم الأساسيات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأساسيات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأساسيات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأساسيات في Node.js\nprint('Hello from Node.js - الأساسيات!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-51-1",
+          "title": "تمرين أساسي: الأساسيات",
+          "description": "قم بتطبيق ما تعلمته عن الأساسيات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأساسيات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأساسيات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأساسيات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-51-2",
+          "title": "تمرين متوسط: الأساسيات",
+          "description": "حل التمرين الثاني حول الأساسيات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأساسيات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأساسيات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأساسيات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-51-3",
+          "title": "تمرين متقدم: الأساسيات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأساسيات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأساسيات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الأساسيات'\nprint(my_function())",
+          "expected_output": "Node.js - الأساسيات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الأساسيات؟",
+        "options": [
+          "تطبيق الأساسيات في Node.js",
+          "تجاهل الأساسيات في Node.js",
+          "إزالة الأساسيات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأساسيات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأساسيات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-52",
+      "title": "Node.js: الوحدات - الجزء 52",
+      "description": "تعلم الوحدات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الوحدات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الوحدات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الوحدات في Node.js\nprint('Hello from Node.js - الوحدات!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-52-1",
+          "title": "تمرين أساسي: الوحدات",
+          "description": "قم بتطبيق ما تعلمته عن الوحدات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الوحدات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الوحدات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الوحدات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-52-2",
+          "title": "تمرين متوسط: الوحدات",
+          "description": "حل التمرين الثاني حول الوحدات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الوحدات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوحدات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوحدات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-52-3",
+          "title": "تمرين متقدم: الوحدات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الوحدات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الوحدات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الوحدات'\nprint(my_function())",
+          "expected_output": "Node.js - الوحدات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الوحدات؟",
+        "options": [
+          "تطبيق الوحدات في Node.js",
+          "تجاهل الوحدات في Node.js",
+          "إزالة الوحدات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الوحدات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الوحدات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-53",
+      "title": "Node.js: Express - الجزء 53",
+      "description": "تعلم Express في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Express في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Express. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Express في Node.js\nprint('Hello from Node.js - Express!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-53-1",
+          "title": "تمرين أساسي: Express",
+          "description": "قم بتطبيق ما تعلمته عن Express في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Express في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Express",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Express",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-53-2",
+          "title": "تمرين متوسط: Express",
+          "description": "حل التمرين الثاني حول Express في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Express في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Express",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Express",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-53-3",
+          "title": "تمرين متقدم: Express",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Express.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Express في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - Express'\nprint(my_function())",
+          "expected_output": "Node.js - Express",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم Express؟",
+        "options": [
+          "تطبيق Express في Node.js",
+          "تجاهل Express في Node.js",
+          "إزالة Express من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Express هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Express"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-54",
+      "title": "Node.js: قواعد البيانات - الجزء 54",
+      "description": "تعلم قواعد البيانات في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس قواعد البيانات في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن قواعد البيانات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ قواعد البيانات في Node.js\nprint('Hello from Node.js - قواعد البيانات!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-54-1",
+          "title": "تمرين أساسي: قواعد البيانات",
+          "description": "قم بتطبيق ما تعلمته عن قواعد البيانات في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن قواعد البيانات في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن قواعد البيانات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن قواعد البيانات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-54-2",
+          "title": "تمرين متوسط: قواعد البيانات",
+          "description": "حل التمرين الثاني حول قواعد البيانات في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول قواعد البيانات في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قواعد البيانات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن قواعد البيانات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-54-3",
+          "title": "تمرين متقدم: قواعد البيانات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ قواعد البيانات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم قواعد البيانات في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - قواعد البيانات'\nprint(my_function())",
+          "expected_output": "Node.js - قواعد البيانات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم قواعد البيانات؟",
+        "options": [
+          "تطبيق قواعد البيانات في Node.js",
+          "تجاهل قواعد البيانات في Node.js",
+          "إزالة قواعد البيانات من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم قواعد البيانات هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن قواعد البيانات"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-55",
+      "title": "Node.js: المصادقة - الجزء 55",
+      "description": "تعلم المصادقة في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصادقة في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصادقة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصادقة في Node.js\nprint('Hello from Node.js - المصادقة!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-55-1",
+          "title": "تمرين أساسي: المصادقة",
+          "description": "قم بتطبيق ما تعلمته عن المصادقة في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصادقة في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-55-2",
+          "title": "تمرين متوسط: المصادقة",
+          "description": "حل التمرين الثاني حول المصادقة في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصادقة في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-55-3",
+          "title": "تمرين متقدم: المصادقة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصادقة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصادقة في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - المصادقة'\nprint(my_function())",
+          "expected_output": "Node.js - المصادقة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم المصادقة؟",
+        "options": [
+          "تطبيق المصادقة في Node.js",
+          "تجاهل المصادقة في Node.js",
+          "إزالة المصادقة من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصادقة هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصادقة"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-56",
+      "title": "Node.js: API - الجزء 56",
+      "description": "تعلم API في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في Node.js\nprint('Hello from Node.js - API!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-56-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-56-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-56-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - API'\nprint(my_function())",
+          "expected_output": "Node.js - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في Node.js",
+          "تجاهل API في Node.js",
+          "إزالة API من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-57",
+      "title": "Node.js: Socket.io - الجزء 57",
+      "description": "تعلم Socket.io في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Socket.io في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Socket.io. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Socket.io في Node.js\nprint('Hello from Node.js - Socket.io!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-57-1",
+          "title": "تمرين أساسي: Socket.io",
+          "description": "قم بتطبيق ما تعلمته عن Socket.io في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Socket.io في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Socket.io",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Socket.io",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-57-2",
+          "title": "تمرين متوسط: Socket.io",
+          "description": "حل التمرين الثاني حول Socket.io في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Socket.io في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Socket.io",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Socket.io",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-57-3",
+          "title": "تمرين متقدم: Socket.io",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Socket.io.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Socket.io في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - Socket.io'\nprint(my_function())",
+          "expected_output": "Node.js - Socket.io",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم Socket.io؟",
+        "options": [
+          "تطبيق Socket.io في Node.js",
+          "تجاهل Socket.io في Node.js",
+          "إزالة Socket.io من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Socket.io هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Socket.io"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-58",
+      "title": "Node.js: الأداء - الجزء 58",
+      "description": "تعلم الأداء في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في Node.js\nprint('Hello from Node.js - الأداء!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-58-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-58-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-58-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الأداء'\nprint(my_function())",
+          "expected_output": "Node.js - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في Node.js",
+          "تجاهل الأداء في Node.js",
+          "إزالة الأداء من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-59",
+      "title": "Node.js: الاختبار - الجزء 59",
+      "description": "تعلم الاختبار في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Node.js\nprint('Hello from Node.js - الاختبار!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-59-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-59-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-59-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - الاختبار'\nprint(my_function())",
+          "expected_output": "Node.js - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Node.js",
+          "تجاهل الاختبار في Node.js",
+          "إزالة الاختبار من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "nodejs-60",
+      "title": "Node.js: النشر - الجزء 60",
+      "description": "تعلم النشر في Node.js بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النشر في Node.js. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النشر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النشر في Node.js\nprint('Hello from Node.js - النشر!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-nodejs-60-1",
+          "title": "تمرين أساسي: النشر",
+          "description": "قم بتطبيق ما تعلمته عن النشر في Node.js. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النشر في Node.js. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-nodejs-60-2",
+          "title": "تمرين متوسط: النشر",
+          "description": "حل التمرين الثاني حول النشر في Node.js. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النشر في Node.js. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Node.js هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-nodejs-60-3",
+          "title": "تمرين متقدم: النشر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النشر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النشر في Node.js.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Node.js - النشر'\nprint(my_function())",
+          "expected_output": "Node.js - النشر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Node.js، أي من التالي يتعلق بمفهوم النشر؟",
+        "options": [
+          "تطبيق النشر في Node.js",
+          "تجاهل النشر في Node.js",
+          "إزالة النشر من Node.js",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النشر هو أحد المفاهيم الأساسية في Node.js وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النشر"
+        }
+      ]
+    }
+  ]
+}

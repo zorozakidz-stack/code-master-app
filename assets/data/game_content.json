@@ -1,0 +1,50 @@
+{
+  "duel": {
+    "Python": [
+      {"id": "duel_py_1", "title": "نسيان علامة التنصيص", "desc": "اكتشف الخطأ في الكود التالي وأصلحه", "code": "print(Hello World)", "ans": "print('Hello World')", "exp": "نسي المبرمج وضع النص بين علامتي تنصيص", "diff": "easy", "pts": 10},
+      {"id": "duel_py_2", "title": "خطأ في المسافات البادئة", "desc": "أصلح خطأ الإزاحة (Indentation)", "code": "def greet():\nprint(\"Hi\")", "ans": "def greet():\n    print(\"Hi\")", "exp": "في بايثون، يجب إزاحة الكود داخل الدوال بـ 4 مسافات", "diff": "easy", "pts": 10},
+      {"id": "duel_py_3", "title": "نسيان النقطتين الرأسيتين", "desc": "أصلح الخطأ في تعريف الجملة الشرطية", "code": "if x > 5\n    print(x)", "ans": "if x > 5:\n    print(x)", "exp": "يجب وضع : بعد جملة if", "diff": "easy", "pts": 10},
+      {"id": "duel_py_4", "title": "جمع أنواع مختلفة", "desc": "أصلح خطأ النوع (TypeError)", "code": "age = 25\nprint(\"Age is \" + age)", "ans": "age = 25\nprint(\"Age is \" + str(age))", "exp": "لا يمكن جمع نص مع رقم مباشرة؛ يجب تحويل الرقم لنص باستخدام str()", "diff": "medium", "pts": 15},
+      {"id": "duel_py_5", "title": "متغير غير معرف", "desc": "اكتشف الخطأ في اسم المتغير", "code": "user_name = \"Ahmed\"\nprint(username)", "ans": "user_name = \"Ahmed\"\nprint(user_name)", "exp": "اسم المتغير المستدعى غير مطابق للاسم المعرف", "diff": "easy", "pts": 10},
+      {"id": "duel_py_6", "title": "خطأ في فهرس القائمة", "desc": "أصلح الخطأ في الوصول لعنصر القائمة", "code": "nums = [1, 2]\nprint(nums[2])", "ans": "nums = [1, 2]\nprint(nums[1])", "exp": "الفهرس يبدأ من 0؛ القائمة بها عنصران فقط (0 و 1)", "diff": "medium", "pts": 15},
+      {"id": "duel_py_7", "title": "قسمة على صفر", "desc": "أصلح الخطأ المنطقي لمنع الانهيار", "code": "def div(a, b):\n    return a / b", "ans": "def div(a, b):\n    if b == 0: return 0\n    return a / b", "exp": "يجب التأكد من أن المقام لا يساوي صفراً لتجنب ZeroDivisionError", "diff": "medium", "pts": 15},
+      {"id": "duel_py_8", "title": "خطأ في تعريف القاموس", "desc": "أصلح الخطأ في استدعاء مفتاح غير موجود", "code": "d = {\"name\": \"Ali\"}\nprint(d[\"age\"])", "ans": "d = {\"name\": \"Ali\"}\nprint(d.get(\"age\", 0))", "exp": "استدعاء مفتاح غير موجود يسبب KeyError؛ يفضل استخدام get()", "diff": "medium", "pts": 15},
+      {"id": "duel_py_9", "title": "خطأ في غلق القوس", "desc": "أصلح الخطأ في ترتيب الأقواس", "code": "print(\"Result: \", (5 + 2 * 3", "ans": "print(\"Result: \", (5 + 2 * 3))", "exp": "يجب غلق جميع الأقواس المفتوحة", "diff": "easy", "pts": 10},
+      {"id": "duel_py_10", "title": "خطأ في استيراد المكتبات", "desc": "أصلح الخطأ في اسم المكتبة", "code": "import mathmatics", "ans": "import math", "exp": "اسم المكتبة الصحيح في بايثون هو math", "diff": "easy", "pts": 10},
+      {"id": "duel_py_11", "title": "مقارنة خاطئة", "desc": "أصلح خطأ التعيين بدلاً من المقارنة", "code": "if x = 10:\n    print(\"Equal\")", "ans": "if x == 10:\n    print(\"Equal\")", "exp": "نستخدم == للمقارنة و = للتعيين", "diff": "easy", "pts": 10},
+      {"id": "duel_py_12", "title": "خطأ في دالة input", "desc": "أصلح الخطأ عند قراءة رقم من المستخدم", "code": "num = input(\"Enter:\")\nprint(num + 5)", "ans": "num = int(input(\"Enter:\"))\nprint(num + 5)", "exp": "دالة input تعيد نصاً دائماً؛ يجب تحويله لـ int للعمليات الحسابية", "diff": "medium", "pts": 15},
+      {"id": "duel_py_13", "title": "استدعاء دالة غير موجودة", "desc": "أصلح الخطأ في استدعاء خاصية نصية", "code": "name = 'Python'\nprint(name.toUpper())", "ans": "name = 'Python'\nprint(name.upper())", "exp": "الدالة الصحيحة لتحويل النص لحروف كبيرة هي upper()", "diff": "easy", "pts": 10},
+      {"id": "duel_py_14", "title": "خطأ في منطق Boolean", "desc": "أصلح الخطأ في كتابة القيمة المنطقية", "code": "is_ready = true", "ans": "is_ready = True", "exp": "في بايثون، يجب أن يبدأ True و False بحرف كبير", "diff": "easy", "pts": 10},
+      {"id": "duel_py_15", "title": "خطأ في إضافة عنصر للقائمة", "desc": "أصلح الخطأ في إضافة عنصر", "code": "l = [1, 2]\nl.add(3)", "ans": "l = [1, 2]\nl.append(3)", "exp": "نستخدم append() لإضافة عنصر لنهاية القائمة", "diff": "easy", "pts": 10},
+      {"id": "duel_py_16", "title": "خطأ في تنسيق النص", "desc": "أصلح الخطأ في استخدام f-string", "code": "name = 'Ali'\nprint('Hi {name}')", "ans": "name = 'Ali'\nprint(f'Hi {name}')", "exp": "يجب وضع حرف f قبل علامة التنصيص لتفعيل f-string", "diff": "medium", "pts": 15}
+    ],
+    "JavaScript": [
+      {"id": "duel_js_1", "title": "نسيان الفاصلة المنقوطة", "desc": "أصلح الخطأ في نهاية الجملة البرمجية", "code": "console.log(\"Hi\")\nlet x = 5", "ans": "console.log(\"Hi\");\nlet x = 5;", "exp": "يفضل دائماً وضع الفاصلة المنقوطة ; في نهاية كل جملة في JS", "diff": "easy", "pts": 10},
+      {"id": "duel_js_2", "title": "مقارنة القيمة والنوع", "desc": "أصلح الخطأ باستخدام المقارنة الصارمة", "code": "if (x == \"5\") { }", "ans": "if (x === 5) { }", "exp": "نستخدم === للمقارنة الصارمة التي تتحقق من القيمة والنوع معاً", "diff": "easy", "pts": 10},
+      {"id": "duel_js_3", "title": "خطأ في تعريف المتغير", "desc": "أصلح خطأ إعادة تعريف const", "code": "const PI = 3.14;\nPI = 3.15;", "ans": "let pi = 3.14;\npi = 3.15;", "exp": "المتغيرات المعرفة بـ const لا يمكن تغيير قيمتها؛ استخدم let بدلاً منها", "diff": "easy", "pts": 10},
+      {"id": "duel_js_4", "title": "خطأ في الـ Template Literal", "desc": "أصلح الخطأ في دمج النصوص", "code": "let name = \"Ali\";\nconsole.log(\"Hi ${name}\");", "ans": "let name = \"Ali\";\nconsole.log(`Hi ${name}`);", "exp": "يجب استخدام علامة الباك-تيك ` ` لتفعيل الـ Template Literals", "diff": "medium", "pts": 15}
+    ],
+    "Java": [
+      {"id": "duel_java_1", "title": "نسيان الفاصلة المنقوطة", "desc": "أصلح الخطأ في نهاية الجملة", "code": "int x = 5\nSystem.out.println(x)", "ans": "int x = 5;\nSystem.out.println(x);", "exp": "جافا لغة صارمة تتطلب ; في نهاية كل جملة برمجية", "diff": "easy", "pts": 10},
+      {"id": "duel_java_2", "title": "خطأ في اسم الكلاس", "desc": "أصلح الخطأ في تعريف الكلاس الرئيسي", "code": "class main { }", "ans": "class Main { }", "exp": "في جافا، يفضل أن يبدأ اسم الكلاس بحرف كبير، ويجب أن يطابق اسم الملف", "diff": "easy", "pts": 10}
+    ],
+    "C++": [
+      {"id": "duel_cpp_1", "title": "نسيان الفاصلة المنقوطة", "desc": "أصلح الخطأ في نهاية الجملة", "code": "int x = 5\ncout << x;", "ans": "int x = 5;\\ncout << x;", "exp": "سي بلس بلس تتطلب ; في نهاية كل جملة برمجية", "diff": "easy", "pts": 10},
+      {"id": "duel_cpp_2", "title": "خطأ في namespace", "desc": "أصلح الخطأ في الوصول لـ cout", "code": "cout << 'Hi';", "ans": "std::cout << 'Hi';", "exp": "cout معرفة داخل فضاء الأسماء std؛ يجب استدعاؤها بـ std:: أو استخدام using namespace std;", "diff": "medium", "pts": 15},
+      {"id": "duel_cpp_3", "title": "خطأ في عامل الإخراج", "desc": "أصلح اتجاه الأسهم في الطباعة", "code": "cout >> 'Hello';", "ans": "cout << 'Hello';", "exp": "عامل الإخراج مع cout هو << وليس >>", "diff": "easy", "pts": 10}
+    ]
+  },
+  "missing_piece": {
+    "Python": [
+      {"id": "missing_py_1", "title": "أكمل دالة الطباعة", "desc": "اختر القطعة الصحيحة لإكمال الكود", "code": "pr___(\"Hello\")", "opts": "int|ant|ont|ent", "ans": "int", "exp": "الدالة الصحيحة هي print", "diff": "easy", "pts": 10},
+      {"id": "missing_py_2", "title": "تعريف دالة", "desc": "ما الكلمة الناقصة لتعريف دالة؟", "code": "___ greet():\n    print(\"Hi\")", "opts": "function|def|func|void", "ans": "def", "exp": "نستخدم الكلمة المحجوزة def لتعريف الدوال في بايثون", "diff": "easy", "pts": 10}
+    ],
+    "JavaScript": [
+      {"id": "missing_js_1", "title": "أكمل دالة الطباعة", "desc": "ما الكلمة الناقصة لطباعة نص في الكونسول؟", "code": "console.____(\"Hello\");", "opts": "write|log|print|display", "ans": "log", "exp": "نستخدم console.log() لعرض المخرجات برمجياً", "diff": "easy", "pts": 10}
+    ],
+    "C++": [
+      {"id": "missing_cpp_1", "title": "أكمل دالة الطباعة", "desc": "ما الكلمة الناقصة للإخراج في C++؟", "code": "____ << 'Hello';", "opts": "cout|cin|print|out", "ans": "cout", "exp": "cout هي كائن تيار المخرجات القياسي", "diff": "easy", "pts": 10},
+      {"id": "missing_cpp_2", "title": "مكتبة الإدخال والإخراج", "desc": "ما المكتبة الناقصة لاستخدام cout؟", "code": "#include <____>", "opts": "stdio|conio|iostream|string", "ans": "iostream", "exp": "iostream هي المكتبة الأساسية للإدخال والإخراج في C++", "diff": "easy", "pts": 10}
+    ]
+  }
+}

@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "azure-1",
+      "title": "Azure: VMs - الجزء 1",
+      "description": "تعلم VMs في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس VMs في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن VMs. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ VMs في Azure\nprint('Hello from Azure - VMs!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-1-1",
+          "title": "تمرين أساسي: VMs",
+          "description": "قم بتطبيق ما تعلمته عن VMs في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن VMs في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن VMs",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن VMs",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-1-2",
+          "title": "تمرين متوسط: VMs",
+          "description": "حل التمرين الثاني حول VMs في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول VMs في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن VMs",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن VMs",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-1-3",
+          "title": "تمرين متقدم: VMs",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ VMs.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم VMs في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - VMs'\nprint(my_function())",
+          "expected_output": "Azure - VMs",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم VMs؟",
+        "options": [
+          "تطبيق VMs في Azure",
+          "تجاهل VMs في Azure",
+          "إزالة VMs من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم VMs هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن VMs"
+        }
+      ]
+    },
+    {
+      "id": "azure-2",
+      "title": "Azure: Blob - الجزء 2",
+      "description": "تعلم Blob في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Blob في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Blob. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Blob في Azure\nprint('Hello from Azure - Blob!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-2-1",
+          "title": "تمرين أساسي: Blob",
+          "description": "قم بتطبيق ما تعلمته عن Blob في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Blob في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Blob",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Blob",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-2-2",
+          "title": "تمرين متوسط: Blob",
+          "description": "حل التمرين الثاني حول Blob في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Blob في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Blob",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Blob",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-2-3",
+          "title": "تمرين متقدم: Blob",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Blob.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Blob في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Blob'\nprint(my_function())",
+          "expected_output": "Azure - Blob",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Blob؟",
+        "options": [
+          "تطبيق Blob في Azure",
+          "تجاهل Blob في Azure",
+          "إزالة Blob من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Blob هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Blob"
+        }
+      ]
+    },
+    {
+      "id": "azure-3",
+      "title": "Azure: Functions - الجزء 3",
+      "description": "تعلم Functions في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Functions في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Functions. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Functions في Azure\nprint('Hello from Azure - Functions!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-3-1",
+          "title": "تمرين أساسي: Functions",
+          "description": "قم بتطبيق ما تعلمته عن Functions في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Functions في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-3-2",
+          "title": "تمرين متوسط: Functions",
+          "description": "حل التمرين الثاني حول Functions في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Functions في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-3-3",
+          "title": "تمرين متقدم: Functions",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Functions.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Functions في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Functions'\nprint(my_function())",
+          "expected_output": "Azure - Functions",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Functions؟",
+        "options": [
+          "تطبيق Functions في Azure",
+          "تجاهل Functions في Azure",
+          "إزالة Functions من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Functions هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Functions"
+        }
+      ]
+    },
+    {
+      "id": "azure-4",
+      "title": "Azure: CosmosDB - الجزء 4",
+      "description": "تعلم CosmosDB في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CosmosDB في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CosmosDB. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CosmosDB في Azure\nprint('Hello from Azure - CosmosDB!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-4-1",
+          "title": "تمرين أساسي: CosmosDB",
+          "description": "قم بتطبيق ما تعلمته عن CosmosDB في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CosmosDB في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CosmosDB",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CosmosDB",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-4-2",
+          "title": "تمرين متوسط: CosmosDB",
+          "description": "حل التمرين الثاني حول CosmosDB في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CosmosDB في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CosmosDB",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CosmosDB",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-4-3",
+          "title": "تمرين متقدم: CosmosDB",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CosmosDB.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CosmosDB في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - CosmosDB'\nprint(my_function())",
+          "expected_output": "Azure - CosmosDB",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم CosmosDB؟",
+        "options": [
+          "تطبيق CosmosDB في Azure",
+          "تجاهل CosmosDB في Azure",
+          "إزالة CosmosDB من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CosmosDB هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CosmosDB"
+        }
+      ]
+    },
+    {
+      "id": "azure-5",
+      "title": "Azure: SQL - الجزء 5",
+      "description": "تعلم SQL في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SQL في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SQL. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SQL في Azure\nprint('Hello from Azure - SQL!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-5-1",
+          "title": "تمرين أساسي: SQL",
+          "description": "قم بتطبيق ما تعلمته عن SQL في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SQL في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SQL",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SQL",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-5-2",
+          "title": "تمرين متوسط: SQL",
+          "description": "حل التمرين الثاني حول SQL في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SQL في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SQL",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SQL",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-5-3",
+          "title": "تمرين متقدم: SQL",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SQL.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SQL في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - SQL'\nprint(my_function())",
+          "expected_output": "Azure - SQL",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم SQL؟",
+        "options": [
+          "تطبيق SQL في Azure",
+          "تجاهل SQL في Azure",
+          "إزالة SQL من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SQL هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SQL"
+        }
+      ]
+    },
+    {
+      "id": "azure-6",
+      "title": "Azure: CDN - الجزء 6",
+      "description": "تعلم CDN في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CDN في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CDN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CDN في Azure\nprint('Hello from Azure - CDN!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-6-1",
+          "title": "تمرين أساسي: CDN",
+          "description": "قم بتطبيق ما تعلمته عن CDN في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CDN في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-6-2",
+          "title": "تمرين متوسط: CDN",
+          "description": "حل التمرين الثاني حول CDN في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CDN في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-6-3",
+          "title": "تمرين متقدم: CDN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CDN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CDN في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - CDN'\nprint(my_function())",
+          "expected_output": "Azure - CDN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم CDN؟",
+        "options": [
+          "تطبيق CDN في Azure",
+          "تجاهل CDN في Azure",
+          "إزالة CDN من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CDN هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CDN"
+        }
+      ]
+    },
+    {
+      "id": "azure-7",
+      "title": "Azure: DNS - الجزء 7",
+      "description": "تعلم DNS في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DNS في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DNS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DNS في Azure\nprint('Hello from Azure - DNS!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-7-1",
+          "title": "تمرين أساسي: DNS",
+          "description": "قم بتطبيق ما تعلمته عن DNS في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DNS في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-7-2",
+          "title": "تمرين متوسط: DNS",
+          "description": "حل التمرين الثاني حول DNS في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DNS في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-7-3",
+          "title": "تمرين متقدم: DNS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DNS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DNS في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - DNS'\nprint(my_function())",
+          "expected_output": "Azure - DNS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم DNS؟",
+        "options": [
+          "تطبيق DNS في Azure",
+          "تجاهل DNS في Azure",
+          "إزالة DNS من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DNS هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DNS"
+        }
+      ]
+    },
+    {
+      "id": "azure-8",
+      "title": "Azure: ARM - الجزء 8",
+      "description": "تعلم ARM في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ARM في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ARM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ARM في Azure\nprint('Hello from Azure - ARM!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-8-1",
+          "title": "تمرين أساسي: ARM",
+          "description": "قم بتطبيق ما تعلمته عن ARM في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ARM في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ARM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ARM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-8-2",
+          "title": "تمرين متوسط: ARM",
+          "description": "حل التمرين الثاني حول ARM في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ARM في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ARM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ARM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-8-3",
+          "title": "تمرين متقدم: ARM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ARM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ARM في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - ARM'\nprint(my_function())",
+          "expected_output": "Azure - ARM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم ARM؟",
+        "options": [
+          "تطبيق ARM في Azure",
+          "تجاهل ARM في Azure",
+          "إزالة ARM من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ARM هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ARM"
+        }
+      ]
+    },
+    {
+      "id": "azure-9",
+      "title": "Azure: AD - الجزء 9",
+      "description": "تعلم AD في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس AD في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن AD. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ AD في Azure\nprint('Hello from Azure - AD!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-9-1",
+          "title": "تمرين أساسي: AD",
+          "description": "قم بتطبيق ما تعلمته عن AD في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن AD في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن AD",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن AD",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-9-2",
+          "title": "تمرين متوسط: AD",
+          "description": "حل التمرين الثاني حول AD في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول AD في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن AD",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن AD",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-9-3",
+          "title": "تمرين متقدم: AD",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ AD.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم AD في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - AD'\nprint(my_function())",
+          "expected_output": "Azure - AD",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم AD؟",
+        "options": [
+          "تطبيق AD في Azure",
+          "تجاهل AD في Azure",
+          "إزالة AD من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم AD هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن AD"
+        }
+      ]
+    },
+    {
+      "id": "azure-10",
+      "title": "Azure: Monitor - الجزء 10",
+      "description": "تعلم Monitor في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Monitor في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Monitor. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Monitor في Azure\nprint('Hello from Azure - Monitor!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-10-1",
+          "title": "تمرين أساسي: Monitor",
+          "description": "قم بتطبيق ما تعلمته عن Monitor في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Monitor في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Monitor",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Monitor",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-10-2",
+          "title": "تمرين متوسط: Monitor",
+          "description": "حل التمرين الثاني حول Monitor في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Monitor في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitor",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitor",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-10-3",
+          "title": "تمرين متقدم: Monitor",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Monitor.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Monitor في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Monitor'\nprint(my_function())",
+          "expected_output": "Azure - Monitor",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Monitor؟",
+        "options": [
+          "تطبيق Monitor في Azure",
+          "تجاهل Monitor في Azure",
+          "إزالة Monitor من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Monitor هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Monitor"
+        }
+      ]
+    },
+    {
+      "id": "azure-11",
+      "title": "Azure: VMs - الجزء 11",
+      "description": "تعلم VMs في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس VMs في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن VMs. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ VMs في Azure\nprint('Hello from Azure - VMs!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-11-1",
+          "title": "تمرين أساسي: VMs",
+          "description": "قم بتطبيق ما تعلمته عن VMs في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن VMs في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن VMs",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن VMs",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-11-2",
+          "title": "تمرين متوسط: VMs",
+          "description": "حل التمرين الثاني حول VMs في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول VMs في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن VMs",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن VMs",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-11-3",
+          "title": "تمرين متقدم: VMs",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ VMs.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم VMs في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - VMs'\nprint(my_function())",
+          "expected_output": "Azure - VMs",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم VMs؟",
+        "options": [
+          "تطبيق VMs في Azure",
+          "تجاهل VMs في Azure",
+          "إزالة VMs من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم VMs هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن VMs"
+        }
+      ]
+    },
+    {
+      "id": "azure-12",
+      "title": "Azure: Blob - الجزء 12",
+      "description": "تعلم Blob في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Blob في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Blob. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Blob في Azure\nprint('Hello from Azure - Blob!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-12-1",
+          "title": "تمرين أساسي: Blob",
+          "description": "قم بتطبيق ما تعلمته عن Blob في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Blob في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Blob",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Blob",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-12-2",
+          "title": "تمرين متوسط: Blob",
+          "description": "حل التمرين الثاني حول Blob في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Blob في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Blob",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Blob",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-12-3",
+          "title": "تمرين متقدم: Blob",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Blob.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Blob في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Blob'\nprint(my_function())",
+          "expected_output": "Azure - Blob",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Blob؟",
+        "options": [
+          "تطبيق Blob في Azure",
+          "تجاهل Blob في Azure",
+          "إزالة Blob من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Blob هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Blob"
+        }
+      ]
+    },
+    {
+      "id": "azure-13",
+      "title": "Azure: Functions - الجزء 13",
+      "description": "تعلم Functions في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Functions في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Functions. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Functions في Azure\nprint('Hello from Azure - Functions!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-13-1",
+          "title": "تمرين أساسي: Functions",
+          "description": "قم بتطبيق ما تعلمته عن Functions في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Functions في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-13-2",
+          "title": "تمرين متوسط: Functions",
+          "description": "حل التمرين الثاني حول Functions في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Functions في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-13-3",
+          "title": "تمرين متقدم: Functions",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Functions.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Functions في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Functions'\nprint(my_function())",
+          "expected_output": "Azure - Functions",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Functions؟",
+        "options": [
+          "تطبيق Functions في Azure",
+          "تجاهل Functions في Azure",
+          "إزالة Functions من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Functions هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Functions"
+        }
+      ]
+    },
+    {
+      "id": "azure-14",
+      "title": "Azure: CosmosDB - الجزء 14",
+      "description": "تعلم CosmosDB في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CosmosDB في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CosmosDB. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CosmosDB في Azure\nprint('Hello from Azure - CosmosDB!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-14-1",
+          "title": "تمرين أساسي: CosmosDB",
+          "description": "قم بتطبيق ما تعلمته عن CosmosDB في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CosmosDB في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CosmosDB",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CosmosDB",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-14-2",
+          "title": "تمرين متوسط: CosmosDB",
+          "description": "حل التمرين الثاني حول CosmosDB في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CosmosDB في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CosmosDB",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CosmosDB",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-14-3",
+          "title": "تمرين متقدم: CosmosDB",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CosmosDB.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CosmosDB في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - CosmosDB'\nprint(my_function())",
+          "expected_output": "Azure - CosmosDB",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم CosmosDB؟",
+        "options": [
+          "تطبيق CosmosDB في Azure",
+          "تجاهل CosmosDB في Azure",
+          "إزالة CosmosDB من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CosmosDB هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CosmosDB"
+        }
+      ]
+    },
+    {
+      "id": "azure-15",
+      "title": "Azure: SQL - الجزء 15",
+      "description": "تعلم SQL في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SQL في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SQL. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SQL في Azure\nprint('Hello from Azure - SQL!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-15-1",
+          "title": "تمرين أساسي: SQL",
+          "description": "قم بتطبيق ما تعلمته عن SQL في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SQL في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SQL",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SQL",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-15-2",
+          "title": "تمرين متوسط: SQL",
+          "description": "حل التمرين الثاني حول SQL في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SQL في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SQL",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SQL",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-15-3",
+          "title": "تمرين متقدم: SQL",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SQL.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SQL في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - SQL'\nprint(my_function())",
+          "expected_output": "Azure - SQL",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم SQL؟",
+        "options": [
+          "تطبيق SQL في Azure",
+          "تجاهل SQL في Azure",
+          "إزالة SQL من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SQL هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SQL"
+        }
+      ]
+    },
+    {
+      "id": "azure-16",
+      "title": "Azure: CDN - الجزء 16",
+      "description": "تعلم CDN في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CDN في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CDN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CDN في Azure\nprint('Hello from Azure - CDN!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-16-1",
+          "title": "تمرين أساسي: CDN",
+          "description": "قم بتطبيق ما تعلمته عن CDN في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CDN في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-16-2",
+          "title": "تمرين متوسط: CDN",
+          "description": "حل التمرين الثاني حول CDN في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CDN في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-16-3",
+          "title": "تمرين متقدم: CDN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CDN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CDN في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - CDN'\nprint(my_function())",
+          "expected_output": "Azure - CDN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم CDN؟",
+        "options": [
+          "تطبيق CDN في Azure",
+          "تجاهل CDN في Azure",
+          "إزالة CDN من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CDN هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CDN"
+        }
+      ]
+    },
+    {
+      "id": "azure-17",
+      "title": "Azure: DNS - الجزء 17",
+      "description": "تعلم DNS في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DNS في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DNS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DNS في Azure\nprint('Hello from Azure - DNS!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-17-1",
+          "title": "تمرين أساسي: DNS",
+          "description": "قم بتطبيق ما تعلمته عن DNS في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DNS في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-17-2",
+          "title": "تمرين متوسط: DNS",
+          "description": "حل التمرين الثاني حول DNS في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DNS في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-17-3",
+          "title": "تمرين متقدم: DNS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DNS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DNS في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - DNS'\nprint(my_function())",
+          "expected_output": "Azure - DNS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم DNS؟",
+        "options": [
+          "تطبيق DNS في Azure",
+          "تجاهل DNS في Azure",
+          "إزالة DNS من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DNS هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DNS"
+        }
+      ]
+    },
+    {
+      "id": "azure-18",
+      "title": "Azure: ARM - الجزء 18",
+      "description": "تعلم ARM في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ARM في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ARM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ARM في Azure\nprint('Hello from Azure - ARM!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-18-1",
+          "title": "تمرين أساسي: ARM",
+          "description": "قم بتطبيق ما تعلمته عن ARM في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ARM في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ARM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ARM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-18-2",
+          "title": "تمرين متوسط: ARM",
+          "description": "حل التمرين الثاني حول ARM في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ARM في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ARM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ARM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-18-3",
+          "title": "تمرين متقدم: ARM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ARM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ARM في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - ARM'\nprint(my_function())",
+          "expected_output": "Azure - ARM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم ARM؟",
+        "options": [
+          "تطبيق ARM في Azure",
+          "تجاهل ARM في Azure",
+          "إزالة ARM من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ARM هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ARM"
+        }
+      ]
+    },
+    {
+      "id": "azure-19",
+      "title": "Azure: AD - الجزء 19",
+      "description": "تعلم AD في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس AD في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن AD. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ AD في Azure\nprint('Hello from Azure - AD!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-19-1",
+          "title": "تمرين أساسي: AD",
+          "description": "قم بتطبيق ما تعلمته عن AD في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن AD في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن AD",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن AD",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-19-2",
+          "title": "تمرين متوسط: AD",
+          "description": "حل التمرين الثاني حول AD في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول AD في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن AD",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن AD",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-19-3",
+          "title": "تمرين متقدم: AD",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ AD.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم AD في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - AD'\nprint(my_function())",
+          "expected_output": "Azure - AD",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم AD؟",
+        "options": [
+          "تطبيق AD في Azure",
+          "تجاهل AD في Azure",
+          "إزالة AD من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم AD هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن AD"
+        }
+      ]
+    },
+    {
+      "id": "azure-20",
+      "title": "Azure: Monitor - الجزء 20",
+      "description": "تعلم Monitor في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Monitor في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Monitor. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Monitor في Azure\nprint('Hello from Azure - Monitor!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-20-1",
+          "title": "تمرين أساسي: Monitor",
+          "description": "قم بتطبيق ما تعلمته عن Monitor في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Monitor في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Monitor",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Monitor",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-20-2",
+          "title": "تمرين متوسط: Monitor",
+          "description": "حل التمرين الثاني حول Monitor في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Monitor في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitor",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitor",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-20-3",
+          "title": "تمرين متقدم: Monitor",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Monitor.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Monitor في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Monitor'\nprint(my_function())",
+          "expected_output": "Azure - Monitor",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Monitor؟",
+        "options": [
+          "تطبيق Monitor في Azure",
+          "تجاهل Monitor في Azure",
+          "إزالة Monitor من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Monitor هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Monitor"
+        }
+      ]
+    },
+    {
+      "id": "azure-21",
+      "title": "Azure: VMs - الجزء 21",
+      "description": "تعلم VMs في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس VMs في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن VMs. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ VMs في Azure\nprint('Hello from Azure - VMs!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-21-1",
+          "title": "تمرين أساسي: VMs",
+          "description": "قم بتطبيق ما تعلمته عن VMs في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن VMs في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن VMs",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن VMs",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-21-2",
+          "title": "تمرين متوسط: VMs",
+          "description": "حل التمرين الثاني حول VMs في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول VMs في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن VMs",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن VMs",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-21-3",
+          "title": "تمرين متقدم: VMs",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ VMs.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم VMs في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - VMs'\nprint(my_function())",
+          "expected_output": "Azure - VMs",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم VMs؟",
+        "options": [
+          "تطبيق VMs في Azure",
+          "تجاهل VMs في Azure",
+          "إزالة VMs من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم VMs هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن VMs"
+        }
+      ]
+    },
+    {
+      "id": "azure-22",
+      "title": "Azure: Blob - الجزء 22",
+      "description": "تعلم Blob في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Blob في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Blob. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Blob في Azure\nprint('Hello from Azure - Blob!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-22-1",
+          "title": "تمرين أساسي: Blob",
+          "description": "قم بتطبيق ما تعلمته عن Blob في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Blob في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Blob",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Blob",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-22-2",
+          "title": "تمرين متوسط: Blob",
+          "description": "حل التمرين الثاني حول Blob في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Blob في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Blob",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Blob",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-22-3",
+          "title": "تمرين متقدم: Blob",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Blob.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Blob في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Blob'\nprint(my_function())",
+          "expected_output": "Azure - Blob",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Blob؟",
+        "options": [
+          "تطبيق Blob في Azure",
+          "تجاهل Blob في Azure",
+          "إزالة Blob من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Blob هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Blob"
+        }
+      ]
+    },
+    {
+      "id": "azure-23",
+      "title": "Azure: Functions - الجزء 23",
+      "description": "تعلم Functions في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Functions في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Functions. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Functions في Azure\nprint('Hello from Azure - Functions!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-23-1",
+          "title": "تمرين أساسي: Functions",
+          "description": "قم بتطبيق ما تعلمته عن Functions في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Functions في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-23-2",
+          "title": "تمرين متوسط: Functions",
+          "description": "حل التمرين الثاني حول Functions في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Functions في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-23-3",
+          "title": "تمرين متقدم: Functions",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Functions.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Functions في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Functions'\nprint(my_function())",
+          "expected_output": "Azure - Functions",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Functions؟",
+        "options": [
+          "تطبيق Functions في Azure",
+          "تجاهل Functions في Azure",
+          "إزالة Functions من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Functions هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Functions"
+        }
+      ]
+    },
+    {
+      "id": "azure-24",
+      "title": "Azure: CosmosDB - الجزء 24",
+      "description": "تعلم CosmosDB في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CosmosDB في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CosmosDB. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CosmosDB في Azure\nprint('Hello from Azure - CosmosDB!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-24-1",
+          "title": "تمرين أساسي: CosmosDB",
+          "description": "قم بتطبيق ما تعلمته عن CosmosDB في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CosmosDB في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CosmosDB",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CosmosDB",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-24-2",
+          "title": "تمرين متوسط: CosmosDB",
+          "description": "حل التمرين الثاني حول CosmosDB في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CosmosDB في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CosmosDB",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CosmosDB",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-24-3",
+          "title": "تمرين متقدم: CosmosDB",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CosmosDB.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CosmosDB في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - CosmosDB'\nprint(my_function())",
+          "expected_output": "Azure - CosmosDB",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم CosmosDB؟",
+        "options": [
+          "تطبيق CosmosDB في Azure",
+          "تجاهل CosmosDB في Azure",
+          "إزالة CosmosDB من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CosmosDB هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CosmosDB"
+        }
+      ]
+    },
+    {
+      "id": "azure-25",
+      "title": "Azure: SQL - الجزء 25",
+      "description": "تعلم SQL في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SQL في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SQL. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SQL في Azure\nprint('Hello from Azure - SQL!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-25-1",
+          "title": "تمرين أساسي: SQL",
+          "description": "قم بتطبيق ما تعلمته عن SQL في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SQL في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SQL",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SQL",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-25-2",
+          "title": "تمرين متوسط: SQL",
+          "description": "حل التمرين الثاني حول SQL في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SQL في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SQL",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SQL",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-25-3",
+          "title": "تمرين متقدم: SQL",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SQL.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SQL في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - SQL'\nprint(my_function())",
+          "expected_output": "Azure - SQL",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم SQL؟",
+        "options": [
+          "تطبيق SQL في Azure",
+          "تجاهل SQL في Azure",
+          "إزالة SQL من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SQL هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SQL"
+        }
+      ]
+    },
+    {
+      "id": "azure-26",
+      "title": "Azure: CDN - الجزء 26",
+      "description": "تعلم CDN في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CDN في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CDN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CDN في Azure\nprint('Hello from Azure - CDN!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-26-1",
+          "title": "تمرين أساسي: CDN",
+          "description": "قم بتطبيق ما تعلمته عن CDN في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CDN في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-26-2",
+          "title": "تمرين متوسط: CDN",
+          "description": "حل التمرين الثاني حول CDN في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CDN في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-26-3",
+          "title": "تمرين متقدم: CDN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CDN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CDN في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - CDN'\nprint(my_function())",
+          "expected_output": "Azure - CDN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم CDN؟",
+        "options": [
+          "تطبيق CDN في Azure",
+          "تجاهل CDN في Azure",
+          "إزالة CDN من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CDN هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CDN"
+        }
+      ]
+    },
+    {
+      "id": "azure-27",
+      "title": "Azure: DNS - الجزء 27",
+      "description": "تعلم DNS في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DNS في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DNS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DNS في Azure\nprint('Hello from Azure - DNS!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-27-1",
+          "title": "تمرين أساسي: DNS",
+          "description": "قم بتطبيق ما تعلمته عن DNS في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DNS في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-27-2",
+          "title": "تمرين متوسط: DNS",
+          "description": "حل التمرين الثاني حول DNS في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DNS في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-27-3",
+          "title": "تمرين متقدم: DNS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DNS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DNS في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - DNS'\nprint(my_function())",
+          "expected_output": "Azure - DNS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم DNS؟",
+        "options": [
+          "تطبيق DNS في Azure",
+          "تجاهل DNS في Azure",
+          "إزالة DNS من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DNS هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DNS"
+        }
+      ]
+    },
+    {
+      "id": "azure-28",
+      "title": "Azure: ARM - الجزء 28",
+      "description": "تعلم ARM في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ARM في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ARM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ARM في Azure\nprint('Hello from Azure - ARM!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-28-1",
+          "title": "تمرين أساسي: ARM",
+          "description": "قم بتطبيق ما تعلمته عن ARM في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ARM في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ARM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ARM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-28-2",
+          "title": "تمرين متوسط: ARM",
+          "description": "حل التمرين الثاني حول ARM في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ARM في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ARM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ARM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-28-3",
+          "title": "تمرين متقدم: ARM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ARM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ARM في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - ARM'\nprint(my_function())",
+          "expected_output": "Azure - ARM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم ARM؟",
+        "options": [
+          "تطبيق ARM في Azure",
+          "تجاهل ARM في Azure",
+          "إزالة ARM من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ARM هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ARM"
+        }
+      ]
+    },
+    {
+      "id": "azure-29",
+      "title": "Azure: AD - الجزء 29",
+      "description": "تعلم AD في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس AD في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن AD. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ AD في Azure\nprint('Hello from Azure - AD!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-29-1",
+          "title": "تمرين أساسي: AD",
+          "description": "قم بتطبيق ما تعلمته عن AD في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن AD في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن AD",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن AD",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-29-2",
+          "title": "تمرين متوسط: AD",
+          "description": "حل التمرين الثاني حول AD في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول AD في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن AD",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن AD",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-29-3",
+          "title": "تمرين متقدم: AD",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ AD.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم AD في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - AD'\nprint(my_function())",
+          "expected_output": "Azure - AD",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم AD؟",
+        "options": [
+          "تطبيق AD في Azure",
+          "تجاهل AD في Azure",
+          "إزالة AD من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم AD هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن AD"
+        }
+      ]
+    },
+    {
+      "id": "azure-30",
+      "title": "Azure: Monitor - الجزء 30",
+      "description": "تعلم Monitor في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Monitor في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Monitor. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Monitor في Azure\nprint('Hello from Azure - Monitor!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-30-1",
+          "title": "تمرين أساسي: Monitor",
+          "description": "قم بتطبيق ما تعلمته عن Monitor في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Monitor في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Monitor",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Monitor",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-30-2",
+          "title": "تمرين متوسط: Monitor",
+          "description": "حل التمرين الثاني حول Monitor في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Monitor في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitor",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitor",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-30-3",
+          "title": "تمرين متقدم: Monitor",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Monitor.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Monitor في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Monitor'\nprint(my_function())",
+          "expected_output": "Azure - Monitor",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Monitor؟",
+        "options": [
+          "تطبيق Monitor في Azure",
+          "تجاهل Monitor في Azure",
+          "إزالة Monitor من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Monitor هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Monitor"
+        }
+      ]
+    },
+    {
+      "id": "azure-31",
+      "title": "Azure: VMs - الجزء 31",
+      "description": "تعلم VMs في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس VMs في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن VMs. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ VMs في Azure\nprint('Hello from Azure - VMs!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-31-1",
+          "title": "تمرين أساسي: VMs",
+          "description": "قم بتطبيق ما تعلمته عن VMs في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن VMs في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن VMs",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن VMs",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-31-2",
+          "title": "تمرين متوسط: VMs",
+          "description": "حل التمرين الثاني حول VMs في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول VMs في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن VMs",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن VMs",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-31-3",
+          "title": "تمرين متقدم: VMs",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ VMs.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم VMs في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - VMs'\nprint(my_function())",
+          "expected_output": "Azure - VMs",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم VMs؟",
+        "options": [
+          "تطبيق VMs في Azure",
+          "تجاهل VMs في Azure",
+          "إزالة VMs من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم VMs هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن VMs"
+        }
+      ]
+    },
+    {
+      "id": "azure-32",
+      "title": "Azure: Blob - الجزء 32",
+      "description": "تعلم Blob في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Blob في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Blob. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Blob في Azure\nprint('Hello from Azure - Blob!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-32-1",
+          "title": "تمرين أساسي: Blob",
+          "description": "قم بتطبيق ما تعلمته عن Blob في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Blob في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Blob",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Blob",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-32-2",
+          "title": "تمرين متوسط: Blob",
+          "description": "حل التمرين الثاني حول Blob في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Blob في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Blob",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Blob",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-32-3",
+          "title": "تمرين متقدم: Blob",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Blob.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Blob في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Blob'\nprint(my_function())",
+          "expected_output": "Azure - Blob",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Blob؟",
+        "options": [
+          "تطبيق Blob في Azure",
+          "تجاهل Blob في Azure",
+          "إزالة Blob من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Blob هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Blob"
+        }
+      ]
+    },
+    {
+      "id": "azure-33",
+      "title": "Azure: Functions - الجزء 33",
+      "description": "تعلم Functions في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Functions في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Functions. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Functions في Azure\nprint('Hello from Azure - Functions!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-33-1",
+          "title": "تمرين أساسي: Functions",
+          "description": "قم بتطبيق ما تعلمته عن Functions في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Functions في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-33-2",
+          "title": "تمرين متوسط: Functions",
+          "description": "حل التمرين الثاني حول Functions في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Functions في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-33-3",
+          "title": "تمرين متقدم: Functions",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Functions.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Functions في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Functions'\nprint(my_function())",
+          "expected_output": "Azure - Functions",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Functions؟",
+        "options": [
+          "تطبيق Functions في Azure",
+          "تجاهل Functions في Azure",
+          "إزالة Functions من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Functions هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Functions"
+        }
+      ]
+    },
+    {
+      "id": "azure-34",
+      "title": "Azure: CosmosDB - الجزء 34",
+      "description": "تعلم CosmosDB في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CosmosDB في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CosmosDB. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CosmosDB في Azure\nprint('Hello from Azure - CosmosDB!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-34-1",
+          "title": "تمرين أساسي: CosmosDB",
+          "description": "قم بتطبيق ما تعلمته عن CosmosDB في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CosmosDB في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CosmosDB",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CosmosDB",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-34-2",
+          "title": "تمرين متوسط: CosmosDB",
+          "description": "حل التمرين الثاني حول CosmosDB في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CosmosDB في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CosmosDB",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CosmosDB",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-34-3",
+          "title": "تمرين متقدم: CosmosDB",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CosmosDB.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CosmosDB في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - CosmosDB'\nprint(my_function())",
+          "expected_output": "Azure - CosmosDB",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم CosmosDB؟",
+        "options": [
+          "تطبيق CosmosDB في Azure",
+          "تجاهل CosmosDB في Azure",
+          "إزالة CosmosDB من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CosmosDB هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CosmosDB"
+        }
+      ]
+    },
+    {
+      "id": "azure-35",
+      "title": "Azure: SQL - الجزء 35",
+      "description": "تعلم SQL في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SQL في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SQL. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SQL في Azure\nprint('Hello from Azure - SQL!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-35-1",
+          "title": "تمرين أساسي: SQL",
+          "description": "قم بتطبيق ما تعلمته عن SQL في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SQL في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SQL",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SQL",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-35-2",
+          "title": "تمرين متوسط: SQL",
+          "description": "حل التمرين الثاني حول SQL في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SQL في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SQL",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SQL",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-35-3",
+          "title": "تمرين متقدم: SQL",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SQL.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SQL في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - SQL'\nprint(my_function())",
+          "expected_output": "Azure - SQL",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم SQL؟",
+        "options": [
+          "تطبيق SQL في Azure",
+          "تجاهل SQL في Azure",
+          "إزالة SQL من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SQL هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SQL"
+        }
+      ]
+    },
+    {
+      "id": "azure-36",
+      "title": "Azure: CDN - الجزء 36",
+      "description": "تعلم CDN في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CDN في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CDN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CDN في Azure\nprint('Hello from Azure - CDN!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-36-1",
+          "title": "تمرين أساسي: CDN",
+          "description": "قم بتطبيق ما تعلمته عن CDN في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CDN في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-36-2",
+          "title": "تمرين متوسط: CDN",
+          "description": "حل التمرين الثاني حول CDN في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CDN في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-36-3",
+          "title": "تمرين متقدم: CDN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CDN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CDN في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - CDN'\nprint(my_function())",
+          "expected_output": "Azure - CDN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم CDN؟",
+        "options": [
+          "تطبيق CDN في Azure",
+          "تجاهل CDN في Azure",
+          "إزالة CDN من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CDN هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CDN"
+        }
+      ]
+    },
+    {
+      "id": "azure-37",
+      "title": "Azure: DNS - الجزء 37",
+      "description": "تعلم DNS في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DNS في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DNS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DNS في Azure\nprint('Hello from Azure - DNS!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-37-1",
+          "title": "تمرين أساسي: DNS",
+          "description": "قم بتطبيق ما تعلمته عن DNS في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DNS في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-37-2",
+          "title": "تمرين متوسط: DNS",
+          "description": "حل التمرين الثاني حول DNS في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DNS في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-37-3",
+          "title": "تمرين متقدم: DNS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DNS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DNS في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - DNS'\nprint(my_function())",
+          "expected_output": "Azure - DNS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم DNS؟",
+        "options": [
+          "تطبيق DNS في Azure",
+          "تجاهل DNS في Azure",
+          "إزالة DNS من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DNS هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DNS"
+        }
+      ]
+    },
+    {
+      "id": "azure-38",
+      "title": "Azure: ARM - الجزء 38",
+      "description": "تعلم ARM في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ARM في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ARM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ARM في Azure\nprint('Hello from Azure - ARM!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-38-1",
+          "title": "تمرين أساسي: ARM",
+          "description": "قم بتطبيق ما تعلمته عن ARM في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ARM في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ARM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ARM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-38-2",
+          "title": "تمرين متوسط: ARM",
+          "description": "حل التمرين الثاني حول ARM في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ARM في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ARM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ARM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-38-3",
+          "title": "تمرين متقدم: ARM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ARM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ARM في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - ARM'\nprint(my_function())",
+          "expected_output": "Azure - ARM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم ARM؟",
+        "options": [
+          "تطبيق ARM في Azure",
+          "تجاهل ARM في Azure",
+          "إزالة ARM من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ARM هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ARM"
+        }
+      ]
+    },
+    {
+      "id": "azure-39",
+      "title": "Azure: AD - الجزء 39",
+      "description": "تعلم AD في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس AD في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن AD. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ AD في Azure\nprint('Hello from Azure - AD!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-39-1",
+          "title": "تمرين أساسي: AD",
+          "description": "قم بتطبيق ما تعلمته عن AD في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن AD في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن AD",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن AD",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-39-2",
+          "title": "تمرين متوسط: AD",
+          "description": "حل التمرين الثاني حول AD في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول AD في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن AD",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن AD",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-39-3",
+          "title": "تمرين متقدم: AD",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ AD.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم AD في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - AD'\nprint(my_function())",
+          "expected_output": "Azure - AD",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم AD؟",
+        "options": [
+          "تطبيق AD في Azure",
+          "تجاهل AD في Azure",
+          "إزالة AD من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم AD هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن AD"
+        }
+      ]
+    },
+    {
+      "id": "azure-40",
+      "title": "Azure: Monitor - الجزء 40",
+      "description": "تعلم Monitor في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Monitor في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Monitor. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Monitor في Azure\nprint('Hello from Azure - Monitor!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-40-1",
+          "title": "تمرين أساسي: Monitor",
+          "description": "قم بتطبيق ما تعلمته عن Monitor في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Monitor في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Monitor",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Monitor",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-40-2",
+          "title": "تمرين متوسط: Monitor",
+          "description": "حل التمرين الثاني حول Monitor في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Monitor في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitor",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitor",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-40-3",
+          "title": "تمرين متقدم: Monitor",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Monitor.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Monitor في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Monitor'\nprint(my_function())",
+          "expected_output": "Azure - Monitor",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Monitor؟",
+        "options": [
+          "تطبيق Monitor في Azure",
+          "تجاهل Monitor في Azure",
+          "إزالة Monitor من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Monitor هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Monitor"
+        }
+      ]
+    },
+    {
+      "id": "azure-41",
+      "title": "Azure: VMs - الجزء 41",
+      "description": "تعلم VMs في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس VMs في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن VMs. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ VMs في Azure\nprint('Hello from Azure - VMs!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-41-1",
+          "title": "تمرين أساسي: VMs",
+          "description": "قم بتطبيق ما تعلمته عن VMs في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن VMs في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن VMs",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن VMs",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-41-2",
+          "title": "تمرين متوسط: VMs",
+          "description": "حل التمرين الثاني حول VMs في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول VMs في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن VMs",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن VMs",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-41-3",
+          "title": "تمرين متقدم: VMs",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ VMs.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم VMs في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - VMs'\nprint(my_function())",
+          "expected_output": "Azure - VMs",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم VMs؟",
+        "options": [
+          "تطبيق VMs في Azure",
+          "تجاهل VMs في Azure",
+          "إزالة VMs من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم VMs هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن VMs"
+        }
+      ]
+    },
+    {
+      "id": "azure-42",
+      "title": "Azure: Blob - الجزء 42",
+      "description": "تعلم Blob في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Blob في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Blob. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Blob في Azure\nprint('Hello from Azure - Blob!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-42-1",
+          "title": "تمرين أساسي: Blob",
+          "description": "قم بتطبيق ما تعلمته عن Blob في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Blob في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Blob",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Blob",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-42-2",
+          "title": "تمرين متوسط: Blob",
+          "description": "حل التمرين الثاني حول Blob في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Blob في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Blob",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Blob",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-42-3",
+          "title": "تمرين متقدم: Blob",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Blob.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Blob في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Blob'\nprint(my_function())",
+          "expected_output": "Azure - Blob",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Blob؟",
+        "options": [
+          "تطبيق Blob في Azure",
+          "تجاهل Blob في Azure",
+          "إزالة Blob من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Blob هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Blob"
+        }
+      ]
+    },
+    {
+      "id": "azure-43",
+      "title": "Azure: Functions - الجزء 43",
+      "description": "تعلم Functions في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Functions في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Functions. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Functions في Azure\nprint('Hello from Azure - Functions!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-43-1",
+          "title": "تمرين أساسي: Functions",
+          "description": "قم بتطبيق ما تعلمته عن Functions في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Functions في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-43-2",
+          "title": "تمرين متوسط: Functions",
+          "description": "حل التمرين الثاني حول Functions في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Functions في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-43-3",
+          "title": "تمرين متقدم: Functions",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Functions.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Functions في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Functions'\nprint(my_function())",
+          "expected_output": "Azure - Functions",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Functions؟",
+        "options": [
+          "تطبيق Functions في Azure",
+          "تجاهل Functions في Azure",
+          "إزالة Functions من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Functions هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Functions"
+        }
+      ]
+    },
+    {
+      "id": "azure-44",
+      "title": "Azure: CosmosDB - الجزء 44",
+      "description": "تعلم CosmosDB في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CosmosDB في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CosmosDB. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CosmosDB في Azure\nprint('Hello from Azure - CosmosDB!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-44-1",
+          "title": "تمرين أساسي: CosmosDB",
+          "description": "قم بتطبيق ما تعلمته عن CosmosDB في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CosmosDB في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CosmosDB",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CosmosDB",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-44-2",
+          "title": "تمرين متوسط: CosmosDB",
+          "description": "حل التمرين الثاني حول CosmosDB في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CosmosDB في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CosmosDB",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CosmosDB",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-44-3",
+          "title": "تمرين متقدم: CosmosDB",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CosmosDB.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CosmosDB في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - CosmosDB'\nprint(my_function())",
+          "expected_output": "Azure - CosmosDB",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم CosmosDB؟",
+        "options": [
+          "تطبيق CosmosDB في Azure",
+          "تجاهل CosmosDB في Azure",
+          "إزالة CosmosDB من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CosmosDB هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CosmosDB"
+        }
+      ]
+    },
+    {
+      "id": "azure-45",
+      "title": "Azure: SQL - الجزء 45",
+      "description": "تعلم SQL في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SQL في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SQL. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SQL في Azure\nprint('Hello from Azure - SQL!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-45-1",
+          "title": "تمرين أساسي: SQL",
+          "description": "قم بتطبيق ما تعلمته عن SQL في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SQL في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SQL",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SQL",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-45-2",
+          "title": "تمرين متوسط: SQL",
+          "description": "حل التمرين الثاني حول SQL في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SQL في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SQL",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SQL",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-45-3",
+          "title": "تمرين متقدم: SQL",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SQL.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SQL في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - SQL'\nprint(my_function())",
+          "expected_output": "Azure - SQL",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم SQL؟",
+        "options": [
+          "تطبيق SQL في Azure",
+          "تجاهل SQL في Azure",
+          "إزالة SQL من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SQL هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SQL"
+        }
+      ]
+    },
+    {
+      "id": "azure-46",
+      "title": "Azure: CDN - الجزء 46",
+      "description": "تعلم CDN في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CDN في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CDN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CDN في Azure\nprint('Hello from Azure - CDN!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-46-1",
+          "title": "تمرين أساسي: CDN",
+          "description": "قم بتطبيق ما تعلمته عن CDN في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CDN في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-46-2",
+          "title": "تمرين متوسط: CDN",
+          "description": "حل التمرين الثاني حول CDN في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CDN في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-46-3",
+          "title": "تمرين متقدم: CDN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CDN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CDN في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - CDN'\nprint(my_function())",
+          "expected_output": "Azure - CDN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم CDN؟",
+        "options": [
+          "تطبيق CDN في Azure",
+          "تجاهل CDN في Azure",
+          "إزالة CDN من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CDN هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CDN"
+        }
+      ]
+    },
+    {
+      "id": "azure-47",
+      "title": "Azure: DNS - الجزء 47",
+      "description": "تعلم DNS في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DNS في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DNS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DNS في Azure\nprint('Hello from Azure - DNS!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-47-1",
+          "title": "تمرين أساسي: DNS",
+          "description": "قم بتطبيق ما تعلمته عن DNS في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DNS في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-47-2",
+          "title": "تمرين متوسط: DNS",
+          "description": "حل التمرين الثاني حول DNS في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DNS في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-47-3",
+          "title": "تمرين متقدم: DNS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DNS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DNS في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - DNS'\nprint(my_function())",
+          "expected_output": "Azure - DNS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم DNS؟",
+        "options": [
+          "تطبيق DNS في Azure",
+          "تجاهل DNS في Azure",
+          "إزالة DNS من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DNS هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DNS"
+        }
+      ]
+    },
+    {
+      "id": "azure-48",
+      "title": "Azure: ARM - الجزء 48",
+      "description": "تعلم ARM في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ARM في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ARM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ARM في Azure\nprint('Hello from Azure - ARM!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-48-1",
+          "title": "تمرين أساسي: ARM",
+          "description": "قم بتطبيق ما تعلمته عن ARM في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ARM في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ARM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ARM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-48-2",
+          "title": "تمرين متوسط: ARM",
+          "description": "حل التمرين الثاني حول ARM في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ARM في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ARM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ARM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-48-3",
+          "title": "تمرين متقدم: ARM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ARM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ARM في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - ARM'\nprint(my_function())",
+          "expected_output": "Azure - ARM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم ARM؟",
+        "options": [
+          "تطبيق ARM في Azure",
+          "تجاهل ARM في Azure",
+          "إزالة ARM من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ARM هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ARM"
+        }
+      ]
+    },
+    {
+      "id": "azure-49",
+      "title": "Azure: AD - الجزء 49",
+      "description": "تعلم AD في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس AD في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن AD. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ AD في Azure\nprint('Hello from Azure - AD!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-49-1",
+          "title": "تمرين أساسي: AD",
+          "description": "قم بتطبيق ما تعلمته عن AD في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن AD في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن AD",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن AD",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-49-2",
+          "title": "تمرين متوسط: AD",
+          "description": "حل التمرين الثاني حول AD في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول AD في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن AD",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن AD",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-49-3",
+          "title": "تمرين متقدم: AD",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ AD.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم AD في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - AD'\nprint(my_function())",
+          "expected_output": "Azure - AD",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم AD؟",
+        "options": [
+          "تطبيق AD في Azure",
+          "تجاهل AD في Azure",
+          "إزالة AD من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم AD هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن AD"
+        }
+      ]
+    },
+    {
+      "id": "azure-50",
+      "title": "Azure: Monitor - الجزء 50",
+      "description": "تعلم Monitor في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Monitor في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Monitor. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Monitor في Azure\nprint('Hello from Azure - Monitor!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-50-1",
+          "title": "تمرين أساسي: Monitor",
+          "description": "قم بتطبيق ما تعلمته عن Monitor في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Monitor في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Monitor",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Monitor",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-50-2",
+          "title": "تمرين متوسط: Monitor",
+          "description": "حل التمرين الثاني حول Monitor في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Monitor في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitor",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitor",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-50-3",
+          "title": "تمرين متقدم: Monitor",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Monitor.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Monitor في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Monitor'\nprint(my_function())",
+          "expected_output": "Azure - Monitor",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Monitor؟",
+        "options": [
+          "تطبيق Monitor في Azure",
+          "تجاهل Monitor في Azure",
+          "إزالة Monitor من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Monitor هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Monitor"
+        }
+      ]
+    },
+    {
+      "id": "azure-51",
+      "title": "Azure: VMs - الجزء 51",
+      "description": "تعلم VMs في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس VMs في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن VMs. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ VMs في Azure\nprint('Hello from Azure - VMs!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-51-1",
+          "title": "تمرين أساسي: VMs",
+          "description": "قم بتطبيق ما تعلمته عن VMs في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن VMs في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن VMs",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن VMs",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-51-2",
+          "title": "تمرين متوسط: VMs",
+          "description": "حل التمرين الثاني حول VMs في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول VMs في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن VMs",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن VMs",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-51-3",
+          "title": "تمرين متقدم: VMs",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ VMs.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم VMs في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - VMs'\nprint(my_function())",
+          "expected_output": "Azure - VMs",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم VMs؟",
+        "options": [
+          "تطبيق VMs في Azure",
+          "تجاهل VMs في Azure",
+          "إزالة VMs من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم VMs هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن VMs"
+        }
+      ]
+    },
+    {
+      "id": "azure-52",
+      "title": "Azure: Blob - الجزء 52",
+      "description": "تعلم Blob في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Blob في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Blob. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Blob في Azure\nprint('Hello from Azure - Blob!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-52-1",
+          "title": "تمرين أساسي: Blob",
+          "description": "قم بتطبيق ما تعلمته عن Blob في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Blob في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Blob",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Blob",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-52-2",
+          "title": "تمرين متوسط: Blob",
+          "description": "حل التمرين الثاني حول Blob في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Blob في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Blob",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Blob",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-52-3",
+          "title": "تمرين متقدم: Blob",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Blob.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Blob في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Blob'\nprint(my_function())",
+          "expected_output": "Azure - Blob",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Blob؟",
+        "options": [
+          "تطبيق Blob في Azure",
+          "تجاهل Blob في Azure",
+          "إزالة Blob من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Blob هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Blob"
+        }
+      ]
+    },
+    {
+      "id": "azure-53",
+      "title": "Azure: Functions - الجزء 53",
+      "description": "تعلم Functions في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Functions في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Functions. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Functions في Azure\nprint('Hello from Azure - Functions!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-53-1",
+          "title": "تمرين أساسي: Functions",
+          "description": "قم بتطبيق ما تعلمته عن Functions في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Functions في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Functions",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-53-2",
+          "title": "تمرين متوسط: Functions",
+          "description": "حل التمرين الثاني حول Functions في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Functions في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Functions",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-53-3",
+          "title": "تمرين متقدم: Functions",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Functions.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Functions في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Functions'\nprint(my_function())",
+          "expected_output": "Azure - Functions",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Functions؟",
+        "options": [
+          "تطبيق Functions في Azure",
+          "تجاهل Functions في Azure",
+          "إزالة Functions من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Functions هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Functions"
+        }
+      ]
+    },
+    {
+      "id": "azure-54",
+      "title": "Azure: CosmosDB - الجزء 54",
+      "description": "تعلم CosmosDB في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CosmosDB في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CosmosDB. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CosmosDB في Azure\nprint('Hello from Azure - CosmosDB!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-54-1",
+          "title": "تمرين أساسي: CosmosDB",
+          "description": "قم بتطبيق ما تعلمته عن CosmosDB في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CosmosDB في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CosmosDB",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CosmosDB",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-54-2",
+          "title": "تمرين متوسط: CosmosDB",
+          "description": "حل التمرين الثاني حول CosmosDB في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CosmosDB في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CosmosDB",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CosmosDB",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-54-3",
+          "title": "تمرين متقدم: CosmosDB",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CosmosDB.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CosmosDB في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - CosmosDB'\nprint(my_function())",
+          "expected_output": "Azure - CosmosDB",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم CosmosDB؟",
+        "options": [
+          "تطبيق CosmosDB في Azure",
+          "تجاهل CosmosDB في Azure",
+          "إزالة CosmosDB من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CosmosDB هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CosmosDB"
+        }
+      ]
+    },
+    {
+      "id": "azure-55",
+      "title": "Azure: SQL - الجزء 55",
+      "description": "تعلم SQL في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SQL في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SQL. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SQL في Azure\nprint('Hello from Azure - SQL!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-55-1",
+          "title": "تمرين أساسي: SQL",
+          "description": "قم بتطبيق ما تعلمته عن SQL في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SQL في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SQL",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SQL",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-55-2",
+          "title": "تمرين متوسط: SQL",
+          "description": "حل التمرين الثاني حول SQL في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SQL في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SQL",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SQL",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-55-3",
+          "title": "تمرين متقدم: SQL",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SQL.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SQL في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - SQL'\nprint(my_function())",
+          "expected_output": "Azure - SQL",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم SQL؟",
+        "options": [
+          "تطبيق SQL في Azure",
+          "تجاهل SQL في Azure",
+          "إزالة SQL من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SQL هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SQL"
+        }
+      ]
+    },
+    {
+      "id": "azure-56",
+      "title": "Azure: CDN - الجزء 56",
+      "description": "تعلم CDN في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CDN في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CDN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CDN في Azure\nprint('Hello from Azure - CDN!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-56-1",
+          "title": "تمرين أساسي: CDN",
+          "description": "قم بتطبيق ما تعلمته عن CDN في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CDN في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CDN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-56-2",
+          "title": "تمرين متوسط: CDN",
+          "description": "حل التمرين الثاني حول CDN في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CDN في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CDN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-56-3",
+          "title": "تمرين متقدم: CDN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CDN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CDN في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - CDN'\nprint(my_function())",
+          "expected_output": "Azure - CDN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم CDN؟",
+        "options": [
+          "تطبيق CDN في Azure",
+          "تجاهل CDN في Azure",
+          "إزالة CDN من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CDN هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CDN"
+        }
+      ]
+    },
+    {
+      "id": "azure-57",
+      "title": "Azure: DNS - الجزء 57",
+      "description": "تعلم DNS في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DNS في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DNS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DNS في Azure\nprint('Hello from Azure - DNS!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-57-1",
+          "title": "تمرين أساسي: DNS",
+          "description": "قم بتطبيق ما تعلمته عن DNS في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DNS في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DNS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-57-2",
+          "title": "تمرين متوسط: DNS",
+          "description": "حل التمرين الثاني حول DNS في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DNS في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DNS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-57-3",
+          "title": "تمرين متقدم: DNS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DNS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DNS في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - DNS'\nprint(my_function())",
+          "expected_output": "Azure - DNS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم DNS؟",
+        "options": [
+          "تطبيق DNS في Azure",
+          "تجاهل DNS في Azure",
+          "إزالة DNS من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DNS هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DNS"
+        }
+      ]
+    },
+    {
+      "id": "azure-58",
+      "title": "Azure: ARM - الجزء 58",
+      "description": "تعلم ARM في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ARM في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ARM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ARM في Azure\nprint('Hello from Azure - ARM!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-58-1",
+          "title": "تمرين أساسي: ARM",
+          "description": "قم بتطبيق ما تعلمته عن ARM في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ARM في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ARM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ARM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-58-2",
+          "title": "تمرين متوسط: ARM",
+          "description": "حل التمرين الثاني حول ARM في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ARM في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ARM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ARM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-58-3",
+          "title": "تمرين متقدم: ARM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ARM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ARM في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - ARM'\nprint(my_function())",
+          "expected_output": "Azure - ARM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم ARM؟",
+        "options": [
+          "تطبيق ARM في Azure",
+          "تجاهل ARM في Azure",
+          "إزالة ARM من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ARM هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ARM"
+        }
+      ]
+    },
+    {
+      "id": "azure-59",
+      "title": "Azure: AD - الجزء 59",
+      "description": "تعلم AD في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس AD في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن AD. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ AD في Azure\nprint('Hello from Azure - AD!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-59-1",
+          "title": "تمرين أساسي: AD",
+          "description": "قم بتطبيق ما تعلمته عن AD في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن AD في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن AD",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن AD",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-59-2",
+          "title": "تمرين متوسط: AD",
+          "description": "حل التمرين الثاني حول AD في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول AD في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن AD",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن AD",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-59-3",
+          "title": "تمرين متقدم: AD",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ AD.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم AD في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - AD'\nprint(my_function())",
+          "expected_output": "Azure - AD",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم AD؟",
+        "options": [
+          "تطبيق AD في Azure",
+          "تجاهل AD في Azure",
+          "إزالة AD من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم AD هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن AD"
+        }
+      ]
+    },
+    {
+      "id": "azure-60",
+      "title": "Azure: Monitor - الجزء 60",
+      "description": "تعلم Monitor في Azure بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Monitor في Azure. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Monitor. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Monitor في Azure\nprint('Hello from Azure - Monitor!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-azure-60-1",
+          "title": "تمرين أساسي: Monitor",
+          "description": "قم بتطبيق ما تعلمته عن Monitor في Azure. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Monitor في Azure. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Monitor",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Monitor",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-azure-60-2",
+          "title": "تمرين متوسط: Monitor",
+          "description": "حل التمرين الثاني حول Monitor في Azure. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Monitor في Azure. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Azure هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitor",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Monitor",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-azure-60-3",
+          "title": "تمرين متقدم: Monitor",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Monitor.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Monitor في Azure.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Azure - Monitor'\nprint(my_function())",
+          "expected_output": "Azure - Monitor",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Azure، أي من التالي يتعلق بمفهوم Monitor؟",
+        "options": [
+          "تطبيق Monitor في Azure",
+          "تجاهل Monitor في Azure",
+          "إزالة Monitor من Azure",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Monitor هو أحد المفاهيم الأساسية في Azure وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Monitor"
+        }
+      ]
+    }
+  ]
+}

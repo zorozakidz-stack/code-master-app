@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "api_development-1",
+      "title": "تطوير API: REST - الجزء 1",
+      "description": "تعلم REST في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس REST في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن REST. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ REST في تطوير API\nprint('Hello from تطوير API - REST!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-1-1",
+          "title": "تمرين أساسي: REST",
+          "description": "قم بتطبيق ما تعلمته عن REST في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن REST في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن REST",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن REST",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-1-2",
+          "title": "تمرين متوسط: REST",
+          "description": "حل التمرين الثاني حول REST في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول REST في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن REST",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن REST",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-1-3",
+          "title": "تمرين متقدم: REST",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ REST.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم REST في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - REST'\nprint(my_function())",
+          "expected_output": "تطوير API - REST",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم REST؟",
+        "options": [
+          "تطبيق REST في تطوير API",
+          "تجاهل REST في تطوير API",
+          "إزالة REST من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم REST هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن REST"
+        }
+      ]
+    },
+    {
+      "id": "api_development-2",
+      "title": "تطوير API: GraphQL - الجزء 2",
+      "description": "تعلم GraphQL في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس GraphQL في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن GraphQL. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ GraphQL في تطوير API\nprint('Hello from تطوير API - GraphQL!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-2-1",
+          "title": "تمرين أساسي: GraphQL",
+          "description": "قم بتطبيق ما تعلمته عن GraphQL في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن GraphQL في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن GraphQL",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن GraphQL",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-2-2",
+          "title": "تمرين متوسط: GraphQL",
+          "description": "حل التمرين الثاني حول GraphQL في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول GraphQL في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GraphQL",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GraphQL",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-2-3",
+          "title": "تمرين متقدم: GraphQL",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ GraphQL.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم GraphQL في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - GraphQL'\nprint(my_function())",
+          "expected_output": "تطوير API - GraphQL",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم GraphQL؟",
+        "options": [
+          "تطبيق GraphQL في تطوير API",
+          "تجاهل GraphQL في تطوير API",
+          "إزالة GraphQL من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم GraphQL هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن GraphQL"
+        }
+      ]
+    },
+    {
+      "id": "api_development-3",
+      "title": "تطوير API: JSON - الجزء 3",
+      "description": "تعلم JSON في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JSON في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JSON. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JSON في تطوير API\nprint('Hello from تطوير API - JSON!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-3-1",
+          "title": "تمرين أساسي: JSON",
+          "description": "قم بتطبيق ما تعلمته عن JSON في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JSON في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JSON",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JSON",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-3-2",
+          "title": "تمرين متوسط: JSON",
+          "description": "حل التمرين الثاني حول JSON في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JSON في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSON",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSON",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-3-3",
+          "title": "تمرين متقدم: JSON",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JSON.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JSON في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - JSON'\nprint(my_function())",
+          "expected_output": "تطوير API - JSON",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم JSON؟",
+        "options": [
+          "تطبيق JSON في تطوير API",
+          "تجاهل JSON في تطوير API",
+          "إزالة JSON من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JSON هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JSON"
+        }
+      ]
+    },
+    {
+      "id": "api_development-4",
+      "title": "تطوير API: HTTP - الجزء 4",
+      "description": "تعلم HTTP في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في تطوير API\nprint('Hello from تطوير API - HTTP!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-4-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-4-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-4-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - HTTP'\nprint(my_function())",
+          "expected_output": "تطوير API - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في تطوير API",
+          "تجاهل HTTP في تطوير API",
+          "إزالة HTTP من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "api_development-5",
+      "title": "تطوير API: المصادقة - الجزء 5",
+      "description": "تعلم المصادقة في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصادقة في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصادقة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصادقة في تطوير API\nprint('Hello from تطوير API - المصادقة!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-5-1",
+          "title": "تمرين أساسي: المصادقة",
+          "description": "قم بتطبيق ما تعلمته عن المصادقة في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصادقة في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-5-2",
+          "title": "تمرين متوسط: المصادقة",
+          "description": "حل التمرين الثاني حول المصادقة في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصادقة في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-5-3",
+          "title": "تمرين متقدم: المصادقة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصادقة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصادقة في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - المصادقة'\nprint(my_function())",
+          "expected_output": "تطوير API - المصادقة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم المصادقة؟",
+        "options": [
+          "تطبيق المصادقة في تطوير API",
+          "تجاهل المصادقة في تطوير API",
+          "إزالة المصادقة من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصادقة هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصادقة"
+        }
+      ]
+    },
+    {
+      "id": "api_development-6",
+      "title": "تطوير API: التوثيق - الجزء 6",
+      "description": "تعلم التوثيق في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوثيق في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوثيق. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوثيق في تطوير API\nprint('Hello from تطوير API - التوثيق!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-6-1",
+          "title": "تمرين أساسي: التوثيق",
+          "description": "قم بتطبيق ما تعلمته عن التوثيق في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوثيق في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوثيق",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوثيق",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-6-2",
+          "title": "تمرين متوسط: التوثيق",
+          "description": "حل التمرين الثاني حول التوثيق في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوثيق في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوثيق",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوثيق",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-6-3",
+          "title": "تمرين متقدم: التوثيق",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوثيق.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوثيق في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - التوثيق'\nprint(my_function())",
+          "expected_output": "تطوير API - التوثيق",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم التوثيق؟",
+        "options": [
+          "تطبيق التوثيق في تطوير API",
+          "تجاهل التوثيق في تطوير API",
+          "إزالة التوثيق من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوثيق هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوثيق"
+        }
+      ]
+    },
+    {
+      "id": "api_development-7",
+      "title": "تطوير API: الاختبار - الجزء 7",
+      "description": "تعلم الاختبار في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في تطوير API\nprint('Hello from تطوير API - الاختبار!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-7-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-7-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-7-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الاختبار'\nprint(my_function())",
+          "expected_output": "تطوير API - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في تطوير API",
+          "تجاهل الاختبار في تطوير API",
+          "إزالة الاختبار من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "api_development-8",
+      "title": "تطوير API: الإصدارات - الجزء 8",
+      "description": "تعلم الإصدارات في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإصدارات في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإصدارات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإصدارات في تطوير API\nprint('Hello from تطوير API - الإصدارات!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-8-1",
+          "title": "تمرين أساسي: الإصدارات",
+          "description": "قم بتطبيق ما تعلمته عن الإصدارات في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإصدارات في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإصدارات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإصدارات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-8-2",
+          "title": "تمرين متوسط: الإصدارات",
+          "description": "حل التمرين الثاني حول الإصدارات في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإصدارات في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإصدارات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإصدارات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-8-3",
+          "title": "تمرين متقدم: الإصدارات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإصدارات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإصدارات في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الإصدارات'\nprint(my_function())",
+          "expected_output": "تطوير API - الإصدارات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الإصدارات؟",
+        "options": [
+          "تطبيق الإصدارات في تطوير API",
+          "تجاهل الإصدارات في تطوير API",
+          "إزالة الإصدارات من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإصدارات هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإصدارات"
+        }
+      ]
+    },
+    {
+      "id": "api_development-9",
+      "title": "تطوير API: الأمان - الجزء 9",
+      "description": "تعلم الأمان في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في تطوير API\nprint('Hello from تطوير API - الأمان!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-9-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-9-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-9-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الأمان'\nprint(my_function())",
+          "expected_output": "تطوير API - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في تطوير API",
+          "تجاهل الأمان في تطوير API",
+          "إزالة الأمان من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "api_development-10",
+      "title": "تطوير API: التخزين - الجزء 10",
+      "description": "تعلم التخزين في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التخزين في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التخزين. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التخزين في تطوير API\nprint('Hello from تطوير API - التخزين!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-10-1",
+          "title": "تمرين أساسي: التخزين",
+          "description": "قم بتطبيق ما تعلمته عن التخزين في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التخزين في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التخزين",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التخزين",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-10-2",
+          "title": "تمرين متوسط: التخزين",
+          "description": "حل التمرين الثاني حول التخزين في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التخزين في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخزين",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخزين",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-10-3",
+          "title": "تمرين متقدم: التخزين",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التخزين.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التخزين في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - التخزين'\nprint(my_function())",
+          "expected_output": "تطوير API - التخزين",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم التخزين؟",
+        "options": [
+          "تطبيق التخزين في تطوير API",
+          "تجاهل التخزين في تطوير API",
+          "إزالة التخزين من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التخزين هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التخزين"
+        }
+      ]
+    },
+    {
+      "id": "api_development-11",
+      "title": "تطوير API: REST - الجزء 11",
+      "description": "تعلم REST في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس REST في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن REST. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ REST في تطوير API\nprint('Hello from تطوير API - REST!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-11-1",
+          "title": "تمرين أساسي: REST",
+          "description": "قم بتطبيق ما تعلمته عن REST في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن REST في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن REST",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن REST",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-11-2",
+          "title": "تمرين متوسط: REST",
+          "description": "حل التمرين الثاني حول REST في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول REST في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن REST",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن REST",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-11-3",
+          "title": "تمرين متقدم: REST",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ REST.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم REST في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - REST'\nprint(my_function())",
+          "expected_output": "تطوير API - REST",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم REST؟",
+        "options": [
+          "تطبيق REST في تطوير API",
+          "تجاهل REST في تطوير API",
+          "إزالة REST من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم REST هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن REST"
+        }
+      ]
+    },
+    {
+      "id": "api_development-12",
+      "title": "تطوير API: GraphQL - الجزء 12",
+      "description": "تعلم GraphQL في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس GraphQL في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن GraphQL. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ GraphQL في تطوير API\nprint('Hello from تطوير API - GraphQL!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-12-1",
+          "title": "تمرين أساسي: GraphQL",
+          "description": "قم بتطبيق ما تعلمته عن GraphQL في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن GraphQL في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن GraphQL",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن GraphQL",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-12-2",
+          "title": "تمرين متوسط: GraphQL",
+          "description": "حل التمرين الثاني حول GraphQL في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول GraphQL في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GraphQL",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GraphQL",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-12-3",
+          "title": "تمرين متقدم: GraphQL",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ GraphQL.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم GraphQL في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - GraphQL'\nprint(my_function())",
+          "expected_output": "تطوير API - GraphQL",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم GraphQL؟",
+        "options": [
+          "تطبيق GraphQL في تطوير API",
+          "تجاهل GraphQL في تطوير API",
+          "إزالة GraphQL من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم GraphQL هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن GraphQL"
+        }
+      ]
+    },
+    {
+      "id": "api_development-13",
+      "title": "تطوير API: JSON - الجزء 13",
+      "description": "تعلم JSON في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JSON في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JSON. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JSON في تطوير API\nprint('Hello from تطوير API - JSON!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-13-1",
+          "title": "تمرين أساسي: JSON",
+          "description": "قم بتطبيق ما تعلمته عن JSON في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JSON في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JSON",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JSON",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-13-2",
+          "title": "تمرين متوسط: JSON",
+          "description": "حل التمرين الثاني حول JSON في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JSON في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSON",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSON",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-13-3",
+          "title": "تمرين متقدم: JSON",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JSON.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JSON في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - JSON'\nprint(my_function())",
+          "expected_output": "تطوير API - JSON",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم JSON؟",
+        "options": [
+          "تطبيق JSON في تطوير API",
+          "تجاهل JSON في تطوير API",
+          "إزالة JSON من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JSON هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JSON"
+        }
+      ]
+    },
+    {
+      "id": "api_development-14",
+      "title": "تطوير API: HTTP - الجزء 14",
+      "description": "تعلم HTTP في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في تطوير API\nprint('Hello from تطوير API - HTTP!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-14-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-14-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-14-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - HTTP'\nprint(my_function())",
+          "expected_output": "تطوير API - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في تطوير API",
+          "تجاهل HTTP في تطوير API",
+          "إزالة HTTP من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "api_development-15",
+      "title": "تطوير API: المصادقة - الجزء 15",
+      "description": "تعلم المصادقة في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصادقة في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصادقة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصادقة في تطوير API\nprint('Hello from تطوير API - المصادقة!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-15-1",
+          "title": "تمرين أساسي: المصادقة",
+          "description": "قم بتطبيق ما تعلمته عن المصادقة في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصادقة في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-15-2",
+          "title": "تمرين متوسط: المصادقة",
+          "description": "حل التمرين الثاني حول المصادقة في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصادقة في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-15-3",
+          "title": "تمرين متقدم: المصادقة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصادقة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصادقة في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - المصادقة'\nprint(my_function())",
+          "expected_output": "تطوير API - المصادقة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم المصادقة؟",
+        "options": [
+          "تطبيق المصادقة في تطوير API",
+          "تجاهل المصادقة في تطوير API",
+          "إزالة المصادقة من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصادقة هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصادقة"
+        }
+      ]
+    },
+    {
+      "id": "api_development-16",
+      "title": "تطوير API: التوثيق - الجزء 16",
+      "description": "تعلم التوثيق في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوثيق في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوثيق. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوثيق في تطوير API\nprint('Hello from تطوير API - التوثيق!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-16-1",
+          "title": "تمرين أساسي: التوثيق",
+          "description": "قم بتطبيق ما تعلمته عن التوثيق في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوثيق في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوثيق",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوثيق",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-16-2",
+          "title": "تمرين متوسط: التوثيق",
+          "description": "حل التمرين الثاني حول التوثيق في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوثيق في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوثيق",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوثيق",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-16-3",
+          "title": "تمرين متقدم: التوثيق",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوثيق.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوثيق في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - التوثيق'\nprint(my_function())",
+          "expected_output": "تطوير API - التوثيق",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم التوثيق؟",
+        "options": [
+          "تطبيق التوثيق في تطوير API",
+          "تجاهل التوثيق في تطوير API",
+          "إزالة التوثيق من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوثيق هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوثيق"
+        }
+      ]
+    },
+    {
+      "id": "api_development-17",
+      "title": "تطوير API: الاختبار - الجزء 17",
+      "description": "تعلم الاختبار في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في تطوير API\nprint('Hello from تطوير API - الاختبار!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-17-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-17-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-17-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الاختبار'\nprint(my_function())",
+          "expected_output": "تطوير API - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في تطوير API",
+          "تجاهل الاختبار في تطوير API",
+          "إزالة الاختبار من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "api_development-18",
+      "title": "تطوير API: الإصدارات - الجزء 18",
+      "description": "تعلم الإصدارات في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإصدارات في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإصدارات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإصدارات في تطوير API\nprint('Hello from تطوير API - الإصدارات!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-18-1",
+          "title": "تمرين أساسي: الإصدارات",
+          "description": "قم بتطبيق ما تعلمته عن الإصدارات في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإصدارات في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإصدارات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإصدارات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-18-2",
+          "title": "تمرين متوسط: الإصدارات",
+          "description": "حل التمرين الثاني حول الإصدارات في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإصدارات في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإصدارات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإصدارات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-18-3",
+          "title": "تمرين متقدم: الإصدارات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإصدارات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإصدارات في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الإصدارات'\nprint(my_function())",
+          "expected_output": "تطوير API - الإصدارات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الإصدارات؟",
+        "options": [
+          "تطبيق الإصدارات في تطوير API",
+          "تجاهل الإصدارات في تطوير API",
+          "إزالة الإصدارات من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإصدارات هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإصدارات"
+        }
+      ]
+    },
+    {
+      "id": "api_development-19",
+      "title": "تطوير API: الأمان - الجزء 19",
+      "description": "تعلم الأمان في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في تطوير API\nprint('Hello from تطوير API - الأمان!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-19-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-19-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-19-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الأمان'\nprint(my_function())",
+          "expected_output": "تطوير API - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في تطوير API",
+          "تجاهل الأمان في تطوير API",
+          "إزالة الأمان من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "api_development-20",
+      "title": "تطوير API: التخزين - الجزء 20",
+      "description": "تعلم التخزين في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التخزين في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التخزين. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التخزين في تطوير API\nprint('Hello from تطوير API - التخزين!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-20-1",
+          "title": "تمرين أساسي: التخزين",
+          "description": "قم بتطبيق ما تعلمته عن التخزين في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التخزين في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التخزين",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التخزين",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-20-2",
+          "title": "تمرين متوسط: التخزين",
+          "description": "حل التمرين الثاني حول التخزين في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التخزين في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخزين",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخزين",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-20-3",
+          "title": "تمرين متقدم: التخزين",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التخزين.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التخزين في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - التخزين'\nprint(my_function())",
+          "expected_output": "تطوير API - التخزين",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم التخزين؟",
+        "options": [
+          "تطبيق التخزين في تطوير API",
+          "تجاهل التخزين في تطوير API",
+          "إزالة التخزين من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التخزين هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التخزين"
+        }
+      ]
+    },
+    {
+      "id": "api_development-21",
+      "title": "تطوير API: REST - الجزء 21",
+      "description": "تعلم REST في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس REST في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن REST. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ REST في تطوير API\nprint('Hello from تطوير API - REST!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-21-1",
+          "title": "تمرين أساسي: REST",
+          "description": "قم بتطبيق ما تعلمته عن REST في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن REST في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن REST",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن REST",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-21-2",
+          "title": "تمرين متوسط: REST",
+          "description": "حل التمرين الثاني حول REST في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول REST في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن REST",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن REST",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-21-3",
+          "title": "تمرين متقدم: REST",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ REST.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم REST في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - REST'\nprint(my_function())",
+          "expected_output": "تطوير API - REST",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم REST؟",
+        "options": [
+          "تطبيق REST في تطوير API",
+          "تجاهل REST في تطوير API",
+          "إزالة REST من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم REST هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن REST"
+        }
+      ]
+    },
+    {
+      "id": "api_development-22",
+      "title": "تطوير API: GraphQL - الجزء 22",
+      "description": "تعلم GraphQL في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس GraphQL في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن GraphQL. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ GraphQL في تطوير API\nprint('Hello from تطوير API - GraphQL!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-22-1",
+          "title": "تمرين أساسي: GraphQL",
+          "description": "قم بتطبيق ما تعلمته عن GraphQL في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن GraphQL في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن GraphQL",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن GraphQL",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-22-2",
+          "title": "تمرين متوسط: GraphQL",
+          "description": "حل التمرين الثاني حول GraphQL في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول GraphQL في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GraphQL",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GraphQL",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-22-3",
+          "title": "تمرين متقدم: GraphQL",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ GraphQL.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم GraphQL في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - GraphQL'\nprint(my_function())",
+          "expected_output": "تطوير API - GraphQL",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم GraphQL؟",
+        "options": [
+          "تطبيق GraphQL في تطوير API",
+          "تجاهل GraphQL في تطوير API",
+          "إزالة GraphQL من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم GraphQL هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن GraphQL"
+        }
+      ]
+    },
+    {
+      "id": "api_development-23",
+      "title": "تطوير API: JSON - الجزء 23",
+      "description": "تعلم JSON في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JSON في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JSON. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JSON في تطوير API\nprint('Hello from تطوير API - JSON!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-23-1",
+          "title": "تمرين أساسي: JSON",
+          "description": "قم بتطبيق ما تعلمته عن JSON في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JSON في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JSON",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JSON",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-23-2",
+          "title": "تمرين متوسط: JSON",
+          "description": "حل التمرين الثاني حول JSON في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JSON في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSON",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSON",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-23-3",
+          "title": "تمرين متقدم: JSON",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JSON.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JSON في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - JSON'\nprint(my_function())",
+          "expected_output": "تطوير API - JSON",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم JSON؟",
+        "options": [
+          "تطبيق JSON في تطوير API",
+          "تجاهل JSON في تطوير API",
+          "إزالة JSON من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JSON هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JSON"
+        }
+      ]
+    },
+    {
+      "id": "api_development-24",
+      "title": "تطوير API: HTTP - الجزء 24",
+      "description": "تعلم HTTP في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في تطوير API\nprint('Hello from تطوير API - HTTP!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-24-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-24-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-24-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - HTTP'\nprint(my_function())",
+          "expected_output": "تطوير API - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في تطوير API",
+          "تجاهل HTTP في تطوير API",
+          "إزالة HTTP من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "api_development-25",
+      "title": "تطوير API: المصادقة - الجزء 25",
+      "description": "تعلم المصادقة في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصادقة في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصادقة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصادقة في تطوير API\nprint('Hello from تطوير API - المصادقة!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-25-1",
+          "title": "تمرين أساسي: المصادقة",
+          "description": "قم بتطبيق ما تعلمته عن المصادقة في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصادقة في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-25-2",
+          "title": "تمرين متوسط: المصادقة",
+          "description": "حل التمرين الثاني حول المصادقة في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصادقة في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-25-3",
+          "title": "تمرين متقدم: المصادقة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصادقة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصادقة في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - المصادقة'\nprint(my_function())",
+          "expected_output": "تطوير API - المصادقة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم المصادقة؟",
+        "options": [
+          "تطبيق المصادقة في تطوير API",
+          "تجاهل المصادقة في تطوير API",
+          "إزالة المصادقة من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصادقة هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصادقة"
+        }
+      ]
+    },
+    {
+      "id": "api_development-26",
+      "title": "تطوير API: التوثيق - الجزء 26",
+      "description": "تعلم التوثيق في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوثيق في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوثيق. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوثيق في تطوير API\nprint('Hello from تطوير API - التوثيق!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-26-1",
+          "title": "تمرين أساسي: التوثيق",
+          "description": "قم بتطبيق ما تعلمته عن التوثيق في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوثيق في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوثيق",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوثيق",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-26-2",
+          "title": "تمرين متوسط: التوثيق",
+          "description": "حل التمرين الثاني حول التوثيق في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوثيق في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوثيق",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوثيق",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-26-3",
+          "title": "تمرين متقدم: التوثيق",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوثيق.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوثيق في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - التوثيق'\nprint(my_function())",
+          "expected_output": "تطوير API - التوثيق",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم التوثيق؟",
+        "options": [
+          "تطبيق التوثيق في تطوير API",
+          "تجاهل التوثيق في تطوير API",
+          "إزالة التوثيق من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوثيق هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوثيق"
+        }
+      ]
+    },
+    {
+      "id": "api_development-27",
+      "title": "تطوير API: الاختبار - الجزء 27",
+      "description": "تعلم الاختبار في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في تطوير API\nprint('Hello from تطوير API - الاختبار!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-27-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-27-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-27-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الاختبار'\nprint(my_function())",
+          "expected_output": "تطوير API - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في تطوير API",
+          "تجاهل الاختبار في تطوير API",
+          "إزالة الاختبار من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "api_development-28",
+      "title": "تطوير API: الإصدارات - الجزء 28",
+      "description": "تعلم الإصدارات في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإصدارات في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإصدارات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإصدارات في تطوير API\nprint('Hello from تطوير API - الإصدارات!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-28-1",
+          "title": "تمرين أساسي: الإصدارات",
+          "description": "قم بتطبيق ما تعلمته عن الإصدارات في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإصدارات في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإصدارات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإصدارات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-28-2",
+          "title": "تمرين متوسط: الإصدارات",
+          "description": "حل التمرين الثاني حول الإصدارات في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإصدارات في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإصدارات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإصدارات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-28-3",
+          "title": "تمرين متقدم: الإصدارات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإصدارات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإصدارات في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الإصدارات'\nprint(my_function())",
+          "expected_output": "تطوير API - الإصدارات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الإصدارات؟",
+        "options": [
+          "تطبيق الإصدارات في تطوير API",
+          "تجاهل الإصدارات في تطوير API",
+          "إزالة الإصدارات من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإصدارات هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإصدارات"
+        }
+      ]
+    },
+    {
+      "id": "api_development-29",
+      "title": "تطوير API: الأمان - الجزء 29",
+      "description": "تعلم الأمان في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في تطوير API\nprint('Hello from تطوير API - الأمان!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-29-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-29-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-29-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الأمان'\nprint(my_function())",
+          "expected_output": "تطوير API - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في تطوير API",
+          "تجاهل الأمان في تطوير API",
+          "إزالة الأمان من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "api_development-30",
+      "title": "تطوير API: التخزين - الجزء 30",
+      "description": "تعلم التخزين في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التخزين في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التخزين. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التخزين في تطوير API\nprint('Hello from تطوير API - التخزين!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-30-1",
+          "title": "تمرين أساسي: التخزين",
+          "description": "قم بتطبيق ما تعلمته عن التخزين في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التخزين في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التخزين",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التخزين",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-30-2",
+          "title": "تمرين متوسط: التخزين",
+          "description": "حل التمرين الثاني حول التخزين في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التخزين في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخزين",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخزين",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-30-3",
+          "title": "تمرين متقدم: التخزين",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التخزين.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التخزين في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - التخزين'\nprint(my_function())",
+          "expected_output": "تطوير API - التخزين",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم التخزين؟",
+        "options": [
+          "تطبيق التخزين في تطوير API",
+          "تجاهل التخزين في تطوير API",
+          "إزالة التخزين من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التخزين هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التخزين"
+        }
+      ]
+    },
+    {
+      "id": "api_development-31",
+      "title": "تطوير API: REST - الجزء 31",
+      "description": "تعلم REST في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس REST في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن REST. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ REST في تطوير API\nprint('Hello from تطوير API - REST!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-31-1",
+          "title": "تمرين أساسي: REST",
+          "description": "قم بتطبيق ما تعلمته عن REST في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن REST في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن REST",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن REST",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-31-2",
+          "title": "تمرين متوسط: REST",
+          "description": "حل التمرين الثاني حول REST في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول REST في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن REST",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن REST",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-31-3",
+          "title": "تمرين متقدم: REST",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ REST.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم REST في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - REST'\nprint(my_function())",
+          "expected_output": "تطوير API - REST",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم REST؟",
+        "options": [
+          "تطبيق REST في تطوير API",
+          "تجاهل REST في تطوير API",
+          "إزالة REST من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم REST هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن REST"
+        }
+      ]
+    },
+    {
+      "id": "api_development-32",
+      "title": "تطوير API: GraphQL - الجزء 32",
+      "description": "تعلم GraphQL في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس GraphQL في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن GraphQL. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ GraphQL في تطوير API\nprint('Hello from تطوير API - GraphQL!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-32-1",
+          "title": "تمرين أساسي: GraphQL",
+          "description": "قم بتطبيق ما تعلمته عن GraphQL في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن GraphQL في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن GraphQL",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن GraphQL",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-32-2",
+          "title": "تمرين متوسط: GraphQL",
+          "description": "حل التمرين الثاني حول GraphQL في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول GraphQL في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GraphQL",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GraphQL",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-32-3",
+          "title": "تمرين متقدم: GraphQL",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ GraphQL.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم GraphQL في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - GraphQL'\nprint(my_function())",
+          "expected_output": "تطوير API - GraphQL",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم GraphQL؟",
+        "options": [
+          "تطبيق GraphQL في تطوير API",
+          "تجاهل GraphQL في تطوير API",
+          "إزالة GraphQL من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم GraphQL هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن GraphQL"
+        }
+      ]
+    },
+    {
+      "id": "api_development-33",
+      "title": "تطوير API: JSON - الجزء 33",
+      "description": "تعلم JSON في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JSON في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JSON. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JSON في تطوير API\nprint('Hello from تطوير API - JSON!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-33-1",
+          "title": "تمرين أساسي: JSON",
+          "description": "قم بتطبيق ما تعلمته عن JSON في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JSON في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JSON",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JSON",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-33-2",
+          "title": "تمرين متوسط: JSON",
+          "description": "حل التمرين الثاني حول JSON في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JSON في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSON",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSON",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-33-3",
+          "title": "تمرين متقدم: JSON",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JSON.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JSON في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - JSON'\nprint(my_function())",
+          "expected_output": "تطوير API - JSON",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم JSON؟",
+        "options": [
+          "تطبيق JSON في تطوير API",
+          "تجاهل JSON في تطوير API",
+          "إزالة JSON من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JSON هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JSON"
+        }
+      ]
+    },
+    {
+      "id": "api_development-34",
+      "title": "تطوير API: HTTP - الجزء 34",
+      "description": "تعلم HTTP في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في تطوير API\nprint('Hello from تطوير API - HTTP!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-34-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-34-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-34-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - HTTP'\nprint(my_function())",
+          "expected_output": "تطوير API - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في تطوير API",
+          "تجاهل HTTP في تطوير API",
+          "إزالة HTTP من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "api_development-35",
+      "title": "تطوير API: المصادقة - الجزء 35",
+      "description": "تعلم المصادقة في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصادقة في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصادقة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصادقة في تطوير API\nprint('Hello from تطوير API - المصادقة!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-35-1",
+          "title": "تمرين أساسي: المصادقة",
+          "description": "قم بتطبيق ما تعلمته عن المصادقة في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصادقة في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-35-2",
+          "title": "تمرين متوسط: المصادقة",
+          "description": "حل التمرين الثاني حول المصادقة في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصادقة في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-35-3",
+          "title": "تمرين متقدم: المصادقة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصادقة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصادقة في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - المصادقة'\nprint(my_function())",
+          "expected_output": "تطوير API - المصادقة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم المصادقة؟",
+        "options": [
+          "تطبيق المصادقة في تطوير API",
+          "تجاهل المصادقة في تطوير API",
+          "إزالة المصادقة من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصادقة هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصادقة"
+        }
+      ]
+    },
+    {
+      "id": "api_development-36",
+      "title": "تطوير API: التوثيق - الجزء 36",
+      "description": "تعلم التوثيق في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوثيق في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوثيق. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوثيق في تطوير API\nprint('Hello from تطوير API - التوثيق!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-36-1",
+          "title": "تمرين أساسي: التوثيق",
+          "description": "قم بتطبيق ما تعلمته عن التوثيق في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوثيق في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوثيق",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوثيق",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-36-2",
+          "title": "تمرين متوسط: التوثيق",
+          "description": "حل التمرين الثاني حول التوثيق في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوثيق في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوثيق",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوثيق",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-36-3",
+          "title": "تمرين متقدم: التوثيق",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوثيق.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوثيق في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - التوثيق'\nprint(my_function())",
+          "expected_output": "تطوير API - التوثيق",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم التوثيق؟",
+        "options": [
+          "تطبيق التوثيق في تطوير API",
+          "تجاهل التوثيق في تطوير API",
+          "إزالة التوثيق من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوثيق هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوثيق"
+        }
+      ]
+    },
+    {
+      "id": "api_development-37",
+      "title": "تطوير API: الاختبار - الجزء 37",
+      "description": "تعلم الاختبار في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في تطوير API\nprint('Hello from تطوير API - الاختبار!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-37-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-37-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-37-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الاختبار'\nprint(my_function())",
+          "expected_output": "تطوير API - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في تطوير API",
+          "تجاهل الاختبار في تطوير API",
+          "إزالة الاختبار من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "api_development-38",
+      "title": "تطوير API: الإصدارات - الجزء 38",
+      "description": "تعلم الإصدارات في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإصدارات في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإصدارات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإصدارات في تطوير API\nprint('Hello from تطوير API - الإصدارات!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-38-1",
+          "title": "تمرين أساسي: الإصدارات",
+          "description": "قم بتطبيق ما تعلمته عن الإصدارات في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإصدارات في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإصدارات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإصدارات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-38-2",
+          "title": "تمرين متوسط: الإصدارات",
+          "description": "حل التمرين الثاني حول الإصدارات في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإصدارات في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإصدارات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإصدارات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-38-3",
+          "title": "تمرين متقدم: الإصدارات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإصدارات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإصدارات في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الإصدارات'\nprint(my_function())",
+          "expected_output": "تطوير API - الإصدارات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الإصدارات؟",
+        "options": [
+          "تطبيق الإصدارات في تطوير API",
+          "تجاهل الإصدارات في تطوير API",
+          "إزالة الإصدارات من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإصدارات هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإصدارات"
+        }
+      ]
+    },
+    {
+      "id": "api_development-39",
+      "title": "تطوير API: الأمان - الجزء 39",
+      "description": "تعلم الأمان في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في تطوير API\nprint('Hello from تطوير API - الأمان!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-39-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-39-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-39-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الأمان'\nprint(my_function())",
+          "expected_output": "تطوير API - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في تطوير API",
+          "تجاهل الأمان في تطوير API",
+          "إزالة الأمان من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "api_development-40",
+      "title": "تطوير API: التخزين - الجزء 40",
+      "description": "تعلم التخزين في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التخزين في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التخزين. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التخزين في تطوير API\nprint('Hello from تطوير API - التخزين!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-40-1",
+          "title": "تمرين أساسي: التخزين",
+          "description": "قم بتطبيق ما تعلمته عن التخزين في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التخزين في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التخزين",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التخزين",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-40-2",
+          "title": "تمرين متوسط: التخزين",
+          "description": "حل التمرين الثاني حول التخزين في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التخزين في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخزين",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخزين",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-40-3",
+          "title": "تمرين متقدم: التخزين",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التخزين.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التخزين في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - التخزين'\nprint(my_function())",
+          "expected_output": "تطوير API - التخزين",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم التخزين؟",
+        "options": [
+          "تطبيق التخزين في تطوير API",
+          "تجاهل التخزين في تطوير API",
+          "إزالة التخزين من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التخزين هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التخزين"
+        }
+      ]
+    },
+    {
+      "id": "api_development-41",
+      "title": "تطوير API: REST - الجزء 41",
+      "description": "تعلم REST في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس REST في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن REST. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ REST في تطوير API\nprint('Hello from تطوير API - REST!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-41-1",
+          "title": "تمرين أساسي: REST",
+          "description": "قم بتطبيق ما تعلمته عن REST في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن REST في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن REST",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن REST",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-41-2",
+          "title": "تمرين متوسط: REST",
+          "description": "حل التمرين الثاني حول REST في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول REST في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن REST",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن REST",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-41-3",
+          "title": "تمرين متقدم: REST",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ REST.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم REST في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - REST'\nprint(my_function())",
+          "expected_output": "تطوير API - REST",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم REST؟",
+        "options": [
+          "تطبيق REST في تطوير API",
+          "تجاهل REST في تطوير API",
+          "إزالة REST من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم REST هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن REST"
+        }
+      ]
+    },
+    {
+      "id": "api_development-42",
+      "title": "تطوير API: GraphQL - الجزء 42",
+      "description": "تعلم GraphQL في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس GraphQL في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن GraphQL. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ GraphQL في تطوير API\nprint('Hello from تطوير API - GraphQL!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-42-1",
+          "title": "تمرين أساسي: GraphQL",
+          "description": "قم بتطبيق ما تعلمته عن GraphQL في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن GraphQL في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن GraphQL",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن GraphQL",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-42-2",
+          "title": "تمرين متوسط: GraphQL",
+          "description": "حل التمرين الثاني حول GraphQL في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول GraphQL في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GraphQL",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GraphQL",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-42-3",
+          "title": "تمرين متقدم: GraphQL",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ GraphQL.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم GraphQL في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - GraphQL'\nprint(my_function())",
+          "expected_output": "تطوير API - GraphQL",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم GraphQL؟",
+        "options": [
+          "تطبيق GraphQL في تطوير API",
+          "تجاهل GraphQL في تطوير API",
+          "إزالة GraphQL من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم GraphQL هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن GraphQL"
+        }
+      ]
+    },
+    {
+      "id": "api_development-43",
+      "title": "تطوير API: JSON - الجزء 43",
+      "description": "تعلم JSON في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JSON في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JSON. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JSON في تطوير API\nprint('Hello from تطوير API - JSON!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-43-1",
+          "title": "تمرين أساسي: JSON",
+          "description": "قم بتطبيق ما تعلمته عن JSON في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JSON في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JSON",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JSON",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-43-2",
+          "title": "تمرين متوسط: JSON",
+          "description": "حل التمرين الثاني حول JSON في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JSON في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSON",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSON",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-43-3",
+          "title": "تمرين متقدم: JSON",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JSON.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JSON في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - JSON'\nprint(my_function())",
+          "expected_output": "تطوير API - JSON",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم JSON؟",
+        "options": [
+          "تطبيق JSON في تطوير API",
+          "تجاهل JSON في تطوير API",
+          "إزالة JSON من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JSON هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JSON"
+        }
+      ]
+    },
+    {
+      "id": "api_development-44",
+      "title": "تطوير API: HTTP - الجزء 44",
+      "description": "تعلم HTTP في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في تطوير API\nprint('Hello from تطوير API - HTTP!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-44-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-44-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-44-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - HTTP'\nprint(my_function())",
+          "expected_output": "تطوير API - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في تطوير API",
+          "تجاهل HTTP في تطوير API",
+          "إزالة HTTP من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "api_development-45",
+      "title": "تطوير API: المصادقة - الجزء 45",
+      "description": "تعلم المصادقة في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصادقة في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصادقة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصادقة في تطوير API\nprint('Hello from تطوير API - المصادقة!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-45-1",
+          "title": "تمرين أساسي: المصادقة",
+          "description": "قم بتطبيق ما تعلمته عن المصادقة في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصادقة في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-45-2",
+          "title": "تمرين متوسط: المصادقة",
+          "description": "حل التمرين الثاني حول المصادقة في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصادقة في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-45-3",
+          "title": "تمرين متقدم: المصادقة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصادقة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصادقة في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - المصادقة'\nprint(my_function())",
+          "expected_output": "تطوير API - المصادقة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم المصادقة؟",
+        "options": [
+          "تطبيق المصادقة في تطوير API",
+          "تجاهل المصادقة في تطوير API",
+          "إزالة المصادقة من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصادقة هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصادقة"
+        }
+      ]
+    },
+    {
+      "id": "api_development-46",
+      "title": "تطوير API: التوثيق - الجزء 46",
+      "description": "تعلم التوثيق في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوثيق في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوثيق. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوثيق في تطوير API\nprint('Hello from تطوير API - التوثيق!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-46-1",
+          "title": "تمرين أساسي: التوثيق",
+          "description": "قم بتطبيق ما تعلمته عن التوثيق في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوثيق في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوثيق",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوثيق",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-46-2",
+          "title": "تمرين متوسط: التوثيق",
+          "description": "حل التمرين الثاني حول التوثيق في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوثيق في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوثيق",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوثيق",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-46-3",
+          "title": "تمرين متقدم: التوثيق",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوثيق.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوثيق في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - التوثيق'\nprint(my_function())",
+          "expected_output": "تطوير API - التوثيق",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم التوثيق؟",
+        "options": [
+          "تطبيق التوثيق في تطوير API",
+          "تجاهل التوثيق في تطوير API",
+          "إزالة التوثيق من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوثيق هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوثيق"
+        }
+      ]
+    },
+    {
+      "id": "api_development-47",
+      "title": "تطوير API: الاختبار - الجزء 47",
+      "description": "تعلم الاختبار في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في تطوير API\nprint('Hello from تطوير API - الاختبار!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-47-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-47-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-47-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الاختبار'\nprint(my_function())",
+          "expected_output": "تطوير API - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في تطوير API",
+          "تجاهل الاختبار في تطوير API",
+          "إزالة الاختبار من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "api_development-48",
+      "title": "تطوير API: الإصدارات - الجزء 48",
+      "description": "تعلم الإصدارات في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإصدارات في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإصدارات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإصدارات في تطوير API\nprint('Hello from تطوير API - الإصدارات!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-48-1",
+          "title": "تمرين أساسي: الإصدارات",
+          "description": "قم بتطبيق ما تعلمته عن الإصدارات في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإصدارات في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإصدارات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإصدارات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-48-2",
+          "title": "تمرين متوسط: الإصدارات",
+          "description": "حل التمرين الثاني حول الإصدارات في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإصدارات في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإصدارات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإصدارات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-48-3",
+          "title": "تمرين متقدم: الإصدارات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإصدارات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإصدارات في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الإصدارات'\nprint(my_function())",
+          "expected_output": "تطوير API - الإصدارات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الإصدارات؟",
+        "options": [
+          "تطبيق الإصدارات في تطوير API",
+          "تجاهل الإصدارات في تطوير API",
+          "إزالة الإصدارات من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإصدارات هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإصدارات"
+        }
+      ]
+    },
+    {
+      "id": "api_development-49",
+      "title": "تطوير API: الأمان - الجزء 49",
+      "description": "تعلم الأمان في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في تطوير API\nprint('Hello from تطوير API - الأمان!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-49-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-49-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-49-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الأمان'\nprint(my_function())",
+          "expected_output": "تطوير API - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في تطوير API",
+          "تجاهل الأمان في تطوير API",
+          "إزالة الأمان من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "api_development-50",
+      "title": "تطوير API: التخزين - الجزء 50",
+      "description": "تعلم التخزين في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التخزين في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التخزين. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التخزين في تطوير API\nprint('Hello from تطوير API - التخزين!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-50-1",
+          "title": "تمرين أساسي: التخزين",
+          "description": "قم بتطبيق ما تعلمته عن التخزين في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التخزين في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التخزين",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التخزين",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-50-2",
+          "title": "تمرين متوسط: التخزين",
+          "description": "حل التمرين الثاني حول التخزين في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التخزين في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخزين",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخزين",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-50-3",
+          "title": "تمرين متقدم: التخزين",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التخزين.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التخزين في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - التخزين'\nprint(my_function())",
+          "expected_output": "تطوير API - التخزين",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم التخزين؟",
+        "options": [
+          "تطبيق التخزين في تطوير API",
+          "تجاهل التخزين في تطوير API",
+          "إزالة التخزين من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التخزين هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التخزين"
+        }
+      ]
+    },
+    {
+      "id": "api_development-51",
+      "title": "تطوير API: REST - الجزء 51",
+      "description": "تعلم REST في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس REST في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن REST. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ REST في تطوير API\nprint('Hello from تطوير API - REST!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-51-1",
+          "title": "تمرين أساسي: REST",
+          "description": "قم بتطبيق ما تعلمته عن REST في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن REST في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن REST",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن REST",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-51-2",
+          "title": "تمرين متوسط: REST",
+          "description": "حل التمرين الثاني حول REST في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول REST في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن REST",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن REST",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-51-3",
+          "title": "تمرين متقدم: REST",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ REST.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم REST في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - REST'\nprint(my_function())",
+          "expected_output": "تطوير API - REST",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم REST؟",
+        "options": [
+          "تطبيق REST في تطوير API",
+          "تجاهل REST في تطوير API",
+          "إزالة REST من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم REST هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن REST"
+        }
+      ]
+    },
+    {
+      "id": "api_development-52",
+      "title": "تطوير API: GraphQL - الجزء 52",
+      "description": "تعلم GraphQL في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس GraphQL في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن GraphQL. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ GraphQL في تطوير API\nprint('Hello from تطوير API - GraphQL!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-52-1",
+          "title": "تمرين أساسي: GraphQL",
+          "description": "قم بتطبيق ما تعلمته عن GraphQL في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن GraphQL في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن GraphQL",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن GraphQL",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-52-2",
+          "title": "تمرين متوسط: GraphQL",
+          "description": "حل التمرين الثاني حول GraphQL في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول GraphQL في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GraphQL",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GraphQL",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-52-3",
+          "title": "تمرين متقدم: GraphQL",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ GraphQL.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم GraphQL في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - GraphQL'\nprint(my_function())",
+          "expected_output": "تطوير API - GraphQL",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم GraphQL؟",
+        "options": [
+          "تطبيق GraphQL في تطوير API",
+          "تجاهل GraphQL في تطوير API",
+          "إزالة GraphQL من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم GraphQL هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن GraphQL"
+        }
+      ]
+    },
+    {
+      "id": "api_development-53",
+      "title": "تطوير API: JSON - الجزء 53",
+      "description": "تعلم JSON في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JSON في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JSON. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JSON في تطوير API\nprint('Hello from تطوير API - JSON!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-53-1",
+          "title": "تمرين أساسي: JSON",
+          "description": "قم بتطبيق ما تعلمته عن JSON في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JSON في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JSON",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JSON",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-53-2",
+          "title": "تمرين متوسط: JSON",
+          "description": "حل التمرين الثاني حول JSON في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JSON في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSON",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSON",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-53-3",
+          "title": "تمرين متقدم: JSON",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JSON.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JSON في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - JSON'\nprint(my_function())",
+          "expected_output": "تطوير API - JSON",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم JSON؟",
+        "options": [
+          "تطبيق JSON في تطوير API",
+          "تجاهل JSON في تطوير API",
+          "إزالة JSON من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JSON هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JSON"
+        }
+      ]
+    },
+    {
+      "id": "api_development-54",
+      "title": "تطوير API: HTTP - الجزء 54",
+      "description": "تعلم HTTP في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في تطوير API\nprint('Hello from تطوير API - HTTP!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-54-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-54-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-54-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - HTTP'\nprint(my_function())",
+          "expected_output": "تطوير API - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في تطوير API",
+          "تجاهل HTTP في تطوير API",
+          "إزالة HTTP من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "api_development-55",
+      "title": "تطوير API: المصادقة - الجزء 55",
+      "description": "تعلم المصادقة في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصادقة في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصادقة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصادقة في تطوير API\nprint('Hello from تطوير API - المصادقة!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-55-1",
+          "title": "تمرين أساسي: المصادقة",
+          "description": "قم بتطبيق ما تعلمته عن المصادقة في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصادقة في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصادقة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-55-2",
+          "title": "تمرين متوسط: المصادقة",
+          "description": "حل التمرين الثاني حول المصادقة في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصادقة في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصادقة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-55-3",
+          "title": "تمرين متقدم: المصادقة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصادقة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصادقة في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - المصادقة'\nprint(my_function())",
+          "expected_output": "تطوير API - المصادقة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم المصادقة؟",
+        "options": [
+          "تطبيق المصادقة في تطوير API",
+          "تجاهل المصادقة في تطوير API",
+          "إزالة المصادقة من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصادقة هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصادقة"
+        }
+      ]
+    },
+    {
+      "id": "api_development-56",
+      "title": "تطوير API: التوثيق - الجزء 56",
+      "description": "تعلم التوثيق في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوثيق في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوثيق. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوثيق في تطوير API\nprint('Hello from تطوير API - التوثيق!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-56-1",
+          "title": "تمرين أساسي: التوثيق",
+          "description": "قم بتطبيق ما تعلمته عن التوثيق في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوثيق في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوثيق",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوثيق",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-56-2",
+          "title": "تمرين متوسط: التوثيق",
+          "description": "حل التمرين الثاني حول التوثيق في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوثيق في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوثيق",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوثيق",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-56-3",
+          "title": "تمرين متقدم: التوثيق",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوثيق.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوثيق في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - التوثيق'\nprint(my_function())",
+          "expected_output": "تطوير API - التوثيق",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم التوثيق؟",
+        "options": [
+          "تطبيق التوثيق في تطوير API",
+          "تجاهل التوثيق في تطوير API",
+          "إزالة التوثيق من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوثيق هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوثيق"
+        }
+      ]
+    },
+    {
+      "id": "api_development-57",
+      "title": "تطوير API: الاختبار - الجزء 57",
+      "description": "تعلم الاختبار في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في تطوير API\nprint('Hello from تطوير API - الاختبار!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-57-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-57-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-57-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الاختبار'\nprint(my_function())",
+          "expected_output": "تطوير API - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في تطوير API",
+          "تجاهل الاختبار في تطوير API",
+          "إزالة الاختبار من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "api_development-58",
+      "title": "تطوير API: الإصدارات - الجزء 58",
+      "description": "تعلم الإصدارات في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإصدارات في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإصدارات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإصدارات في تطوير API\nprint('Hello from تطوير API - الإصدارات!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-58-1",
+          "title": "تمرين أساسي: الإصدارات",
+          "description": "قم بتطبيق ما تعلمته عن الإصدارات في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإصدارات في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإصدارات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإصدارات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-58-2",
+          "title": "تمرين متوسط: الإصدارات",
+          "description": "حل التمرين الثاني حول الإصدارات في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإصدارات في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإصدارات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإصدارات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-58-3",
+          "title": "تمرين متقدم: الإصدارات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإصدارات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإصدارات في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الإصدارات'\nprint(my_function())",
+          "expected_output": "تطوير API - الإصدارات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الإصدارات؟",
+        "options": [
+          "تطبيق الإصدارات في تطوير API",
+          "تجاهل الإصدارات في تطوير API",
+          "إزالة الإصدارات من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإصدارات هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإصدارات"
+        }
+      ]
+    },
+    {
+      "id": "api_development-59",
+      "title": "تطوير API: الأمان - الجزء 59",
+      "description": "تعلم الأمان في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في تطوير API\nprint('Hello from تطوير API - الأمان!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-59-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-59-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-59-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - الأمان'\nprint(my_function())",
+          "expected_output": "تطوير API - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في تطوير API",
+          "تجاهل الأمان في تطوير API",
+          "إزالة الأمان من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "api_development-60",
+      "title": "تطوير API: التخزين - الجزء 60",
+      "description": "تعلم التخزين في تطوير API بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التخزين في تطوير API. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التخزين. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التخزين في تطوير API\nprint('Hello from تطوير API - التخزين!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-api_development-60-1",
+          "title": "تمرين أساسي: التخزين",
+          "description": "قم بتطبيق ما تعلمته عن التخزين في تطوير API. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التخزين في تطوير API. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التخزين",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التخزين",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-api_development-60-2",
+          "title": "تمرين متوسط: التخزين",
+          "description": "حل التمرين الثاني حول التخزين في تطوير API. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التخزين في تطوير API. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود تطوير API هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخزين",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التخزين",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-api_development-60-3",
+          "title": "تمرين متقدم: التخزين",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التخزين.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التخزين في تطوير API.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'تطوير API - التخزين'\nprint(my_function())",
+          "expected_output": "تطوير API - التخزين",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في تطوير API، أي من التالي يتعلق بمفهوم التخزين؟",
+        "options": [
+          "تطبيق التخزين في تطوير API",
+          "تجاهل التخزين في تطوير API",
+          "إزالة التخزين من تطوير API",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التخزين هو أحد المفاهيم الأساسية في تطوير API وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التخزين"
+        }
+      ]
+    }
+  ]
+}

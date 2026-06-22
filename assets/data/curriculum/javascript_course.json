@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "javascript-1",
+      "title": "JavaScript: المتغيرات - الجزء 1",
+      "description": "تعلم المتغيرات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في JavaScript\nprint('Hello from JavaScript - المتغيرات!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-1-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-1-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-1-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - المتغيرات'\nprint(my_function())",
+          "expected_output": "JavaScript - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في JavaScript",
+          "تجاهل المتغيرات في JavaScript",
+          "إزالة المتغيرات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-2",
+      "title": "JavaScript: الدوال - الجزء 2",
+      "description": "تعلم الدوال في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في JavaScript\nprint('Hello from JavaScript - الدوال!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-2-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-2-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-2-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الدوال'\nprint(my_function())",
+          "expected_output": "JavaScript - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في JavaScript",
+          "تجاهل الدوال في JavaScript",
+          "إزالة الدوال من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "javascript-3",
+      "title": "JavaScript: المصفوفات - الجزء 3",
+      "description": "تعلم المصفوفات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في JavaScript\nprint('Hello from JavaScript - المصفوفات!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-3-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-3-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-3-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - المصفوفات'\nprint(my_function())",
+          "expected_output": "JavaScript - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في JavaScript",
+          "تجاهل المصفوفات في JavaScript",
+          "إزالة المصفوفات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-4",
+      "title": "JavaScript: الكائنات - الجزء 4",
+      "description": "تعلم الكائنات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكائنات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكائنات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكائنات في JavaScript\nprint('Hello from JavaScript - الكائنات!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-4-1",
+          "title": "تمرين أساسي: الكائنات",
+          "description": "قم بتطبيق ما تعلمته عن الكائنات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكائنات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكائنات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكائنات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-4-2",
+          "title": "تمرين متوسط: الكائنات",
+          "description": "حل التمرين الثاني حول الكائنات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكائنات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكائنات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكائنات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-4-3",
+          "title": "تمرين متقدم: الكائنات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكائنات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكائنات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الكائنات'\nprint(my_function())",
+          "expected_output": "JavaScript - الكائنات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الكائنات؟",
+        "options": [
+          "تطبيق الكائنات في JavaScript",
+          "تجاهل الكائنات في JavaScript",
+          "إزالة الكائنات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكائنات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكائنات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-5",
+      "title": "JavaScript: DOM - الجزء 5",
+      "description": "تعلم DOM في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DOM في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DOM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DOM في JavaScript\nprint('Hello from JavaScript - DOM!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-5-1",
+          "title": "تمرين أساسي: DOM",
+          "description": "قم بتطبيق ما تعلمته عن DOM في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DOM في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DOM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DOM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-5-2",
+          "title": "تمرين متوسط: DOM",
+          "description": "حل التمرين الثاني حول DOM في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DOM في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DOM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DOM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-5-3",
+          "title": "تمرين متقدم: DOM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DOM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DOM في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - DOM'\nprint(my_function())",
+          "expected_output": "JavaScript - DOM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم DOM؟",
+        "options": [
+          "تطبيق DOM في JavaScript",
+          "تجاهل DOM في JavaScript",
+          "إزالة DOM من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DOM هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DOM"
+        }
+      ]
+    },
+    {
+      "id": "javascript-6",
+      "title": "JavaScript: الأحداث - الجزء 6",
+      "description": "تعلم الأحداث في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأحداث في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأحداث. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأحداث في JavaScript\nprint('Hello from JavaScript - الأحداث!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-6-1",
+          "title": "تمرين أساسي: الأحداث",
+          "description": "قم بتطبيق ما تعلمته عن الأحداث في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأحداث في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأحداث",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأحداث",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-6-2",
+          "title": "تمرين متوسط: الأحداث",
+          "description": "حل التمرين الثاني حول الأحداث في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأحداث في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحداث",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحداث",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-6-3",
+          "title": "تمرين متقدم: الأحداث",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأحداث.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأحداث في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الأحداث'\nprint(my_function())",
+          "expected_output": "JavaScript - الأحداث",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الأحداث؟",
+        "options": [
+          "تطبيق الأحداث في JavaScript",
+          "تجاهل الأحداث في JavaScript",
+          "إزالة الأحداث من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأحداث هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأحداث"
+        }
+      ]
+    },
+    {
+      "id": "javascript-7",
+      "title": "JavaScript: ES6 - الجزء 7",
+      "description": "تعلم ES6 في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ES6 في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ES6. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ES6 في JavaScript\nprint('Hello from JavaScript - ES6!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-7-1",
+          "title": "تمرين أساسي: ES6",
+          "description": "قم بتطبيق ما تعلمته عن ES6 في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ES6 في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ES6",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ES6",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-7-2",
+          "title": "تمرين متوسط: ES6",
+          "description": "حل التمرين الثاني حول ES6 في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ES6 في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ES6",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ES6",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-7-3",
+          "title": "تمرين متقدم: ES6",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ES6.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ES6 في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - ES6'\nprint(my_function())",
+          "expected_output": "JavaScript - ES6",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم ES6؟",
+        "options": [
+          "تطبيق ES6 في JavaScript",
+          "تجاهل ES6 في JavaScript",
+          "إزالة ES6 من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ES6 هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ES6"
+        }
+      ]
+    },
+    {
+      "id": "javascript-8",
+      "title": "JavaScript: async - الجزء 8",
+      "description": "تعلم async في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس async في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن async. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ async في JavaScript\nprint('Hello from JavaScript - async!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-8-1",
+          "title": "تمرين أساسي: async",
+          "description": "قم بتطبيق ما تعلمته عن async في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن async في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-8-2",
+          "title": "تمرين متوسط: async",
+          "description": "حل التمرين الثاني حول async في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول async في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-8-3",
+          "title": "تمرين متقدم: async",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ async.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم async في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - async'\nprint(my_function())",
+          "expected_output": "JavaScript - async",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم async؟",
+        "options": [
+          "تطبيق async في JavaScript",
+          "تجاهل async في JavaScript",
+          "إزالة async من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم async هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن async"
+        }
+      ]
+    },
+    {
+      "id": "javascript-9",
+      "title": "JavaScript: HTTP - الجزء 9",
+      "description": "تعلم HTTP في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في JavaScript\nprint('Hello from JavaScript - HTTP!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-9-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-9-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-9-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - HTTP'\nprint(my_function())",
+          "expected_output": "JavaScript - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في JavaScript",
+          "تجاهل HTTP في JavaScript",
+          "إزالة HTTP من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "javascript-10",
+      "title": "JavaScript: الأطر - الجزء 10",
+      "description": "تعلم الأطر في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأطر في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأطر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأطر في JavaScript\nprint('Hello from JavaScript - الأطر!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-10-1",
+          "title": "تمرين أساسي: الأطر",
+          "description": "قم بتطبيق ما تعلمته عن الأطر في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأطر في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأطر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأطر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-10-2",
+          "title": "تمرين متوسط: الأطر",
+          "description": "حل التمرين الثاني حول الأطر في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأطر في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأطر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأطر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-10-3",
+          "title": "تمرين متقدم: الأطر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأطر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأطر في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الأطر'\nprint(my_function())",
+          "expected_output": "JavaScript - الأطر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الأطر؟",
+        "options": [
+          "تطبيق الأطر في JavaScript",
+          "تجاهل الأطر في JavaScript",
+          "إزالة الأطر من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأطر هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأطر"
+        }
+      ]
+    },
+    {
+      "id": "javascript-11",
+      "title": "JavaScript: المتغيرات - الجزء 11",
+      "description": "تعلم المتغيرات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في JavaScript\nprint('Hello from JavaScript - المتغيرات!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-11-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-11-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-11-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - المتغيرات'\nprint(my_function())",
+          "expected_output": "JavaScript - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في JavaScript",
+          "تجاهل المتغيرات في JavaScript",
+          "إزالة المتغيرات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-12",
+      "title": "JavaScript: الدوال - الجزء 12",
+      "description": "تعلم الدوال في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في JavaScript\nprint('Hello from JavaScript - الدوال!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-12-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-12-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-12-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الدوال'\nprint(my_function())",
+          "expected_output": "JavaScript - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في JavaScript",
+          "تجاهل الدوال في JavaScript",
+          "إزالة الدوال من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "javascript-13",
+      "title": "JavaScript: المصفوفات - الجزء 13",
+      "description": "تعلم المصفوفات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في JavaScript\nprint('Hello from JavaScript - المصفوفات!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-13-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-13-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-13-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - المصفوفات'\nprint(my_function())",
+          "expected_output": "JavaScript - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في JavaScript",
+          "تجاهل المصفوفات في JavaScript",
+          "إزالة المصفوفات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-14",
+      "title": "JavaScript: الكائنات - الجزء 14",
+      "description": "تعلم الكائنات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكائنات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكائنات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكائنات في JavaScript\nprint('Hello from JavaScript - الكائنات!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-14-1",
+          "title": "تمرين أساسي: الكائنات",
+          "description": "قم بتطبيق ما تعلمته عن الكائنات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكائنات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكائنات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكائنات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-14-2",
+          "title": "تمرين متوسط: الكائنات",
+          "description": "حل التمرين الثاني حول الكائنات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكائنات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكائنات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكائنات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-14-3",
+          "title": "تمرين متقدم: الكائنات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكائنات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكائنات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الكائنات'\nprint(my_function())",
+          "expected_output": "JavaScript - الكائنات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الكائنات؟",
+        "options": [
+          "تطبيق الكائنات في JavaScript",
+          "تجاهل الكائنات في JavaScript",
+          "إزالة الكائنات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكائنات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكائنات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-15",
+      "title": "JavaScript: DOM - الجزء 15",
+      "description": "تعلم DOM في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DOM في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DOM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DOM في JavaScript\nprint('Hello from JavaScript - DOM!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-15-1",
+          "title": "تمرين أساسي: DOM",
+          "description": "قم بتطبيق ما تعلمته عن DOM في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DOM في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DOM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DOM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-15-2",
+          "title": "تمرين متوسط: DOM",
+          "description": "حل التمرين الثاني حول DOM في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DOM في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DOM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DOM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-15-3",
+          "title": "تمرين متقدم: DOM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DOM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DOM في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - DOM'\nprint(my_function())",
+          "expected_output": "JavaScript - DOM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم DOM؟",
+        "options": [
+          "تطبيق DOM في JavaScript",
+          "تجاهل DOM في JavaScript",
+          "إزالة DOM من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DOM هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DOM"
+        }
+      ]
+    },
+    {
+      "id": "javascript-16",
+      "title": "JavaScript: الأحداث - الجزء 16",
+      "description": "تعلم الأحداث في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأحداث في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأحداث. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأحداث في JavaScript\nprint('Hello from JavaScript - الأحداث!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-16-1",
+          "title": "تمرين أساسي: الأحداث",
+          "description": "قم بتطبيق ما تعلمته عن الأحداث في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأحداث في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأحداث",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأحداث",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-16-2",
+          "title": "تمرين متوسط: الأحداث",
+          "description": "حل التمرين الثاني حول الأحداث في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأحداث في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحداث",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحداث",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-16-3",
+          "title": "تمرين متقدم: الأحداث",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأحداث.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأحداث في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الأحداث'\nprint(my_function())",
+          "expected_output": "JavaScript - الأحداث",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الأحداث؟",
+        "options": [
+          "تطبيق الأحداث في JavaScript",
+          "تجاهل الأحداث في JavaScript",
+          "إزالة الأحداث من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأحداث هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأحداث"
+        }
+      ]
+    },
+    {
+      "id": "javascript-17",
+      "title": "JavaScript: ES6 - الجزء 17",
+      "description": "تعلم ES6 في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ES6 في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ES6. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ES6 في JavaScript\nprint('Hello from JavaScript - ES6!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-17-1",
+          "title": "تمرين أساسي: ES6",
+          "description": "قم بتطبيق ما تعلمته عن ES6 في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ES6 في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ES6",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ES6",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-17-2",
+          "title": "تمرين متوسط: ES6",
+          "description": "حل التمرين الثاني حول ES6 في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ES6 في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ES6",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ES6",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-17-3",
+          "title": "تمرين متقدم: ES6",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ES6.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ES6 في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - ES6'\nprint(my_function())",
+          "expected_output": "JavaScript - ES6",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم ES6؟",
+        "options": [
+          "تطبيق ES6 في JavaScript",
+          "تجاهل ES6 في JavaScript",
+          "إزالة ES6 من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ES6 هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ES6"
+        }
+      ]
+    },
+    {
+      "id": "javascript-18",
+      "title": "JavaScript: async - الجزء 18",
+      "description": "تعلم async في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس async في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن async. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ async في JavaScript\nprint('Hello from JavaScript - async!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-18-1",
+          "title": "تمرين أساسي: async",
+          "description": "قم بتطبيق ما تعلمته عن async في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن async في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-18-2",
+          "title": "تمرين متوسط: async",
+          "description": "حل التمرين الثاني حول async في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول async في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-18-3",
+          "title": "تمرين متقدم: async",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ async.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم async في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - async'\nprint(my_function())",
+          "expected_output": "JavaScript - async",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم async؟",
+        "options": [
+          "تطبيق async في JavaScript",
+          "تجاهل async في JavaScript",
+          "إزالة async من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم async هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن async"
+        }
+      ]
+    },
+    {
+      "id": "javascript-19",
+      "title": "JavaScript: HTTP - الجزء 19",
+      "description": "تعلم HTTP في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في JavaScript\nprint('Hello from JavaScript - HTTP!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-19-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-19-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-19-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - HTTP'\nprint(my_function())",
+          "expected_output": "JavaScript - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في JavaScript",
+          "تجاهل HTTP في JavaScript",
+          "إزالة HTTP من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "javascript-20",
+      "title": "JavaScript: الأطر - الجزء 20",
+      "description": "تعلم الأطر في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأطر في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأطر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأطر في JavaScript\nprint('Hello from JavaScript - الأطر!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-20-1",
+          "title": "تمرين أساسي: الأطر",
+          "description": "قم بتطبيق ما تعلمته عن الأطر في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأطر في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأطر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأطر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-20-2",
+          "title": "تمرين متوسط: الأطر",
+          "description": "حل التمرين الثاني حول الأطر في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأطر في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأطر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأطر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-20-3",
+          "title": "تمرين متقدم: الأطر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأطر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأطر في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الأطر'\nprint(my_function())",
+          "expected_output": "JavaScript - الأطر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الأطر؟",
+        "options": [
+          "تطبيق الأطر في JavaScript",
+          "تجاهل الأطر في JavaScript",
+          "إزالة الأطر من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأطر هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأطر"
+        }
+      ]
+    },
+    {
+      "id": "javascript-21",
+      "title": "JavaScript: المتغيرات - الجزء 21",
+      "description": "تعلم المتغيرات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في JavaScript\nprint('Hello from JavaScript - المتغيرات!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-21-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-21-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-21-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - المتغيرات'\nprint(my_function())",
+          "expected_output": "JavaScript - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في JavaScript",
+          "تجاهل المتغيرات في JavaScript",
+          "إزالة المتغيرات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-22",
+      "title": "JavaScript: الدوال - الجزء 22",
+      "description": "تعلم الدوال في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في JavaScript\nprint('Hello from JavaScript - الدوال!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-22-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-22-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-22-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الدوال'\nprint(my_function())",
+          "expected_output": "JavaScript - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في JavaScript",
+          "تجاهل الدوال في JavaScript",
+          "إزالة الدوال من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "javascript-23",
+      "title": "JavaScript: المصفوفات - الجزء 23",
+      "description": "تعلم المصفوفات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في JavaScript\nprint('Hello from JavaScript - المصفوفات!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-23-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-23-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-23-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - المصفوفات'\nprint(my_function())",
+          "expected_output": "JavaScript - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في JavaScript",
+          "تجاهل المصفوفات في JavaScript",
+          "إزالة المصفوفات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-24",
+      "title": "JavaScript: الكائنات - الجزء 24",
+      "description": "تعلم الكائنات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكائنات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكائنات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكائنات في JavaScript\nprint('Hello from JavaScript - الكائنات!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-24-1",
+          "title": "تمرين أساسي: الكائنات",
+          "description": "قم بتطبيق ما تعلمته عن الكائنات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكائنات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكائنات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكائنات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-24-2",
+          "title": "تمرين متوسط: الكائنات",
+          "description": "حل التمرين الثاني حول الكائنات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكائنات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكائنات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكائنات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-24-3",
+          "title": "تمرين متقدم: الكائنات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكائنات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكائنات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الكائنات'\nprint(my_function())",
+          "expected_output": "JavaScript - الكائنات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الكائنات؟",
+        "options": [
+          "تطبيق الكائنات في JavaScript",
+          "تجاهل الكائنات في JavaScript",
+          "إزالة الكائنات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكائنات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكائنات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-25",
+      "title": "JavaScript: DOM - الجزء 25",
+      "description": "تعلم DOM في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DOM في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DOM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DOM في JavaScript\nprint('Hello from JavaScript - DOM!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-25-1",
+          "title": "تمرين أساسي: DOM",
+          "description": "قم بتطبيق ما تعلمته عن DOM في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DOM في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DOM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DOM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-25-2",
+          "title": "تمرين متوسط: DOM",
+          "description": "حل التمرين الثاني حول DOM في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DOM في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DOM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DOM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-25-3",
+          "title": "تمرين متقدم: DOM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DOM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DOM في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - DOM'\nprint(my_function())",
+          "expected_output": "JavaScript - DOM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم DOM؟",
+        "options": [
+          "تطبيق DOM في JavaScript",
+          "تجاهل DOM في JavaScript",
+          "إزالة DOM من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DOM هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DOM"
+        }
+      ]
+    },
+    {
+      "id": "javascript-26",
+      "title": "JavaScript: الأحداث - الجزء 26",
+      "description": "تعلم الأحداث في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأحداث في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأحداث. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأحداث في JavaScript\nprint('Hello from JavaScript - الأحداث!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-26-1",
+          "title": "تمرين أساسي: الأحداث",
+          "description": "قم بتطبيق ما تعلمته عن الأحداث في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأحداث في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأحداث",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأحداث",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-26-2",
+          "title": "تمرين متوسط: الأحداث",
+          "description": "حل التمرين الثاني حول الأحداث في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأحداث في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحداث",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحداث",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-26-3",
+          "title": "تمرين متقدم: الأحداث",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأحداث.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأحداث في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الأحداث'\nprint(my_function())",
+          "expected_output": "JavaScript - الأحداث",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الأحداث؟",
+        "options": [
+          "تطبيق الأحداث في JavaScript",
+          "تجاهل الأحداث في JavaScript",
+          "إزالة الأحداث من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأحداث هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأحداث"
+        }
+      ]
+    },
+    {
+      "id": "javascript-27",
+      "title": "JavaScript: ES6 - الجزء 27",
+      "description": "تعلم ES6 في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ES6 في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ES6. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ES6 في JavaScript\nprint('Hello from JavaScript - ES6!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-27-1",
+          "title": "تمرين أساسي: ES6",
+          "description": "قم بتطبيق ما تعلمته عن ES6 في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ES6 في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ES6",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ES6",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-27-2",
+          "title": "تمرين متوسط: ES6",
+          "description": "حل التمرين الثاني حول ES6 في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ES6 في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ES6",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ES6",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-27-3",
+          "title": "تمرين متقدم: ES6",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ES6.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ES6 في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - ES6'\nprint(my_function())",
+          "expected_output": "JavaScript - ES6",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم ES6؟",
+        "options": [
+          "تطبيق ES6 في JavaScript",
+          "تجاهل ES6 في JavaScript",
+          "إزالة ES6 من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ES6 هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ES6"
+        }
+      ]
+    },
+    {
+      "id": "javascript-28",
+      "title": "JavaScript: async - الجزء 28",
+      "description": "تعلم async في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس async في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن async. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ async في JavaScript\nprint('Hello from JavaScript - async!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-28-1",
+          "title": "تمرين أساسي: async",
+          "description": "قم بتطبيق ما تعلمته عن async في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن async في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-28-2",
+          "title": "تمرين متوسط: async",
+          "description": "حل التمرين الثاني حول async في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول async في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-28-3",
+          "title": "تمرين متقدم: async",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ async.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم async في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - async'\nprint(my_function())",
+          "expected_output": "JavaScript - async",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم async؟",
+        "options": [
+          "تطبيق async في JavaScript",
+          "تجاهل async في JavaScript",
+          "إزالة async من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم async هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن async"
+        }
+      ]
+    },
+    {
+      "id": "javascript-29",
+      "title": "JavaScript: HTTP - الجزء 29",
+      "description": "تعلم HTTP في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في JavaScript\nprint('Hello from JavaScript - HTTP!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-29-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-29-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-29-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - HTTP'\nprint(my_function())",
+          "expected_output": "JavaScript - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في JavaScript",
+          "تجاهل HTTP في JavaScript",
+          "إزالة HTTP من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "javascript-30",
+      "title": "JavaScript: الأطر - الجزء 30",
+      "description": "تعلم الأطر في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأطر في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأطر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأطر في JavaScript\nprint('Hello from JavaScript - الأطر!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-30-1",
+          "title": "تمرين أساسي: الأطر",
+          "description": "قم بتطبيق ما تعلمته عن الأطر في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأطر في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأطر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأطر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-30-2",
+          "title": "تمرين متوسط: الأطر",
+          "description": "حل التمرين الثاني حول الأطر في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأطر في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأطر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأطر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-30-3",
+          "title": "تمرين متقدم: الأطر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأطر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأطر في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الأطر'\nprint(my_function())",
+          "expected_output": "JavaScript - الأطر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الأطر؟",
+        "options": [
+          "تطبيق الأطر في JavaScript",
+          "تجاهل الأطر في JavaScript",
+          "إزالة الأطر من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأطر هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأطر"
+        }
+      ]
+    },
+    {
+      "id": "javascript-31",
+      "title": "JavaScript: المتغيرات - الجزء 31",
+      "description": "تعلم المتغيرات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في JavaScript\nprint('Hello from JavaScript - المتغيرات!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-31-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-31-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-31-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - المتغيرات'\nprint(my_function())",
+          "expected_output": "JavaScript - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في JavaScript",
+          "تجاهل المتغيرات في JavaScript",
+          "إزالة المتغيرات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-32",
+      "title": "JavaScript: الدوال - الجزء 32",
+      "description": "تعلم الدوال في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في JavaScript\nprint('Hello from JavaScript - الدوال!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-32-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-32-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-32-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الدوال'\nprint(my_function())",
+          "expected_output": "JavaScript - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في JavaScript",
+          "تجاهل الدوال في JavaScript",
+          "إزالة الدوال من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "javascript-33",
+      "title": "JavaScript: المصفوفات - الجزء 33",
+      "description": "تعلم المصفوفات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في JavaScript\nprint('Hello from JavaScript - المصفوفات!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-33-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-33-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-33-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - المصفوفات'\nprint(my_function())",
+          "expected_output": "JavaScript - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في JavaScript",
+          "تجاهل المصفوفات في JavaScript",
+          "إزالة المصفوفات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-34",
+      "title": "JavaScript: الكائنات - الجزء 34",
+      "description": "تعلم الكائنات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكائنات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكائنات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكائنات في JavaScript\nprint('Hello from JavaScript - الكائنات!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-34-1",
+          "title": "تمرين أساسي: الكائنات",
+          "description": "قم بتطبيق ما تعلمته عن الكائنات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكائنات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكائنات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكائنات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-34-2",
+          "title": "تمرين متوسط: الكائنات",
+          "description": "حل التمرين الثاني حول الكائنات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكائنات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكائنات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكائنات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-34-3",
+          "title": "تمرين متقدم: الكائنات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكائنات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكائنات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الكائنات'\nprint(my_function())",
+          "expected_output": "JavaScript - الكائنات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الكائنات؟",
+        "options": [
+          "تطبيق الكائنات في JavaScript",
+          "تجاهل الكائنات في JavaScript",
+          "إزالة الكائنات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكائنات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكائنات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-35",
+      "title": "JavaScript: DOM - الجزء 35",
+      "description": "تعلم DOM في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DOM في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DOM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DOM في JavaScript\nprint('Hello from JavaScript - DOM!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-35-1",
+          "title": "تمرين أساسي: DOM",
+          "description": "قم بتطبيق ما تعلمته عن DOM في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DOM في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DOM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DOM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-35-2",
+          "title": "تمرين متوسط: DOM",
+          "description": "حل التمرين الثاني حول DOM في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DOM في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DOM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DOM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-35-3",
+          "title": "تمرين متقدم: DOM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DOM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DOM في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - DOM'\nprint(my_function())",
+          "expected_output": "JavaScript - DOM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم DOM؟",
+        "options": [
+          "تطبيق DOM في JavaScript",
+          "تجاهل DOM في JavaScript",
+          "إزالة DOM من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DOM هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DOM"
+        }
+      ]
+    },
+    {
+      "id": "javascript-36",
+      "title": "JavaScript: الأحداث - الجزء 36",
+      "description": "تعلم الأحداث في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأحداث في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأحداث. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأحداث في JavaScript\nprint('Hello from JavaScript - الأحداث!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-36-1",
+          "title": "تمرين أساسي: الأحداث",
+          "description": "قم بتطبيق ما تعلمته عن الأحداث في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأحداث في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأحداث",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأحداث",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-36-2",
+          "title": "تمرين متوسط: الأحداث",
+          "description": "حل التمرين الثاني حول الأحداث في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأحداث في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحداث",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحداث",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-36-3",
+          "title": "تمرين متقدم: الأحداث",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأحداث.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأحداث في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الأحداث'\nprint(my_function())",
+          "expected_output": "JavaScript - الأحداث",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الأحداث؟",
+        "options": [
+          "تطبيق الأحداث في JavaScript",
+          "تجاهل الأحداث في JavaScript",
+          "إزالة الأحداث من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأحداث هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأحداث"
+        }
+      ]
+    },
+    {
+      "id": "javascript-37",
+      "title": "JavaScript: ES6 - الجزء 37",
+      "description": "تعلم ES6 في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ES6 في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ES6. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ES6 في JavaScript\nprint('Hello from JavaScript - ES6!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-37-1",
+          "title": "تمرين أساسي: ES6",
+          "description": "قم بتطبيق ما تعلمته عن ES6 في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ES6 في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ES6",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ES6",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-37-2",
+          "title": "تمرين متوسط: ES6",
+          "description": "حل التمرين الثاني حول ES6 في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ES6 في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ES6",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ES6",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-37-3",
+          "title": "تمرين متقدم: ES6",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ES6.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ES6 في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - ES6'\nprint(my_function())",
+          "expected_output": "JavaScript - ES6",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم ES6؟",
+        "options": [
+          "تطبيق ES6 في JavaScript",
+          "تجاهل ES6 في JavaScript",
+          "إزالة ES6 من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ES6 هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ES6"
+        }
+      ]
+    },
+    {
+      "id": "javascript-38",
+      "title": "JavaScript: async - الجزء 38",
+      "description": "تعلم async في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس async في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن async. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ async في JavaScript\nprint('Hello from JavaScript - async!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-38-1",
+          "title": "تمرين أساسي: async",
+          "description": "قم بتطبيق ما تعلمته عن async في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن async في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-38-2",
+          "title": "تمرين متوسط: async",
+          "description": "حل التمرين الثاني حول async في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول async في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-38-3",
+          "title": "تمرين متقدم: async",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ async.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم async في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - async'\nprint(my_function())",
+          "expected_output": "JavaScript - async",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم async؟",
+        "options": [
+          "تطبيق async في JavaScript",
+          "تجاهل async في JavaScript",
+          "إزالة async من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم async هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن async"
+        }
+      ]
+    },
+    {
+      "id": "javascript-39",
+      "title": "JavaScript: HTTP - الجزء 39",
+      "description": "تعلم HTTP في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في JavaScript\nprint('Hello from JavaScript - HTTP!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-39-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-39-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-39-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - HTTP'\nprint(my_function())",
+          "expected_output": "JavaScript - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في JavaScript",
+          "تجاهل HTTP في JavaScript",
+          "إزالة HTTP من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "javascript-40",
+      "title": "JavaScript: الأطر - الجزء 40",
+      "description": "تعلم الأطر في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأطر في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأطر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأطر في JavaScript\nprint('Hello from JavaScript - الأطر!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-40-1",
+          "title": "تمرين أساسي: الأطر",
+          "description": "قم بتطبيق ما تعلمته عن الأطر في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأطر في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأطر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأطر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-40-2",
+          "title": "تمرين متوسط: الأطر",
+          "description": "حل التمرين الثاني حول الأطر في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأطر في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأطر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأطر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-40-3",
+          "title": "تمرين متقدم: الأطر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأطر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأطر في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الأطر'\nprint(my_function())",
+          "expected_output": "JavaScript - الأطر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الأطر؟",
+        "options": [
+          "تطبيق الأطر في JavaScript",
+          "تجاهل الأطر في JavaScript",
+          "إزالة الأطر من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأطر هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأطر"
+        }
+      ]
+    },
+    {
+      "id": "javascript-41",
+      "title": "JavaScript: المتغيرات - الجزء 41",
+      "description": "تعلم المتغيرات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في JavaScript\nprint('Hello from JavaScript - المتغيرات!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-41-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-41-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-41-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - المتغيرات'\nprint(my_function())",
+          "expected_output": "JavaScript - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في JavaScript",
+          "تجاهل المتغيرات في JavaScript",
+          "إزالة المتغيرات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-42",
+      "title": "JavaScript: الدوال - الجزء 42",
+      "description": "تعلم الدوال في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في JavaScript\nprint('Hello from JavaScript - الدوال!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-42-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-42-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-42-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الدوال'\nprint(my_function())",
+          "expected_output": "JavaScript - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في JavaScript",
+          "تجاهل الدوال في JavaScript",
+          "إزالة الدوال من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "javascript-43",
+      "title": "JavaScript: المصفوفات - الجزء 43",
+      "description": "تعلم المصفوفات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في JavaScript\nprint('Hello from JavaScript - المصفوفات!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-43-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-43-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-43-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - المصفوفات'\nprint(my_function())",
+          "expected_output": "JavaScript - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في JavaScript",
+          "تجاهل المصفوفات في JavaScript",
+          "إزالة المصفوفات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-44",
+      "title": "JavaScript: الكائنات - الجزء 44",
+      "description": "تعلم الكائنات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكائنات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكائنات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكائنات في JavaScript\nprint('Hello from JavaScript - الكائنات!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-44-1",
+          "title": "تمرين أساسي: الكائنات",
+          "description": "قم بتطبيق ما تعلمته عن الكائنات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكائنات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكائنات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكائنات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-44-2",
+          "title": "تمرين متوسط: الكائنات",
+          "description": "حل التمرين الثاني حول الكائنات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكائنات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكائنات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكائنات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-44-3",
+          "title": "تمرين متقدم: الكائنات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكائنات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكائنات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الكائنات'\nprint(my_function())",
+          "expected_output": "JavaScript - الكائنات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الكائنات؟",
+        "options": [
+          "تطبيق الكائنات في JavaScript",
+          "تجاهل الكائنات في JavaScript",
+          "إزالة الكائنات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكائنات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكائنات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-45",
+      "title": "JavaScript: DOM - الجزء 45",
+      "description": "تعلم DOM في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DOM في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DOM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DOM في JavaScript\nprint('Hello from JavaScript - DOM!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-45-1",
+          "title": "تمرين أساسي: DOM",
+          "description": "قم بتطبيق ما تعلمته عن DOM في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DOM في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DOM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DOM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-45-2",
+          "title": "تمرين متوسط: DOM",
+          "description": "حل التمرين الثاني حول DOM في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DOM في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DOM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DOM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-45-3",
+          "title": "تمرين متقدم: DOM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DOM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DOM في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - DOM'\nprint(my_function())",
+          "expected_output": "JavaScript - DOM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم DOM؟",
+        "options": [
+          "تطبيق DOM في JavaScript",
+          "تجاهل DOM في JavaScript",
+          "إزالة DOM من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DOM هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DOM"
+        }
+      ]
+    },
+    {
+      "id": "javascript-46",
+      "title": "JavaScript: الأحداث - الجزء 46",
+      "description": "تعلم الأحداث في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأحداث في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأحداث. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأحداث في JavaScript\nprint('Hello from JavaScript - الأحداث!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-46-1",
+          "title": "تمرين أساسي: الأحداث",
+          "description": "قم بتطبيق ما تعلمته عن الأحداث في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأحداث في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأحداث",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأحداث",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-46-2",
+          "title": "تمرين متوسط: الأحداث",
+          "description": "حل التمرين الثاني حول الأحداث في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأحداث في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحداث",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحداث",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-46-3",
+          "title": "تمرين متقدم: الأحداث",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأحداث.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأحداث في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الأحداث'\nprint(my_function())",
+          "expected_output": "JavaScript - الأحداث",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الأحداث؟",
+        "options": [
+          "تطبيق الأحداث في JavaScript",
+          "تجاهل الأحداث في JavaScript",
+          "إزالة الأحداث من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأحداث هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأحداث"
+        }
+      ]
+    },
+    {
+      "id": "javascript-47",
+      "title": "JavaScript: ES6 - الجزء 47",
+      "description": "تعلم ES6 في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ES6 في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ES6. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ES6 في JavaScript\nprint('Hello from JavaScript - ES6!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-47-1",
+          "title": "تمرين أساسي: ES6",
+          "description": "قم بتطبيق ما تعلمته عن ES6 في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ES6 في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ES6",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ES6",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-47-2",
+          "title": "تمرين متوسط: ES6",
+          "description": "حل التمرين الثاني حول ES6 في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ES6 في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ES6",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ES6",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-47-3",
+          "title": "تمرين متقدم: ES6",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ES6.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ES6 في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - ES6'\nprint(my_function())",
+          "expected_output": "JavaScript - ES6",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم ES6؟",
+        "options": [
+          "تطبيق ES6 في JavaScript",
+          "تجاهل ES6 في JavaScript",
+          "إزالة ES6 من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ES6 هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ES6"
+        }
+      ]
+    },
+    {
+      "id": "javascript-48",
+      "title": "JavaScript: async - الجزء 48",
+      "description": "تعلم async في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس async في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن async. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ async في JavaScript\nprint('Hello from JavaScript - async!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-48-1",
+          "title": "تمرين أساسي: async",
+          "description": "قم بتطبيق ما تعلمته عن async في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن async في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-48-2",
+          "title": "تمرين متوسط: async",
+          "description": "حل التمرين الثاني حول async في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول async في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-48-3",
+          "title": "تمرين متقدم: async",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ async.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم async في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - async'\nprint(my_function())",
+          "expected_output": "JavaScript - async",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم async؟",
+        "options": [
+          "تطبيق async في JavaScript",
+          "تجاهل async في JavaScript",
+          "إزالة async من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم async هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن async"
+        }
+      ]
+    },
+    {
+      "id": "javascript-49",
+      "title": "JavaScript: HTTP - الجزء 49",
+      "description": "تعلم HTTP في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في JavaScript\nprint('Hello from JavaScript - HTTP!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-49-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-49-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-49-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - HTTP'\nprint(my_function())",
+          "expected_output": "JavaScript - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في JavaScript",
+          "تجاهل HTTP في JavaScript",
+          "إزالة HTTP من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "javascript-50",
+      "title": "JavaScript: الأطر - الجزء 50",
+      "description": "تعلم الأطر في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأطر في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأطر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأطر في JavaScript\nprint('Hello from JavaScript - الأطر!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-50-1",
+          "title": "تمرين أساسي: الأطر",
+          "description": "قم بتطبيق ما تعلمته عن الأطر في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأطر في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأطر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأطر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-50-2",
+          "title": "تمرين متوسط: الأطر",
+          "description": "حل التمرين الثاني حول الأطر في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأطر في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأطر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأطر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-50-3",
+          "title": "تمرين متقدم: الأطر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأطر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأطر في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الأطر'\nprint(my_function())",
+          "expected_output": "JavaScript - الأطر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الأطر؟",
+        "options": [
+          "تطبيق الأطر في JavaScript",
+          "تجاهل الأطر في JavaScript",
+          "إزالة الأطر من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأطر هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأطر"
+        }
+      ]
+    },
+    {
+      "id": "javascript-51",
+      "title": "JavaScript: المتغيرات - الجزء 51",
+      "description": "تعلم المتغيرات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في JavaScript\nprint('Hello from JavaScript - المتغيرات!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-51-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-51-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-51-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - المتغيرات'\nprint(my_function())",
+          "expected_output": "JavaScript - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في JavaScript",
+          "تجاهل المتغيرات في JavaScript",
+          "إزالة المتغيرات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-52",
+      "title": "JavaScript: الدوال - الجزء 52",
+      "description": "تعلم الدوال في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في JavaScript\nprint('Hello from JavaScript - الدوال!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-52-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-52-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-52-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الدوال'\nprint(my_function())",
+          "expected_output": "JavaScript - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في JavaScript",
+          "تجاهل الدوال في JavaScript",
+          "إزالة الدوال من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "javascript-53",
+      "title": "JavaScript: المصفوفات - الجزء 53",
+      "description": "تعلم المصفوفات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في JavaScript\nprint('Hello from JavaScript - المصفوفات!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-53-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-53-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-53-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - المصفوفات'\nprint(my_function())",
+          "expected_output": "JavaScript - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في JavaScript",
+          "تجاهل المصفوفات في JavaScript",
+          "إزالة المصفوفات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-54",
+      "title": "JavaScript: الكائنات - الجزء 54",
+      "description": "تعلم الكائنات في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكائنات في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكائنات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكائنات في JavaScript\nprint('Hello from JavaScript - الكائنات!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-54-1",
+          "title": "تمرين أساسي: الكائنات",
+          "description": "قم بتطبيق ما تعلمته عن الكائنات في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكائنات في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكائنات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكائنات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-54-2",
+          "title": "تمرين متوسط: الكائنات",
+          "description": "حل التمرين الثاني حول الكائنات في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكائنات في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكائنات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكائنات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-54-3",
+          "title": "تمرين متقدم: الكائنات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكائنات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكائنات في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الكائنات'\nprint(my_function())",
+          "expected_output": "JavaScript - الكائنات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الكائنات؟",
+        "options": [
+          "تطبيق الكائنات في JavaScript",
+          "تجاهل الكائنات في JavaScript",
+          "إزالة الكائنات من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكائنات هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكائنات"
+        }
+      ]
+    },
+    {
+      "id": "javascript-55",
+      "title": "JavaScript: DOM - الجزء 55",
+      "description": "تعلم DOM في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس DOM في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن DOM. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ DOM في JavaScript\nprint('Hello from JavaScript - DOM!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-55-1",
+          "title": "تمرين أساسي: DOM",
+          "description": "قم بتطبيق ما تعلمته عن DOM في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن DOM في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن DOM",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن DOM",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-55-2",
+          "title": "تمرين متوسط: DOM",
+          "description": "حل التمرين الثاني حول DOM في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول DOM في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DOM",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن DOM",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-55-3",
+          "title": "تمرين متقدم: DOM",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ DOM.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم DOM في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - DOM'\nprint(my_function())",
+          "expected_output": "JavaScript - DOM",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم DOM؟",
+        "options": [
+          "تطبيق DOM في JavaScript",
+          "تجاهل DOM في JavaScript",
+          "إزالة DOM من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم DOM هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن DOM"
+        }
+      ]
+    },
+    {
+      "id": "javascript-56",
+      "title": "JavaScript: الأحداث - الجزء 56",
+      "description": "تعلم الأحداث في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأحداث في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأحداث. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأحداث في JavaScript\nprint('Hello from JavaScript - الأحداث!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-56-1",
+          "title": "تمرين أساسي: الأحداث",
+          "description": "قم بتطبيق ما تعلمته عن الأحداث في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأحداث في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأحداث",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأحداث",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-56-2",
+          "title": "تمرين متوسط: الأحداث",
+          "description": "حل التمرين الثاني حول الأحداث في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأحداث في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحداث",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحداث",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-56-3",
+          "title": "تمرين متقدم: الأحداث",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأحداث.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأحداث في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الأحداث'\nprint(my_function())",
+          "expected_output": "JavaScript - الأحداث",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الأحداث؟",
+        "options": [
+          "تطبيق الأحداث في JavaScript",
+          "تجاهل الأحداث في JavaScript",
+          "إزالة الأحداث من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأحداث هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأحداث"
+        }
+      ]
+    },
+    {
+      "id": "javascript-57",
+      "title": "JavaScript: ES6 - الجزء 57",
+      "description": "تعلم ES6 في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ES6 في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ES6. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ES6 في JavaScript\nprint('Hello from JavaScript - ES6!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-57-1",
+          "title": "تمرين أساسي: ES6",
+          "description": "قم بتطبيق ما تعلمته عن ES6 في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ES6 في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ES6",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ES6",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-57-2",
+          "title": "تمرين متوسط: ES6",
+          "description": "حل التمرين الثاني حول ES6 في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ES6 في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ES6",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ES6",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-57-3",
+          "title": "تمرين متقدم: ES6",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ES6.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ES6 في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - ES6'\nprint(my_function())",
+          "expected_output": "JavaScript - ES6",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم ES6؟",
+        "options": [
+          "تطبيق ES6 في JavaScript",
+          "تجاهل ES6 في JavaScript",
+          "إزالة ES6 من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ES6 هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ES6"
+        }
+      ]
+    },
+    {
+      "id": "javascript-58",
+      "title": "JavaScript: async - الجزء 58",
+      "description": "تعلم async في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس async في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن async. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ async في JavaScript\nprint('Hello from JavaScript - async!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-58-1",
+          "title": "تمرين أساسي: async",
+          "description": "قم بتطبيق ما تعلمته عن async في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن async في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-58-2",
+          "title": "تمرين متوسط: async",
+          "description": "حل التمرين الثاني حول async في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول async في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-58-3",
+          "title": "تمرين متقدم: async",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ async.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم async في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - async'\nprint(my_function())",
+          "expected_output": "JavaScript - async",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم async؟",
+        "options": [
+          "تطبيق async في JavaScript",
+          "تجاهل async في JavaScript",
+          "إزالة async من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم async هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن async"
+        }
+      ]
+    },
+    {
+      "id": "javascript-59",
+      "title": "JavaScript: HTTP - الجزء 59",
+      "description": "تعلم HTTP في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في JavaScript\nprint('Hello from JavaScript - HTTP!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-59-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-59-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-59-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - HTTP'\nprint(my_function())",
+          "expected_output": "JavaScript - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في JavaScript",
+          "تجاهل HTTP في JavaScript",
+          "إزالة HTTP من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "javascript-60",
+      "title": "JavaScript: الأطر - الجزء 60",
+      "description": "تعلم الأطر في JavaScript بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأطر في JavaScript. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأطر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأطر في JavaScript\nprint('Hello from JavaScript - الأطر!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-javascript-60-1",
+          "title": "تمرين أساسي: الأطر",
+          "description": "قم بتطبيق ما تعلمته عن الأطر في JavaScript. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأطر في JavaScript. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأطر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأطر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-javascript-60-2",
+          "title": "تمرين متوسط: الأطر",
+          "description": "حل التمرين الثاني حول الأطر في JavaScript. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأطر في JavaScript. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود JavaScript هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأطر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأطر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-javascript-60-3",
+          "title": "تمرين متقدم: الأطر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأطر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأطر في JavaScript.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'JavaScript - الأطر'\nprint(my_function())",
+          "expected_output": "JavaScript - الأطر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في JavaScript، أي من التالي يتعلق بمفهوم الأطر؟",
+        "options": [
+          "تطبيق الأطر في JavaScript",
+          "تجاهل الأطر في JavaScript",
+          "إزالة الأطر من JavaScript",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأطر هو أحد المفاهيم الأساسية في JavaScript وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأطر"
+        }
+      ]
+    }
+  ]
+}

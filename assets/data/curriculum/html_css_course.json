@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "html_css-1",
+      "title": "HTML & CSS: HTML - الجزء 1",
+      "description": "تعلم HTML في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTML في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTML. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTML في HTML & CSS\nprint('Hello from HTML & CSS - HTML!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-1-1",
+          "title": "تمرين أساسي: HTML",
+          "description": "قم بتطبيق ما تعلمته عن HTML في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTML في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTML",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTML",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-1-2",
+          "title": "تمرين متوسط: HTML",
+          "description": "حل التمرين الثاني حول HTML في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTML في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTML",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTML",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-1-3",
+          "title": "تمرين متقدم: HTML",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTML.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTML في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - HTML'\nprint(my_function())",
+          "expected_output": "HTML & CSS - HTML",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم HTML؟",
+        "options": [
+          "تطبيق HTML في HTML & CSS",
+          "تجاهل HTML في HTML & CSS",
+          "إزالة HTML من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTML هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTML"
+        }
+      ]
+    },
+    {
+      "id": "html_css-2",
+      "title": "HTML & CSS: CSS - الجزء 2",
+      "description": "تعلم CSS في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CSS في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CSS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CSS في HTML & CSS\nprint('Hello from HTML & CSS - CSS!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-2-1",
+          "title": "تمرين أساسي: CSS",
+          "description": "قم بتطبيق ما تعلمته عن CSS في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CSS في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CSS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CSS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-2-2",
+          "title": "تمرين متوسط: CSS",
+          "description": "حل التمرين الثاني حول CSS في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CSS في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CSS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CSS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-2-3",
+          "title": "تمرين متقدم: CSS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CSS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CSS في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - CSS'\nprint(my_function())",
+          "expected_output": "HTML & CSS - CSS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم CSS؟",
+        "options": [
+          "تطبيق CSS في HTML & CSS",
+          "تجاهل CSS في HTML & CSS",
+          "إزالة CSS من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CSS هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CSS"
+        }
+      ]
+    },
+    {
+      "id": "html_css-3",
+      "title": "HTML & CSS: Flexbox - الجزء 3",
+      "description": "تعلم Flexbox في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Flexbox في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Flexbox. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Flexbox في HTML & CSS\nprint('Hello from HTML & CSS - Flexbox!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-3-1",
+          "title": "تمرين أساسي: Flexbox",
+          "description": "قم بتطبيق ما تعلمته عن Flexbox في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Flexbox في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Flexbox",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Flexbox",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-3-2",
+          "title": "تمرين متوسط: Flexbox",
+          "description": "حل التمرين الثاني حول Flexbox في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Flexbox في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Flexbox",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Flexbox",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-3-3",
+          "title": "تمرين متقدم: Flexbox",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Flexbox.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Flexbox في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Flexbox'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Flexbox",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Flexbox؟",
+        "options": [
+          "تطبيق Flexbox في HTML & CSS",
+          "تجاهل Flexbox في HTML & CSS",
+          "إزالة Flexbox من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Flexbox هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Flexbox"
+        }
+      ]
+    },
+    {
+      "id": "html_css-4",
+      "title": "HTML & CSS: Grid - الجزء 4",
+      "description": "تعلم Grid في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Grid في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Grid. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Grid في HTML & CSS\nprint('Hello from HTML & CSS - Grid!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-4-1",
+          "title": "تمرين أساسي: Grid",
+          "description": "قم بتطبيق ما تعلمته عن Grid في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Grid في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Grid",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Grid",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-4-2",
+          "title": "تمرين متوسط: Grid",
+          "description": "حل التمرين الثاني حول Grid في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Grid في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Grid",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Grid",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-4-3",
+          "title": "تمرين متقدم: Grid",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Grid.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Grid في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Grid'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Grid",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Grid؟",
+        "options": [
+          "تطبيق Grid في HTML & CSS",
+          "تجاهل Grid في HTML & CSS",
+          "إزالة Grid من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Grid هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Grid"
+        }
+      ]
+    },
+    {
+      "id": "html_css-5",
+      "title": "HTML & CSS: الاستجابة - الجزء 5",
+      "description": "تعلم الاستجابة في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستجابة في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستجابة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستجابة في HTML & CSS\nprint('Hello from HTML & CSS - الاستجابة!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-5-1",
+          "title": "تمرين أساسي: الاستجابة",
+          "description": "قم بتطبيق ما تعلمته عن الاستجابة في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستجابة في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستجابة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستجابة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-5-2",
+          "title": "تمرين متوسط: الاستجابة",
+          "description": "حل التمرين الثاني حول الاستجابة في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستجابة في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستجابة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستجابة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-5-3",
+          "title": "تمرين متقدم: الاستجابة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستجابة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستجابة في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الاستجابة'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الاستجابة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الاستجابة؟",
+        "options": [
+          "تطبيق الاستجابة في HTML & CSS",
+          "تجاهل الاستجابة في HTML & CSS",
+          "إزالة الاستجابة من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستجابة هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستجابة"
+        }
+      ]
+    },
+    {
+      "id": "html_css-6",
+      "title": "HTML & CSS: الحركة - الجزء 6",
+      "description": "تعلم الحركة في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحركة في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحركة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحركة في HTML & CSS\nprint('Hello from HTML & CSS - الحركة!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-6-1",
+          "title": "تمرين أساسي: الحركة",
+          "description": "قم بتطبيق ما تعلمته عن الحركة في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحركة في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحركة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحركة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-6-2",
+          "title": "تمرين متوسط: الحركة",
+          "description": "حل التمرين الثاني حول الحركة في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحركة في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحركة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحركة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-6-3",
+          "title": "تمرين متقدم: الحركة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحركة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحركة في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الحركة'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الحركة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الحركة؟",
+        "options": [
+          "تطبيق الحركة في HTML & CSS",
+          "تجاهل الحركة في HTML & CSS",
+          "إزالة الحركة من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحركة هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحركة"
+        }
+      ]
+    },
+    {
+      "id": "html_css-7",
+      "title": "HTML & CSS: النماذج - الجزء 7",
+      "description": "تعلم النماذج في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النماذج في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النماذج. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النماذج في HTML & CSS\nprint('Hello from HTML & CSS - النماذج!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-7-1",
+          "title": "تمرين أساسي: النماذج",
+          "description": "قم بتطبيق ما تعلمته عن النماذج في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النماذج في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-7-2",
+          "title": "تمرين متوسط: النماذج",
+          "description": "حل التمرين الثاني حول النماذج في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النماذج في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-7-3",
+          "title": "تمرين متقدم: النماذج",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النماذج.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النماذج في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - النماذج'\nprint(my_function())",
+          "expected_output": "HTML & CSS - النماذج",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم النماذج؟",
+        "options": [
+          "تطبيق النماذج في HTML & CSS",
+          "تجاهل النماذج في HTML & CSS",
+          "إزالة النماذج من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النماذج هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النماذج"
+        }
+      ]
+    },
+    {
+      "id": "html_css-8",
+      "title": "HTML & CSS: SVG - الجزء 8",
+      "description": "تعلم SVG في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SVG في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SVG. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SVG في HTML & CSS\nprint('Hello from HTML & CSS - SVG!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-8-1",
+          "title": "تمرين أساسي: SVG",
+          "description": "قم بتطبيق ما تعلمته عن SVG في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SVG في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SVG",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SVG",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-8-2",
+          "title": "تمرين متوسط: SVG",
+          "description": "حل التمرين الثاني حول SVG في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SVG في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SVG",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SVG",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-8-3",
+          "title": "تمرين متقدم: SVG",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SVG.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SVG في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - SVG'\nprint(my_function())",
+          "expected_output": "HTML & CSS - SVG",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم SVG؟",
+        "options": [
+          "تطبيق SVG في HTML & CSS",
+          "تجاهل SVG في HTML & CSS",
+          "إزالة SVG من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SVG هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SVG"
+        }
+      ]
+    },
+    {
+      "id": "html_css-9",
+      "title": "HTML & CSS: Canvas - الجزء 9",
+      "description": "تعلم Canvas في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Canvas في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Canvas. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Canvas في HTML & CSS\nprint('Hello from HTML & CSS - Canvas!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-9-1",
+          "title": "تمرين أساسي: Canvas",
+          "description": "قم بتطبيق ما تعلمته عن Canvas في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Canvas في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Canvas",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Canvas",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-9-2",
+          "title": "تمرين متوسط: Canvas",
+          "description": "حل التمرين الثاني حول Canvas في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Canvas في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Canvas",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Canvas",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-9-3",
+          "title": "تمرين متقدم: Canvas",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Canvas.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Canvas في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Canvas'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Canvas",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Canvas؟",
+        "options": [
+          "تطبيق Canvas في HTML & CSS",
+          "تجاهل Canvas في HTML & CSS",
+          "إزالة Canvas من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Canvas هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Canvas"
+        }
+      ]
+    },
+    {
+      "id": "html_css-10",
+      "title": "HTML & CSS: الأداء - الجزء 10",
+      "description": "تعلم الأداء في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في HTML & CSS\nprint('Hello from HTML & CSS - الأداء!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-10-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-10-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-10-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الأداء'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في HTML & CSS",
+          "تجاهل الأداء في HTML & CSS",
+          "إزالة الأداء من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    },
+    {
+      "id": "html_css-11",
+      "title": "HTML & CSS: HTML - الجزء 11",
+      "description": "تعلم HTML في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTML في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTML. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTML في HTML & CSS\nprint('Hello from HTML & CSS - HTML!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-11-1",
+          "title": "تمرين أساسي: HTML",
+          "description": "قم بتطبيق ما تعلمته عن HTML في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTML في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTML",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTML",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-11-2",
+          "title": "تمرين متوسط: HTML",
+          "description": "حل التمرين الثاني حول HTML في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTML في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTML",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTML",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-11-3",
+          "title": "تمرين متقدم: HTML",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTML.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTML في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - HTML'\nprint(my_function())",
+          "expected_output": "HTML & CSS - HTML",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم HTML؟",
+        "options": [
+          "تطبيق HTML في HTML & CSS",
+          "تجاهل HTML في HTML & CSS",
+          "إزالة HTML من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTML هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTML"
+        }
+      ]
+    },
+    {
+      "id": "html_css-12",
+      "title": "HTML & CSS: CSS - الجزء 12",
+      "description": "تعلم CSS في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CSS في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CSS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CSS في HTML & CSS\nprint('Hello from HTML & CSS - CSS!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-12-1",
+          "title": "تمرين أساسي: CSS",
+          "description": "قم بتطبيق ما تعلمته عن CSS في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CSS في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CSS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CSS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-12-2",
+          "title": "تمرين متوسط: CSS",
+          "description": "حل التمرين الثاني حول CSS في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CSS في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CSS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CSS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-12-3",
+          "title": "تمرين متقدم: CSS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CSS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CSS في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - CSS'\nprint(my_function())",
+          "expected_output": "HTML & CSS - CSS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم CSS؟",
+        "options": [
+          "تطبيق CSS في HTML & CSS",
+          "تجاهل CSS في HTML & CSS",
+          "إزالة CSS من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CSS هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CSS"
+        }
+      ]
+    },
+    {
+      "id": "html_css-13",
+      "title": "HTML & CSS: Flexbox - الجزء 13",
+      "description": "تعلم Flexbox في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Flexbox في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Flexbox. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Flexbox في HTML & CSS\nprint('Hello from HTML & CSS - Flexbox!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-13-1",
+          "title": "تمرين أساسي: Flexbox",
+          "description": "قم بتطبيق ما تعلمته عن Flexbox في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Flexbox في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Flexbox",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Flexbox",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-13-2",
+          "title": "تمرين متوسط: Flexbox",
+          "description": "حل التمرين الثاني حول Flexbox في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Flexbox في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Flexbox",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Flexbox",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-13-3",
+          "title": "تمرين متقدم: Flexbox",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Flexbox.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Flexbox في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Flexbox'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Flexbox",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Flexbox؟",
+        "options": [
+          "تطبيق Flexbox في HTML & CSS",
+          "تجاهل Flexbox في HTML & CSS",
+          "إزالة Flexbox من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Flexbox هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Flexbox"
+        }
+      ]
+    },
+    {
+      "id": "html_css-14",
+      "title": "HTML & CSS: Grid - الجزء 14",
+      "description": "تعلم Grid في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Grid في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Grid. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Grid في HTML & CSS\nprint('Hello from HTML & CSS - Grid!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-14-1",
+          "title": "تمرين أساسي: Grid",
+          "description": "قم بتطبيق ما تعلمته عن Grid في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Grid في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Grid",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Grid",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-14-2",
+          "title": "تمرين متوسط: Grid",
+          "description": "حل التمرين الثاني حول Grid في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Grid في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Grid",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Grid",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-14-3",
+          "title": "تمرين متقدم: Grid",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Grid.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Grid في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Grid'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Grid",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Grid؟",
+        "options": [
+          "تطبيق Grid في HTML & CSS",
+          "تجاهل Grid في HTML & CSS",
+          "إزالة Grid من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Grid هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Grid"
+        }
+      ]
+    },
+    {
+      "id": "html_css-15",
+      "title": "HTML & CSS: الاستجابة - الجزء 15",
+      "description": "تعلم الاستجابة في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستجابة في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستجابة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستجابة في HTML & CSS\nprint('Hello from HTML & CSS - الاستجابة!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-15-1",
+          "title": "تمرين أساسي: الاستجابة",
+          "description": "قم بتطبيق ما تعلمته عن الاستجابة في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستجابة في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستجابة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستجابة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-15-2",
+          "title": "تمرين متوسط: الاستجابة",
+          "description": "حل التمرين الثاني حول الاستجابة في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستجابة في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستجابة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستجابة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-15-3",
+          "title": "تمرين متقدم: الاستجابة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستجابة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستجابة في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الاستجابة'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الاستجابة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الاستجابة؟",
+        "options": [
+          "تطبيق الاستجابة في HTML & CSS",
+          "تجاهل الاستجابة في HTML & CSS",
+          "إزالة الاستجابة من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستجابة هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستجابة"
+        }
+      ]
+    },
+    {
+      "id": "html_css-16",
+      "title": "HTML & CSS: الحركة - الجزء 16",
+      "description": "تعلم الحركة في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحركة في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحركة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحركة في HTML & CSS\nprint('Hello from HTML & CSS - الحركة!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-16-1",
+          "title": "تمرين أساسي: الحركة",
+          "description": "قم بتطبيق ما تعلمته عن الحركة في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحركة في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحركة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحركة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-16-2",
+          "title": "تمرين متوسط: الحركة",
+          "description": "حل التمرين الثاني حول الحركة في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحركة في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحركة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحركة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-16-3",
+          "title": "تمرين متقدم: الحركة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحركة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحركة في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الحركة'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الحركة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الحركة؟",
+        "options": [
+          "تطبيق الحركة في HTML & CSS",
+          "تجاهل الحركة في HTML & CSS",
+          "إزالة الحركة من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحركة هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحركة"
+        }
+      ]
+    },
+    {
+      "id": "html_css-17",
+      "title": "HTML & CSS: النماذج - الجزء 17",
+      "description": "تعلم النماذج في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النماذج في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النماذج. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النماذج في HTML & CSS\nprint('Hello from HTML & CSS - النماذج!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-17-1",
+          "title": "تمرين أساسي: النماذج",
+          "description": "قم بتطبيق ما تعلمته عن النماذج في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النماذج في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-17-2",
+          "title": "تمرين متوسط: النماذج",
+          "description": "حل التمرين الثاني حول النماذج في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النماذج في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-17-3",
+          "title": "تمرين متقدم: النماذج",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النماذج.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النماذج في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - النماذج'\nprint(my_function())",
+          "expected_output": "HTML & CSS - النماذج",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم النماذج؟",
+        "options": [
+          "تطبيق النماذج في HTML & CSS",
+          "تجاهل النماذج في HTML & CSS",
+          "إزالة النماذج من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النماذج هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النماذج"
+        }
+      ]
+    },
+    {
+      "id": "html_css-18",
+      "title": "HTML & CSS: SVG - الجزء 18",
+      "description": "تعلم SVG في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SVG في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SVG. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SVG في HTML & CSS\nprint('Hello from HTML & CSS - SVG!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-18-1",
+          "title": "تمرين أساسي: SVG",
+          "description": "قم بتطبيق ما تعلمته عن SVG في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SVG في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SVG",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SVG",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-18-2",
+          "title": "تمرين متوسط: SVG",
+          "description": "حل التمرين الثاني حول SVG في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SVG في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SVG",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SVG",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-18-3",
+          "title": "تمرين متقدم: SVG",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SVG.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SVG في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - SVG'\nprint(my_function())",
+          "expected_output": "HTML & CSS - SVG",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم SVG؟",
+        "options": [
+          "تطبيق SVG في HTML & CSS",
+          "تجاهل SVG في HTML & CSS",
+          "إزالة SVG من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SVG هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SVG"
+        }
+      ]
+    },
+    {
+      "id": "html_css-19",
+      "title": "HTML & CSS: Canvas - الجزء 19",
+      "description": "تعلم Canvas في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Canvas في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Canvas. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Canvas في HTML & CSS\nprint('Hello from HTML & CSS - Canvas!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-19-1",
+          "title": "تمرين أساسي: Canvas",
+          "description": "قم بتطبيق ما تعلمته عن Canvas في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Canvas في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Canvas",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Canvas",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-19-2",
+          "title": "تمرين متوسط: Canvas",
+          "description": "حل التمرين الثاني حول Canvas في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Canvas في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Canvas",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Canvas",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-19-3",
+          "title": "تمرين متقدم: Canvas",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Canvas.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Canvas في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Canvas'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Canvas",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Canvas؟",
+        "options": [
+          "تطبيق Canvas في HTML & CSS",
+          "تجاهل Canvas في HTML & CSS",
+          "إزالة Canvas من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Canvas هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Canvas"
+        }
+      ]
+    },
+    {
+      "id": "html_css-20",
+      "title": "HTML & CSS: الأداء - الجزء 20",
+      "description": "تعلم الأداء في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في HTML & CSS\nprint('Hello from HTML & CSS - الأداء!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-20-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-20-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-20-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الأداء'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في HTML & CSS",
+          "تجاهل الأداء في HTML & CSS",
+          "إزالة الأداء من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    },
+    {
+      "id": "html_css-21",
+      "title": "HTML & CSS: HTML - الجزء 21",
+      "description": "تعلم HTML في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTML في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTML. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTML في HTML & CSS\nprint('Hello from HTML & CSS - HTML!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-21-1",
+          "title": "تمرين أساسي: HTML",
+          "description": "قم بتطبيق ما تعلمته عن HTML في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTML في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTML",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTML",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-21-2",
+          "title": "تمرين متوسط: HTML",
+          "description": "حل التمرين الثاني حول HTML في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTML في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTML",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTML",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-21-3",
+          "title": "تمرين متقدم: HTML",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTML.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTML في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - HTML'\nprint(my_function())",
+          "expected_output": "HTML & CSS - HTML",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم HTML؟",
+        "options": [
+          "تطبيق HTML في HTML & CSS",
+          "تجاهل HTML في HTML & CSS",
+          "إزالة HTML من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTML هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTML"
+        }
+      ]
+    },
+    {
+      "id": "html_css-22",
+      "title": "HTML & CSS: CSS - الجزء 22",
+      "description": "تعلم CSS في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CSS في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CSS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CSS في HTML & CSS\nprint('Hello from HTML & CSS - CSS!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-22-1",
+          "title": "تمرين أساسي: CSS",
+          "description": "قم بتطبيق ما تعلمته عن CSS في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CSS في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CSS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CSS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-22-2",
+          "title": "تمرين متوسط: CSS",
+          "description": "حل التمرين الثاني حول CSS في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CSS في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CSS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CSS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-22-3",
+          "title": "تمرين متقدم: CSS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CSS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CSS في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - CSS'\nprint(my_function())",
+          "expected_output": "HTML & CSS - CSS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم CSS؟",
+        "options": [
+          "تطبيق CSS في HTML & CSS",
+          "تجاهل CSS في HTML & CSS",
+          "إزالة CSS من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CSS هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CSS"
+        }
+      ]
+    },
+    {
+      "id": "html_css-23",
+      "title": "HTML & CSS: Flexbox - الجزء 23",
+      "description": "تعلم Flexbox في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Flexbox في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Flexbox. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Flexbox في HTML & CSS\nprint('Hello from HTML & CSS - Flexbox!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-23-1",
+          "title": "تمرين أساسي: Flexbox",
+          "description": "قم بتطبيق ما تعلمته عن Flexbox في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Flexbox في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Flexbox",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Flexbox",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-23-2",
+          "title": "تمرين متوسط: Flexbox",
+          "description": "حل التمرين الثاني حول Flexbox في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Flexbox في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Flexbox",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Flexbox",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-23-3",
+          "title": "تمرين متقدم: Flexbox",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Flexbox.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Flexbox في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Flexbox'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Flexbox",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Flexbox؟",
+        "options": [
+          "تطبيق Flexbox في HTML & CSS",
+          "تجاهل Flexbox في HTML & CSS",
+          "إزالة Flexbox من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Flexbox هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Flexbox"
+        }
+      ]
+    },
+    {
+      "id": "html_css-24",
+      "title": "HTML & CSS: Grid - الجزء 24",
+      "description": "تعلم Grid في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Grid في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Grid. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Grid في HTML & CSS\nprint('Hello from HTML & CSS - Grid!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-24-1",
+          "title": "تمرين أساسي: Grid",
+          "description": "قم بتطبيق ما تعلمته عن Grid في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Grid في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Grid",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Grid",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-24-2",
+          "title": "تمرين متوسط: Grid",
+          "description": "حل التمرين الثاني حول Grid في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Grid في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Grid",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Grid",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-24-3",
+          "title": "تمرين متقدم: Grid",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Grid.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Grid في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Grid'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Grid",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Grid؟",
+        "options": [
+          "تطبيق Grid في HTML & CSS",
+          "تجاهل Grid في HTML & CSS",
+          "إزالة Grid من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Grid هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Grid"
+        }
+      ]
+    },
+    {
+      "id": "html_css-25",
+      "title": "HTML & CSS: الاستجابة - الجزء 25",
+      "description": "تعلم الاستجابة في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستجابة في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستجابة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستجابة في HTML & CSS\nprint('Hello from HTML & CSS - الاستجابة!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-25-1",
+          "title": "تمرين أساسي: الاستجابة",
+          "description": "قم بتطبيق ما تعلمته عن الاستجابة في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستجابة في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستجابة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستجابة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-25-2",
+          "title": "تمرين متوسط: الاستجابة",
+          "description": "حل التمرين الثاني حول الاستجابة في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستجابة في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستجابة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستجابة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-25-3",
+          "title": "تمرين متقدم: الاستجابة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستجابة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستجابة في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الاستجابة'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الاستجابة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الاستجابة؟",
+        "options": [
+          "تطبيق الاستجابة في HTML & CSS",
+          "تجاهل الاستجابة في HTML & CSS",
+          "إزالة الاستجابة من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستجابة هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستجابة"
+        }
+      ]
+    },
+    {
+      "id": "html_css-26",
+      "title": "HTML & CSS: الحركة - الجزء 26",
+      "description": "تعلم الحركة في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحركة في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحركة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحركة في HTML & CSS\nprint('Hello from HTML & CSS - الحركة!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-26-1",
+          "title": "تمرين أساسي: الحركة",
+          "description": "قم بتطبيق ما تعلمته عن الحركة في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحركة في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحركة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحركة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-26-2",
+          "title": "تمرين متوسط: الحركة",
+          "description": "حل التمرين الثاني حول الحركة في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحركة في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحركة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحركة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-26-3",
+          "title": "تمرين متقدم: الحركة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحركة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحركة في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الحركة'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الحركة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الحركة؟",
+        "options": [
+          "تطبيق الحركة في HTML & CSS",
+          "تجاهل الحركة في HTML & CSS",
+          "إزالة الحركة من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحركة هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحركة"
+        }
+      ]
+    },
+    {
+      "id": "html_css-27",
+      "title": "HTML & CSS: النماذج - الجزء 27",
+      "description": "تعلم النماذج في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النماذج في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النماذج. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النماذج في HTML & CSS\nprint('Hello from HTML & CSS - النماذج!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-27-1",
+          "title": "تمرين أساسي: النماذج",
+          "description": "قم بتطبيق ما تعلمته عن النماذج في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النماذج في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-27-2",
+          "title": "تمرين متوسط: النماذج",
+          "description": "حل التمرين الثاني حول النماذج في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النماذج في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-27-3",
+          "title": "تمرين متقدم: النماذج",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النماذج.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النماذج في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - النماذج'\nprint(my_function())",
+          "expected_output": "HTML & CSS - النماذج",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم النماذج؟",
+        "options": [
+          "تطبيق النماذج في HTML & CSS",
+          "تجاهل النماذج في HTML & CSS",
+          "إزالة النماذج من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النماذج هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النماذج"
+        }
+      ]
+    },
+    {
+      "id": "html_css-28",
+      "title": "HTML & CSS: SVG - الجزء 28",
+      "description": "تعلم SVG في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SVG في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SVG. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SVG في HTML & CSS\nprint('Hello from HTML & CSS - SVG!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-28-1",
+          "title": "تمرين أساسي: SVG",
+          "description": "قم بتطبيق ما تعلمته عن SVG في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SVG في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SVG",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SVG",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-28-2",
+          "title": "تمرين متوسط: SVG",
+          "description": "حل التمرين الثاني حول SVG في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SVG في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SVG",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SVG",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-28-3",
+          "title": "تمرين متقدم: SVG",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SVG.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SVG في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - SVG'\nprint(my_function())",
+          "expected_output": "HTML & CSS - SVG",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم SVG؟",
+        "options": [
+          "تطبيق SVG في HTML & CSS",
+          "تجاهل SVG في HTML & CSS",
+          "إزالة SVG من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SVG هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SVG"
+        }
+      ]
+    },
+    {
+      "id": "html_css-29",
+      "title": "HTML & CSS: Canvas - الجزء 29",
+      "description": "تعلم Canvas في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Canvas في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Canvas. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Canvas في HTML & CSS\nprint('Hello from HTML & CSS - Canvas!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-29-1",
+          "title": "تمرين أساسي: Canvas",
+          "description": "قم بتطبيق ما تعلمته عن Canvas في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Canvas في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Canvas",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Canvas",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-29-2",
+          "title": "تمرين متوسط: Canvas",
+          "description": "حل التمرين الثاني حول Canvas في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Canvas في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Canvas",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Canvas",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-29-3",
+          "title": "تمرين متقدم: Canvas",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Canvas.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Canvas في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Canvas'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Canvas",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Canvas؟",
+        "options": [
+          "تطبيق Canvas في HTML & CSS",
+          "تجاهل Canvas في HTML & CSS",
+          "إزالة Canvas من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Canvas هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Canvas"
+        }
+      ]
+    },
+    {
+      "id": "html_css-30",
+      "title": "HTML & CSS: الأداء - الجزء 30",
+      "description": "تعلم الأداء في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في HTML & CSS\nprint('Hello from HTML & CSS - الأداء!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-30-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-30-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-30-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الأداء'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في HTML & CSS",
+          "تجاهل الأداء في HTML & CSS",
+          "إزالة الأداء من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    },
+    {
+      "id": "html_css-31",
+      "title": "HTML & CSS: HTML - الجزء 31",
+      "description": "تعلم HTML في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTML في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTML. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTML في HTML & CSS\nprint('Hello from HTML & CSS - HTML!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-31-1",
+          "title": "تمرين أساسي: HTML",
+          "description": "قم بتطبيق ما تعلمته عن HTML في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTML في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTML",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTML",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-31-2",
+          "title": "تمرين متوسط: HTML",
+          "description": "حل التمرين الثاني حول HTML في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTML في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTML",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTML",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-31-3",
+          "title": "تمرين متقدم: HTML",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTML.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTML في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - HTML'\nprint(my_function())",
+          "expected_output": "HTML & CSS - HTML",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم HTML؟",
+        "options": [
+          "تطبيق HTML في HTML & CSS",
+          "تجاهل HTML في HTML & CSS",
+          "إزالة HTML من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTML هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTML"
+        }
+      ]
+    },
+    {
+      "id": "html_css-32",
+      "title": "HTML & CSS: CSS - الجزء 32",
+      "description": "تعلم CSS في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CSS في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CSS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CSS في HTML & CSS\nprint('Hello from HTML & CSS - CSS!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-32-1",
+          "title": "تمرين أساسي: CSS",
+          "description": "قم بتطبيق ما تعلمته عن CSS في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CSS في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CSS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CSS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-32-2",
+          "title": "تمرين متوسط: CSS",
+          "description": "حل التمرين الثاني حول CSS في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CSS في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CSS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CSS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-32-3",
+          "title": "تمرين متقدم: CSS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CSS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CSS في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - CSS'\nprint(my_function())",
+          "expected_output": "HTML & CSS - CSS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم CSS؟",
+        "options": [
+          "تطبيق CSS في HTML & CSS",
+          "تجاهل CSS في HTML & CSS",
+          "إزالة CSS من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CSS هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CSS"
+        }
+      ]
+    },
+    {
+      "id": "html_css-33",
+      "title": "HTML & CSS: Flexbox - الجزء 33",
+      "description": "تعلم Flexbox في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Flexbox في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Flexbox. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Flexbox في HTML & CSS\nprint('Hello from HTML & CSS - Flexbox!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-33-1",
+          "title": "تمرين أساسي: Flexbox",
+          "description": "قم بتطبيق ما تعلمته عن Flexbox في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Flexbox في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Flexbox",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Flexbox",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-33-2",
+          "title": "تمرين متوسط: Flexbox",
+          "description": "حل التمرين الثاني حول Flexbox في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Flexbox في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Flexbox",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Flexbox",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-33-3",
+          "title": "تمرين متقدم: Flexbox",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Flexbox.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Flexbox في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Flexbox'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Flexbox",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Flexbox؟",
+        "options": [
+          "تطبيق Flexbox في HTML & CSS",
+          "تجاهل Flexbox في HTML & CSS",
+          "إزالة Flexbox من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Flexbox هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Flexbox"
+        }
+      ]
+    },
+    {
+      "id": "html_css-34",
+      "title": "HTML & CSS: Grid - الجزء 34",
+      "description": "تعلم Grid في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Grid في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Grid. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Grid في HTML & CSS\nprint('Hello from HTML & CSS - Grid!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-34-1",
+          "title": "تمرين أساسي: Grid",
+          "description": "قم بتطبيق ما تعلمته عن Grid في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Grid في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Grid",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Grid",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-34-2",
+          "title": "تمرين متوسط: Grid",
+          "description": "حل التمرين الثاني حول Grid في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Grid في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Grid",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Grid",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-34-3",
+          "title": "تمرين متقدم: Grid",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Grid.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Grid في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Grid'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Grid",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Grid؟",
+        "options": [
+          "تطبيق Grid في HTML & CSS",
+          "تجاهل Grid في HTML & CSS",
+          "إزالة Grid من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Grid هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Grid"
+        }
+      ]
+    },
+    {
+      "id": "html_css-35",
+      "title": "HTML & CSS: الاستجابة - الجزء 35",
+      "description": "تعلم الاستجابة في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستجابة في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستجابة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستجابة في HTML & CSS\nprint('Hello from HTML & CSS - الاستجابة!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-35-1",
+          "title": "تمرين أساسي: الاستجابة",
+          "description": "قم بتطبيق ما تعلمته عن الاستجابة في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستجابة في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستجابة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستجابة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-35-2",
+          "title": "تمرين متوسط: الاستجابة",
+          "description": "حل التمرين الثاني حول الاستجابة في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستجابة في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستجابة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستجابة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-35-3",
+          "title": "تمرين متقدم: الاستجابة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستجابة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستجابة في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الاستجابة'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الاستجابة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الاستجابة؟",
+        "options": [
+          "تطبيق الاستجابة في HTML & CSS",
+          "تجاهل الاستجابة في HTML & CSS",
+          "إزالة الاستجابة من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستجابة هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستجابة"
+        }
+      ]
+    },
+    {
+      "id": "html_css-36",
+      "title": "HTML & CSS: الحركة - الجزء 36",
+      "description": "تعلم الحركة في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحركة في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحركة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحركة في HTML & CSS\nprint('Hello from HTML & CSS - الحركة!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-36-1",
+          "title": "تمرين أساسي: الحركة",
+          "description": "قم بتطبيق ما تعلمته عن الحركة في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحركة في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحركة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحركة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-36-2",
+          "title": "تمرين متوسط: الحركة",
+          "description": "حل التمرين الثاني حول الحركة في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحركة في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحركة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحركة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-36-3",
+          "title": "تمرين متقدم: الحركة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحركة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحركة في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الحركة'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الحركة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الحركة؟",
+        "options": [
+          "تطبيق الحركة في HTML & CSS",
+          "تجاهل الحركة في HTML & CSS",
+          "إزالة الحركة من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحركة هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحركة"
+        }
+      ]
+    },
+    {
+      "id": "html_css-37",
+      "title": "HTML & CSS: النماذج - الجزء 37",
+      "description": "تعلم النماذج في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النماذج في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النماذج. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النماذج في HTML & CSS\nprint('Hello from HTML & CSS - النماذج!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-37-1",
+          "title": "تمرين أساسي: النماذج",
+          "description": "قم بتطبيق ما تعلمته عن النماذج في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النماذج في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-37-2",
+          "title": "تمرين متوسط: النماذج",
+          "description": "حل التمرين الثاني حول النماذج في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النماذج في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-37-3",
+          "title": "تمرين متقدم: النماذج",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النماذج.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النماذج في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - النماذج'\nprint(my_function())",
+          "expected_output": "HTML & CSS - النماذج",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم النماذج؟",
+        "options": [
+          "تطبيق النماذج في HTML & CSS",
+          "تجاهل النماذج في HTML & CSS",
+          "إزالة النماذج من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النماذج هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النماذج"
+        }
+      ]
+    },
+    {
+      "id": "html_css-38",
+      "title": "HTML & CSS: SVG - الجزء 38",
+      "description": "تعلم SVG في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SVG في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SVG. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SVG في HTML & CSS\nprint('Hello from HTML & CSS - SVG!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-38-1",
+          "title": "تمرين أساسي: SVG",
+          "description": "قم بتطبيق ما تعلمته عن SVG في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SVG في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SVG",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SVG",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-38-2",
+          "title": "تمرين متوسط: SVG",
+          "description": "حل التمرين الثاني حول SVG في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SVG في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SVG",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SVG",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-38-3",
+          "title": "تمرين متقدم: SVG",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SVG.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SVG في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - SVG'\nprint(my_function())",
+          "expected_output": "HTML & CSS - SVG",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم SVG؟",
+        "options": [
+          "تطبيق SVG في HTML & CSS",
+          "تجاهل SVG في HTML & CSS",
+          "إزالة SVG من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SVG هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SVG"
+        }
+      ]
+    },
+    {
+      "id": "html_css-39",
+      "title": "HTML & CSS: Canvas - الجزء 39",
+      "description": "تعلم Canvas في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Canvas في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Canvas. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Canvas في HTML & CSS\nprint('Hello from HTML & CSS - Canvas!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-39-1",
+          "title": "تمرين أساسي: Canvas",
+          "description": "قم بتطبيق ما تعلمته عن Canvas في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Canvas في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Canvas",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Canvas",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-39-2",
+          "title": "تمرين متوسط: Canvas",
+          "description": "حل التمرين الثاني حول Canvas في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Canvas في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Canvas",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Canvas",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-39-3",
+          "title": "تمرين متقدم: Canvas",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Canvas.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Canvas في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Canvas'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Canvas",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Canvas؟",
+        "options": [
+          "تطبيق Canvas في HTML & CSS",
+          "تجاهل Canvas في HTML & CSS",
+          "إزالة Canvas من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Canvas هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Canvas"
+        }
+      ]
+    },
+    {
+      "id": "html_css-40",
+      "title": "HTML & CSS: الأداء - الجزء 40",
+      "description": "تعلم الأداء في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في HTML & CSS\nprint('Hello from HTML & CSS - الأداء!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-40-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-40-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-40-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الأداء'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في HTML & CSS",
+          "تجاهل الأداء في HTML & CSS",
+          "إزالة الأداء من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    },
+    {
+      "id": "html_css-41",
+      "title": "HTML & CSS: HTML - الجزء 41",
+      "description": "تعلم HTML في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTML في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTML. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTML في HTML & CSS\nprint('Hello from HTML & CSS - HTML!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-41-1",
+          "title": "تمرين أساسي: HTML",
+          "description": "قم بتطبيق ما تعلمته عن HTML في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTML في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTML",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTML",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-41-2",
+          "title": "تمرين متوسط: HTML",
+          "description": "حل التمرين الثاني حول HTML في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTML في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTML",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTML",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-41-3",
+          "title": "تمرين متقدم: HTML",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTML.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTML في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - HTML'\nprint(my_function())",
+          "expected_output": "HTML & CSS - HTML",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم HTML؟",
+        "options": [
+          "تطبيق HTML في HTML & CSS",
+          "تجاهل HTML في HTML & CSS",
+          "إزالة HTML من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTML هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTML"
+        }
+      ]
+    },
+    {
+      "id": "html_css-42",
+      "title": "HTML & CSS: CSS - الجزء 42",
+      "description": "تعلم CSS في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CSS في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CSS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CSS في HTML & CSS\nprint('Hello from HTML & CSS - CSS!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-42-1",
+          "title": "تمرين أساسي: CSS",
+          "description": "قم بتطبيق ما تعلمته عن CSS في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CSS في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CSS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CSS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-42-2",
+          "title": "تمرين متوسط: CSS",
+          "description": "حل التمرين الثاني حول CSS في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CSS في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CSS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CSS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-42-3",
+          "title": "تمرين متقدم: CSS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CSS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CSS في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - CSS'\nprint(my_function())",
+          "expected_output": "HTML & CSS - CSS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم CSS؟",
+        "options": [
+          "تطبيق CSS في HTML & CSS",
+          "تجاهل CSS في HTML & CSS",
+          "إزالة CSS من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CSS هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CSS"
+        }
+      ]
+    },
+    {
+      "id": "html_css-43",
+      "title": "HTML & CSS: Flexbox - الجزء 43",
+      "description": "تعلم Flexbox في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Flexbox في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Flexbox. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Flexbox في HTML & CSS\nprint('Hello from HTML & CSS - Flexbox!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-43-1",
+          "title": "تمرين أساسي: Flexbox",
+          "description": "قم بتطبيق ما تعلمته عن Flexbox في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Flexbox في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Flexbox",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Flexbox",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-43-2",
+          "title": "تمرين متوسط: Flexbox",
+          "description": "حل التمرين الثاني حول Flexbox في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Flexbox في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Flexbox",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Flexbox",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-43-3",
+          "title": "تمرين متقدم: Flexbox",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Flexbox.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Flexbox في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Flexbox'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Flexbox",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Flexbox؟",
+        "options": [
+          "تطبيق Flexbox في HTML & CSS",
+          "تجاهل Flexbox في HTML & CSS",
+          "إزالة Flexbox من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Flexbox هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Flexbox"
+        }
+      ]
+    },
+    {
+      "id": "html_css-44",
+      "title": "HTML & CSS: Grid - الجزء 44",
+      "description": "تعلم Grid في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Grid في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Grid. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Grid في HTML & CSS\nprint('Hello from HTML & CSS - Grid!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-44-1",
+          "title": "تمرين أساسي: Grid",
+          "description": "قم بتطبيق ما تعلمته عن Grid في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Grid في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Grid",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Grid",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-44-2",
+          "title": "تمرين متوسط: Grid",
+          "description": "حل التمرين الثاني حول Grid في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Grid في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Grid",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Grid",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-44-3",
+          "title": "تمرين متقدم: Grid",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Grid.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Grid في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Grid'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Grid",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Grid؟",
+        "options": [
+          "تطبيق Grid في HTML & CSS",
+          "تجاهل Grid في HTML & CSS",
+          "إزالة Grid من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Grid هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Grid"
+        }
+      ]
+    },
+    {
+      "id": "html_css-45",
+      "title": "HTML & CSS: الاستجابة - الجزء 45",
+      "description": "تعلم الاستجابة في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستجابة في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستجابة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستجابة في HTML & CSS\nprint('Hello from HTML & CSS - الاستجابة!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-45-1",
+          "title": "تمرين أساسي: الاستجابة",
+          "description": "قم بتطبيق ما تعلمته عن الاستجابة في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستجابة في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستجابة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستجابة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-45-2",
+          "title": "تمرين متوسط: الاستجابة",
+          "description": "حل التمرين الثاني حول الاستجابة في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستجابة في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستجابة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستجابة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-45-3",
+          "title": "تمرين متقدم: الاستجابة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستجابة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستجابة في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الاستجابة'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الاستجابة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الاستجابة؟",
+        "options": [
+          "تطبيق الاستجابة في HTML & CSS",
+          "تجاهل الاستجابة في HTML & CSS",
+          "إزالة الاستجابة من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستجابة هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستجابة"
+        }
+      ]
+    },
+    {
+      "id": "html_css-46",
+      "title": "HTML & CSS: الحركة - الجزء 46",
+      "description": "تعلم الحركة في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحركة في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحركة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحركة في HTML & CSS\nprint('Hello from HTML & CSS - الحركة!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-46-1",
+          "title": "تمرين أساسي: الحركة",
+          "description": "قم بتطبيق ما تعلمته عن الحركة في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحركة في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحركة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحركة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-46-2",
+          "title": "تمرين متوسط: الحركة",
+          "description": "حل التمرين الثاني حول الحركة في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحركة في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحركة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحركة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-46-3",
+          "title": "تمرين متقدم: الحركة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحركة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحركة في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الحركة'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الحركة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الحركة؟",
+        "options": [
+          "تطبيق الحركة في HTML & CSS",
+          "تجاهل الحركة في HTML & CSS",
+          "إزالة الحركة من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحركة هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحركة"
+        }
+      ]
+    },
+    {
+      "id": "html_css-47",
+      "title": "HTML & CSS: النماذج - الجزء 47",
+      "description": "تعلم النماذج في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النماذج في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النماذج. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النماذج في HTML & CSS\nprint('Hello from HTML & CSS - النماذج!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-47-1",
+          "title": "تمرين أساسي: النماذج",
+          "description": "قم بتطبيق ما تعلمته عن النماذج في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النماذج في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-47-2",
+          "title": "تمرين متوسط: النماذج",
+          "description": "حل التمرين الثاني حول النماذج في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النماذج في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-47-3",
+          "title": "تمرين متقدم: النماذج",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النماذج.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النماذج في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - النماذج'\nprint(my_function())",
+          "expected_output": "HTML & CSS - النماذج",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم النماذج؟",
+        "options": [
+          "تطبيق النماذج في HTML & CSS",
+          "تجاهل النماذج في HTML & CSS",
+          "إزالة النماذج من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النماذج هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النماذج"
+        }
+      ]
+    },
+    {
+      "id": "html_css-48",
+      "title": "HTML & CSS: SVG - الجزء 48",
+      "description": "تعلم SVG في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SVG في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SVG. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SVG في HTML & CSS\nprint('Hello from HTML & CSS - SVG!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-48-1",
+          "title": "تمرين أساسي: SVG",
+          "description": "قم بتطبيق ما تعلمته عن SVG في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SVG في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SVG",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SVG",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-48-2",
+          "title": "تمرين متوسط: SVG",
+          "description": "حل التمرين الثاني حول SVG في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SVG في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SVG",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SVG",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-48-3",
+          "title": "تمرين متقدم: SVG",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SVG.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SVG في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - SVG'\nprint(my_function())",
+          "expected_output": "HTML & CSS - SVG",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم SVG؟",
+        "options": [
+          "تطبيق SVG في HTML & CSS",
+          "تجاهل SVG في HTML & CSS",
+          "إزالة SVG من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SVG هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SVG"
+        }
+      ]
+    },
+    {
+      "id": "html_css-49",
+      "title": "HTML & CSS: Canvas - الجزء 49",
+      "description": "تعلم Canvas في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Canvas في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Canvas. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Canvas في HTML & CSS\nprint('Hello from HTML & CSS - Canvas!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-49-1",
+          "title": "تمرين أساسي: Canvas",
+          "description": "قم بتطبيق ما تعلمته عن Canvas في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Canvas في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Canvas",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Canvas",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-49-2",
+          "title": "تمرين متوسط: Canvas",
+          "description": "حل التمرين الثاني حول Canvas في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Canvas في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Canvas",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Canvas",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-49-3",
+          "title": "تمرين متقدم: Canvas",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Canvas.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Canvas في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Canvas'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Canvas",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Canvas؟",
+        "options": [
+          "تطبيق Canvas في HTML & CSS",
+          "تجاهل Canvas في HTML & CSS",
+          "إزالة Canvas من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Canvas هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Canvas"
+        }
+      ]
+    },
+    {
+      "id": "html_css-50",
+      "title": "HTML & CSS: الأداء - الجزء 50",
+      "description": "تعلم الأداء في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في HTML & CSS\nprint('Hello from HTML & CSS - الأداء!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-50-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-50-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-50-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الأداء'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في HTML & CSS",
+          "تجاهل الأداء في HTML & CSS",
+          "إزالة الأداء من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    },
+    {
+      "id": "html_css-51",
+      "title": "HTML & CSS: HTML - الجزء 51",
+      "description": "تعلم HTML في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTML في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTML. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTML في HTML & CSS\nprint('Hello from HTML & CSS - HTML!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-51-1",
+          "title": "تمرين أساسي: HTML",
+          "description": "قم بتطبيق ما تعلمته عن HTML في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTML في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTML",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTML",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-51-2",
+          "title": "تمرين متوسط: HTML",
+          "description": "حل التمرين الثاني حول HTML في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTML في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTML",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTML",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-51-3",
+          "title": "تمرين متقدم: HTML",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTML.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTML في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - HTML'\nprint(my_function())",
+          "expected_output": "HTML & CSS - HTML",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم HTML؟",
+        "options": [
+          "تطبيق HTML في HTML & CSS",
+          "تجاهل HTML في HTML & CSS",
+          "إزالة HTML من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTML هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTML"
+        }
+      ]
+    },
+    {
+      "id": "html_css-52",
+      "title": "HTML & CSS: CSS - الجزء 52",
+      "description": "تعلم CSS في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CSS في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CSS. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CSS في HTML & CSS\nprint('Hello from HTML & CSS - CSS!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-52-1",
+          "title": "تمرين أساسي: CSS",
+          "description": "قم بتطبيق ما تعلمته عن CSS في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CSS في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CSS",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CSS",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-52-2",
+          "title": "تمرين متوسط: CSS",
+          "description": "حل التمرين الثاني حول CSS في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CSS في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CSS",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CSS",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-52-3",
+          "title": "تمرين متقدم: CSS",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CSS.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CSS في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - CSS'\nprint(my_function())",
+          "expected_output": "HTML & CSS - CSS",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم CSS؟",
+        "options": [
+          "تطبيق CSS في HTML & CSS",
+          "تجاهل CSS في HTML & CSS",
+          "إزالة CSS من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CSS هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CSS"
+        }
+      ]
+    },
+    {
+      "id": "html_css-53",
+      "title": "HTML & CSS: Flexbox - الجزء 53",
+      "description": "تعلم Flexbox في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Flexbox في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Flexbox. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Flexbox في HTML & CSS\nprint('Hello from HTML & CSS - Flexbox!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-53-1",
+          "title": "تمرين أساسي: Flexbox",
+          "description": "قم بتطبيق ما تعلمته عن Flexbox في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Flexbox في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Flexbox",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Flexbox",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-53-2",
+          "title": "تمرين متوسط: Flexbox",
+          "description": "حل التمرين الثاني حول Flexbox في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Flexbox في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Flexbox",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Flexbox",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-53-3",
+          "title": "تمرين متقدم: Flexbox",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Flexbox.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Flexbox في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Flexbox'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Flexbox",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Flexbox؟",
+        "options": [
+          "تطبيق Flexbox في HTML & CSS",
+          "تجاهل Flexbox في HTML & CSS",
+          "إزالة Flexbox من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Flexbox هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Flexbox"
+        }
+      ]
+    },
+    {
+      "id": "html_css-54",
+      "title": "HTML & CSS: Grid - الجزء 54",
+      "description": "تعلم Grid في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Grid في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Grid. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Grid في HTML & CSS\nprint('Hello from HTML & CSS - Grid!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-54-1",
+          "title": "تمرين أساسي: Grid",
+          "description": "قم بتطبيق ما تعلمته عن Grid في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Grid في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Grid",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Grid",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-54-2",
+          "title": "تمرين متوسط: Grid",
+          "description": "حل التمرين الثاني حول Grid في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Grid في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Grid",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Grid",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-54-3",
+          "title": "تمرين متقدم: Grid",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Grid.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Grid في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Grid'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Grid",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Grid؟",
+        "options": [
+          "تطبيق Grid في HTML & CSS",
+          "تجاهل Grid في HTML & CSS",
+          "إزالة Grid من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Grid هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Grid"
+        }
+      ]
+    },
+    {
+      "id": "html_css-55",
+      "title": "HTML & CSS: الاستجابة - الجزء 55",
+      "description": "تعلم الاستجابة في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستجابة في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستجابة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستجابة في HTML & CSS\nprint('Hello from HTML & CSS - الاستجابة!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-55-1",
+          "title": "تمرين أساسي: الاستجابة",
+          "description": "قم بتطبيق ما تعلمته عن الاستجابة في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستجابة في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستجابة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستجابة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-55-2",
+          "title": "تمرين متوسط: الاستجابة",
+          "description": "حل التمرين الثاني حول الاستجابة في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستجابة في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستجابة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستجابة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-55-3",
+          "title": "تمرين متقدم: الاستجابة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستجابة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستجابة في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الاستجابة'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الاستجابة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الاستجابة؟",
+        "options": [
+          "تطبيق الاستجابة في HTML & CSS",
+          "تجاهل الاستجابة في HTML & CSS",
+          "إزالة الاستجابة من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستجابة هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستجابة"
+        }
+      ]
+    },
+    {
+      "id": "html_css-56",
+      "title": "HTML & CSS: الحركة - الجزء 56",
+      "description": "تعلم الحركة في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحركة في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحركة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحركة في HTML & CSS\nprint('Hello from HTML & CSS - الحركة!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-56-1",
+          "title": "تمرين أساسي: الحركة",
+          "description": "قم بتطبيق ما تعلمته عن الحركة في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحركة في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحركة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحركة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-56-2",
+          "title": "تمرين متوسط: الحركة",
+          "description": "حل التمرين الثاني حول الحركة في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحركة في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحركة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحركة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-56-3",
+          "title": "تمرين متقدم: الحركة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحركة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحركة في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الحركة'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الحركة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الحركة؟",
+        "options": [
+          "تطبيق الحركة في HTML & CSS",
+          "تجاهل الحركة في HTML & CSS",
+          "إزالة الحركة من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحركة هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحركة"
+        }
+      ]
+    },
+    {
+      "id": "html_css-57",
+      "title": "HTML & CSS: النماذج - الجزء 57",
+      "description": "تعلم النماذج في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النماذج في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النماذج. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النماذج في HTML & CSS\nprint('Hello from HTML & CSS - النماذج!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-57-1",
+          "title": "تمرين أساسي: النماذج",
+          "description": "قم بتطبيق ما تعلمته عن النماذج في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النماذج في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-57-2",
+          "title": "تمرين متوسط: النماذج",
+          "description": "حل التمرين الثاني حول النماذج في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النماذج في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-57-3",
+          "title": "تمرين متقدم: النماذج",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النماذج.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النماذج في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - النماذج'\nprint(my_function())",
+          "expected_output": "HTML & CSS - النماذج",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم النماذج؟",
+        "options": [
+          "تطبيق النماذج في HTML & CSS",
+          "تجاهل النماذج في HTML & CSS",
+          "إزالة النماذج من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النماذج هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النماذج"
+        }
+      ]
+    },
+    {
+      "id": "html_css-58",
+      "title": "HTML & CSS: SVG - الجزء 58",
+      "description": "تعلم SVG في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SVG في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SVG. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SVG في HTML & CSS\nprint('Hello from HTML & CSS - SVG!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-58-1",
+          "title": "تمرين أساسي: SVG",
+          "description": "قم بتطبيق ما تعلمته عن SVG في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SVG في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SVG",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SVG",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-58-2",
+          "title": "تمرين متوسط: SVG",
+          "description": "حل التمرين الثاني حول SVG في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SVG في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SVG",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SVG",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-58-3",
+          "title": "تمرين متقدم: SVG",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SVG.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SVG في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - SVG'\nprint(my_function())",
+          "expected_output": "HTML & CSS - SVG",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم SVG؟",
+        "options": [
+          "تطبيق SVG في HTML & CSS",
+          "تجاهل SVG في HTML & CSS",
+          "إزالة SVG من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SVG هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SVG"
+        }
+      ]
+    },
+    {
+      "id": "html_css-59",
+      "title": "HTML & CSS: Canvas - الجزء 59",
+      "description": "تعلم Canvas في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Canvas في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Canvas. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Canvas في HTML & CSS\nprint('Hello from HTML & CSS - Canvas!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-59-1",
+          "title": "تمرين أساسي: Canvas",
+          "description": "قم بتطبيق ما تعلمته عن Canvas في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Canvas في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Canvas",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Canvas",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-59-2",
+          "title": "تمرين متوسط: Canvas",
+          "description": "حل التمرين الثاني حول Canvas في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Canvas في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Canvas",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Canvas",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-59-3",
+          "title": "تمرين متقدم: Canvas",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Canvas.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Canvas في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - Canvas'\nprint(my_function())",
+          "expected_output": "HTML & CSS - Canvas",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم Canvas؟",
+        "options": [
+          "تطبيق Canvas في HTML & CSS",
+          "تجاهل Canvas في HTML & CSS",
+          "إزالة Canvas من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Canvas هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Canvas"
+        }
+      ]
+    },
+    {
+      "id": "html_css-60",
+      "title": "HTML & CSS: الأداء - الجزء 60",
+      "description": "تعلم الأداء في HTML & CSS بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في HTML & CSS. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في HTML & CSS\nprint('Hello from HTML & CSS - الأداء!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-html_css-60-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في HTML & CSS. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في HTML & CSS. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-html_css-60-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في HTML & CSS. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في HTML & CSS. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود HTML & CSS هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-html_css-60-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في HTML & CSS.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'HTML & CSS - الأداء'\nprint(my_function())",
+          "expected_output": "HTML & CSS - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في HTML & CSS، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في HTML & CSS",
+          "تجاهل الأداء في HTML & CSS",
+          "إزالة الأداء من HTML & CSS",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في HTML & CSS وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    }
+  ]
+}

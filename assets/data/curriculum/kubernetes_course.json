@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "kubernetes-1",
+      "title": "Kubernetes: القرون - الجزء 1",
+      "description": "تعلم القرون في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس القرون في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن القرون. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ القرون في Kubernetes\nprint('Hello from Kubernetes - القرون!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-1-1",
+          "title": "تمرين أساسي: القرون",
+          "description": "قم بتطبيق ما تعلمته عن القرون في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن القرون في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن القرون",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن القرون",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-1-2",
+          "title": "تمرين متوسط: القرون",
+          "description": "حل التمرين الثاني حول القرون في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول القرون في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القرون",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القرون",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-1-3",
+          "title": "تمرين متقدم: القرون",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ القرون.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم القرون في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - القرون'\nprint(my_function())",
+          "expected_output": "Kubernetes - القرون",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم القرون؟",
+        "options": [
+          "تطبيق القرون في Kubernetes",
+          "تجاهل القرون في Kubernetes",
+          "إزالة القرون من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم القرون هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن القرون"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-2",
+      "title": "Kubernetes: الخدمات - الجزء 2",
+      "description": "تعلم الخدمات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخدمات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخدمات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخدمات في Kubernetes\nprint('Hello from Kubernetes - الخدمات!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-2-1",
+          "title": "تمرين أساسي: الخدمات",
+          "description": "قم بتطبيق ما تعلمته عن الخدمات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخدمات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-2-2",
+          "title": "تمرين متوسط: الخدمات",
+          "description": "حل التمرين الثاني حول الخدمات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخدمات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-2-3",
+          "title": "تمرين متقدم: الخدمات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخدمات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخدمات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الخدمات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الخدمات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الخدمات؟",
+        "options": [
+          "تطبيق الخدمات في Kubernetes",
+          "تجاهل الخدمات في Kubernetes",
+          "إزالة الخدمات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخدمات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخدمات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-3",
+      "title": "Kubernetes: النشر - الجزء 3",
+      "description": "تعلم النشر في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النشر في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النشر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النشر في Kubernetes\nprint('Hello from Kubernetes - النشر!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-3-1",
+          "title": "تمرين أساسي: النشر",
+          "description": "قم بتطبيق ما تعلمته عن النشر في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النشر في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-3-2",
+          "title": "تمرين متوسط: النشر",
+          "description": "حل التمرين الثاني حول النشر في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النشر في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-3-3",
+          "title": "تمرين متقدم: النشر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النشر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النشر في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - النشر'\nprint(my_function())",
+          "expected_output": "Kubernetes - النشر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم النشر؟",
+        "options": [
+          "تطبيق النشر في Kubernetes",
+          "تجاهل النشر في Kubernetes",
+          "إزالة النشر من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النشر هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النشر"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-4",
+      "title": "Kubernetes: الإعدادات - الجزء 4",
+      "description": "تعلم الإعدادات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإعدادات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإعدادات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإعدادات في Kubernetes\nprint('Hello from Kubernetes - الإعدادات!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-4-1",
+          "title": "تمرين أساسي: الإعدادات",
+          "description": "قم بتطبيق ما تعلمته عن الإعدادات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإعدادات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإعدادات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإعدادات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-4-2",
+          "title": "تمرين متوسط: الإعدادات",
+          "description": "حل التمرين الثاني حول الإعدادات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإعدادات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإعدادات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإعدادات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-4-3",
+          "title": "تمرين متقدم: الإعدادات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإعدادات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإعدادات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الإعدادات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الإعدادات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الإعدادات؟",
+        "options": [
+          "تطبيق الإعدادات في Kubernetes",
+          "تجاهل الإعدادات في Kubernetes",
+          "إزالة الإعدادات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإعدادات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإعدادات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-5",
+      "title": "Kubernetes: الأحجام - الجزء 5",
+      "description": "تعلم الأحجام في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأحجام في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأحجام. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأحجام في Kubernetes\nprint('Hello from Kubernetes - الأحجام!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-5-1",
+          "title": "تمرين أساسي: الأحجام",
+          "description": "قم بتطبيق ما تعلمته عن الأحجام في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأحجام في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأحجام",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأحجام",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-5-2",
+          "title": "تمرين متوسط: الأحجام",
+          "description": "حل التمرين الثاني حول الأحجام في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأحجام في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحجام",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحجام",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-5-3",
+          "title": "تمرين متقدم: الأحجام",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأحجام.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأحجام في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الأحجام'\nprint(my_function())",
+          "expected_output": "Kubernetes - الأحجام",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الأحجام؟",
+        "options": [
+          "تطبيق الأحجام في Kubernetes",
+          "تجاهل الأحجام في Kubernetes",
+          "إزالة الأحجام من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأحجام هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأحجام"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-6",
+      "title": "Kubernetes: الشبكات - الجزء 6",
+      "description": "تعلم الشبكات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الشبكات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الشبكات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الشبكات في Kubernetes\nprint('Hello from Kubernetes - الشبكات!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-6-1",
+          "title": "تمرين أساسي: الشبكات",
+          "description": "قم بتطبيق ما تعلمته عن الشبكات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الشبكات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-6-2",
+          "title": "تمرين متوسط: الشبكات",
+          "description": "حل التمرين الثاني حول الشبكات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الشبكات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-6-3",
+          "title": "تمرين متقدم: الشبكات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الشبكات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الشبكات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الشبكات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الشبكات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الشبكات؟",
+        "options": [
+          "تطبيق الشبكات في Kubernetes",
+          "تجاهل الشبكات في Kubernetes",
+          "إزالة الشبكات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الشبكات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الشبكات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-7",
+      "title": "Kubernetes: الأمان - الجزء 7",
+      "description": "تعلم الأمان في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في Kubernetes\nprint('Hello from Kubernetes - الأمان!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-7-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-7-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-7-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الأمان'\nprint(my_function())",
+          "expected_output": "Kubernetes - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في Kubernetes",
+          "تجاهل الأمان في Kubernetes",
+          "إزالة الأمان من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-8",
+      "title": "Kubernetes: المراقبة - الجزء 8",
+      "description": "تعلم المراقبة في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في Kubernetes\nprint('Hello from Kubernetes - المراقبة!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-8-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-8-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-8-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - المراقبة'\nprint(my_function())",
+          "expected_output": "Kubernetes - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في Kubernetes",
+          "تجاهل المراقبة في Kubernetes",
+          "إزالة المراقبة من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-9",
+      "title": "Kubernetes: التوسع - الجزء 9",
+      "description": "تعلم التوسع في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوسع في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوسع. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوسع في Kubernetes\nprint('Hello from Kubernetes - التوسع!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-9-1",
+          "title": "تمرين أساسي: التوسع",
+          "description": "قم بتطبيق ما تعلمته عن التوسع في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوسع في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوسع",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوسع",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-9-2",
+          "title": "تمرين متوسط: التوسع",
+          "description": "حل التمرين الثاني حول التوسع في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوسع في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوسع",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوسع",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-9-3",
+          "title": "تمرين متقدم: التوسع",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوسع.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوسع في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - التوسع'\nprint(my_function())",
+          "expected_output": "Kubernetes - التوسع",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم التوسع؟",
+        "options": [
+          "تطبيق التوسع في Kubernetes",
+          "تجاهل التوسع في Kubernetes",
+          "إزالة التوسع من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوسع هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوسع"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-10",
+      "title": "Kubernetes: Helm - الجزء 10",
+      "description": "تعلم Helm في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Helm في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Helm. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Helm في Kubernetes\nprint('Hello from Kubernetes - Helm!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-10-1",
+          "title": "تمرين أساسي: Helm",
+          "description": "قم بتطبيق ما تعلمته عن Helm في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Helm في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Helm",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Helm",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-10-2",
+          "title": "تمرين متوسط: Helm",
+          "description": "حل التمرين الثاني حول Helm في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Helm في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Helm",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Helm",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-10-3",
+          "title": "تمرين متقدم: Helm",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Helm.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Helm في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - Helm'\nprint(my_function())",
+          "expected_output": "Kubernetes - Helm",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم Helm؟",
+        "options": [
+          "تطبيق Helm في Kubernetes",
+          "تجاهل Helm في Kubernetes",
+          "إزالة Helm من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Helm هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Helm"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-11",
+      "title": "Kubernetes: القرون - الجزء 11",
+      "description": "تعلم القرون في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس القرون في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن القرون. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ القرون في Kubernetes\nprint('Hello from Kubernetes - القرون!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-11-1",
+          "title": "تمرين أساسي: القرون",
+          "description": "قم بتطبيق ما تعلمته عن القرون في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن القرون في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن القرون",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن القرون",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-11-2",
+          "title": "تمرين متوسط: القرون",
+          "description": "حل التمرين الثاني حول القرون في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول القرون في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القرون",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القرون",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-11-3",
+          "title": "تمرين متقدم: القرون",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ القرون.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم القرون في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - القرون'\nprint(my_function())",
+          "expected_output": "Kubernetes - القرون",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم القرون؟",
+        "options": [
+          "تطبيق القرون في Kubernetes",
+          "تجاهل القرون في Kubernetes",
+          "إزالة القرون من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم القرون هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن القرون"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-12",
+      "title": "Kubernetes: الخدمات - الجزء 12",
+      "description": "تعلم الخدمات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخدمات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخدمات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخدمات في Kubernetes\nprint('Hello from Kubernetes - الخدمات!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-12-1",
+          "title": "تمرين أساسي: الخدمات",
+          "description": "قم بتطبيق ما تعلمته عن الخدمات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخدمات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-12-2",
+          "title": "تمرين متوسط: الخدمات",
+          "description": "حل التمرين الثاني حول الخدمات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخدمات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-12-3",
+          "title": "تمرين متقدم: الخدمات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخدمات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخدمات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الخدمات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الخدمات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الخدمات؟",
+        "options": [
+          "تطبيق الخدمات في Kubernetes",
+          "تجاهل الخدمات في Kubernetes",
+          "إزالة الخدمات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخدمات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخدمات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-13",
+      "title": "Kubernetes: النشر - الجزء 13",
+      "description": "تعلم النشر في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النشر في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النشر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النشر في Kubernetes\nprint('Hello from Kubernetes - النشر!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-13-1",
+          "title": "تمرين أساسي: النشر",
+          "description": "قم بتطبيق ما تعلمته عن النشر في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النشر في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-13-2",
+          "title": "تمرين متوسط: النشر",
+          "description": "حل التمرين الثاني حول النشر في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النشر في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-13-3",
+          "title": "تمرين متقدم: النشر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النشر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النشر في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - النشر'\nprint(my_function())",
+          "expected_output": "Kubernetes - النشر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم النشر؟",
+        "options": [
+          "تطبيق النشر في Kubernetes",
+          "تجاهل النشر في Kubernetes",
+          "إزالة النشر من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النشر هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النشر"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-14",
+      "title": "Kubernetes: الإعدادات - الجزء 14",
+      "description": "تعلم الإعدادات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإعدادات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإعدادات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإعدادات في Kubernetes\nprint('Hello from Kubernetes - الإعدادات!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-14-1",
+          "title": "تمرين أساسي: الإعدادات",
+          "description": "قم بتطبيق ما تعلمته عن الإعدادات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإعدادات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإعدادات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإعدادات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-14-2",
+          "title": "تمرين متوسط: الإعدادات",
+          "description": "حل التمرين الثاني حول الإعدادات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإعدادات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإعدادات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإعدادات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-14-3",
+          "title": "تمرين متقدم: الإعدادات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإعدادات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإعدادات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الإعدادات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الإعدادات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الإعدادات؟",
+        "options": [
+          "تطبيق الإعدادات في Kubernetes",
+          "تجاهل الإعدادات في Kubernetes",
+          "إزالة الإعدادات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإعدادات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإعدادات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-15",
+      "title": "Kubernetes: الأحجام - الجزء 15",
+      "description": "تعلم الأحجام في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأحجام في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأحجام. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأحجام في Kubernetes\nprint('Hello from Kubernetes - الأحجام!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-15-1",
+          "title": "تمرين أساسي: الأحجام",
+          "description": "قم بتطبيق ما تعلمته عن الأحجام في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأحجام في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأحجام",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأحجام",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-15-2",
+          "title": "تمرين متوسط: الأحجام",
+          "description": "حل التمرين الثاني حول الأحجام في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأحجام في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحجام",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحجام",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-15-3",
+          "title": "تمرين متقدم: الأحجام",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأحجام.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأحجام في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الأحجام'\nprint(my_function())",
+          "expected_output": "Kubernetes - الأحجام",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الأحجام؟",
+        "options": [
+          "تطبيق الأحجام في Kubernetes",
+          "تجاهل الأحجام في Kubernetes",
+          "إزالة الأحجام من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأحجام هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأحجام"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-16",
+      "title": "Kubernetes: الشبكات - الجزء 16",
+      "description": "تعلم الشبكات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الشبكات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الشبكات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الشبكات في Kubernetes\nprint('Hello from Kubernetes - الشبكات!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-16-1",
+          "title": "تمرين أساسي: الشبكات",
+          "description": "قم بتطبيق ما تعلمته عن الشبكات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الشبكات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-16-2",
+          "title": "تمرين متوسط: الشبكات",
+          "description": "حل التمرين الثاني حول الشبكات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الشبكات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-16-3",
+          "title": "تمرين متقدم: الشبكات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الشبكات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الشبكات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الشبكات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الشبكات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الشبكات؟",
+        "options": [
+          "تطبيق الشبكات في Kubernetes",
+          "تجاهل الشبكات في Kubernetes",
+          "إزالة الشبكات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الشبكات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الشبكات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-17",
+      "title": "Kubernetes: الأمان - الجزء 17",
+      "description": "تعلم الأمان في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في Kubernetes\nprint('Hello from Kubernetes - الأمان!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-17-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-17-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-17-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الأمان'\nprint(my_function())",
+          "expected_output": "Kubernetes - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في Kubernetes",
+          "تجاهل الأمان في Kubernetes",
+          "إزالة الأمان من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-18",
+      "title": "Kubernetes: المراقبة - الجزء 18",
+      "description": "تعلم المراقبة في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في Kubernetes\nprint('Hello from Kubernetes - المراقبة!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-18-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-18-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-18-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - المراقبة'\nprint(my_function())",
+          "expected_output": "Kubernetes - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في Kubernetes",
+          "تجاهل المراقبة في Kubernetes",
+          "إزالة المراقبة من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-19",
+      "title": "Kubernetes: التوسع - الجزء 19",
+      "description": "تعلم التوسع في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوسع في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوسع. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوسع في Kubernetes\nprint('Hello from Kubernetes - التوسع!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-19-1",
+          "title": "تمرين أساسي: التوسع",
+          "description": "قم بتطبيق ما تعلمته عن التوسع في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوسع في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوسع",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوسع",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-19-2",
+          "title": "تمرين متوسط: التوسع",
+          "description": "حل التمرين الثاني حول التوسع في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوسع في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوسع",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوسع",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-19-3",
+          "title": "تمرين متقدم: التوسع",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوسع.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوسع في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - التوسع'\nprint(my_function())",
+          "expected_output": "Kubernetes - التوسع",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم التوسع؟",
+        "options": [
+          "تطبيق التوسع في Kubernetes",
+          "تجاهل التوسع في Kubernetes",
+          "إزالة التوسع من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوسع هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوسع"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-20",
+      "title": "Kubernetes: Helm - الجزء 20",
+      "description": "تعلم Helm في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Helm في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Helm. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Helm في Kubernetes\nprint('Hello from Kubernetes - Helm!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-20-1",
+          "title": "تمرين أساسي: Helm",
+          "description": "قم بتطبيق ما تعلمته عن Helm في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Helm في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Helm",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Helm",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-20-2",
+          "title": "تمرين متوسط: Helm",
+          "description": "حل التمرين الثاني حول Helm في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Helm في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Helm",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Helm",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-20-3",
+          "title": "تمرين متقدم: Helm",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Helm.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Helm في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - Helm'\nprint(my_function())",
+          "expected_output": "Kubernetes - Helm",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم Helm؟",
+        "options": [
+          "تطبيق Helm في Kubernetes",
+          "تجاهل Helm في Kubernetes",
+          "إزالة Helm من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Helm هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Helm"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-21",
+      "title": "Kubernetes: القرون - الجزء 21",
+      "description": "تعلم القرون في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس القرون في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن القرون. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ القرون في Kubernetes\nprint('Hello from Kubernetes - القرون!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-21-1",
+          "title": "تمرين أساسي: القرون",
+          "description": "قم بتطبيق ما تعلمته عن القرون في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن القرون في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن القرون",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن القرون",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-21-2",
+          "title": "تمرين متوسط: القرون",
+          "description": "حل التمرين الثاني حول القرون في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول القرون في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القرون",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القرون",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-21-3",
+          "title": "تمرين متقدم: القرون",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ القرون.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم القرون في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - القرون'\nprint(my_function())",
+          "expected_output": "Kubernetes - القرون",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم القرون؟",
+        "options": [
+          "تطبيق القرون في Kubernetes",
+          "تجاهل القرون في Kubernetes",
+          "إزالة القرون من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم القرون هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن القرون"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-22",
+      "title": "Kubernetes: الخدمات - الجزء 22",
+      "description": "تعلم الخدمات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخدمات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخدمات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخدمات في Kubernetes\nprint('Hello from Kubernetes - الخدمات!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-22-1",
+          "title": "تمرين أساسي: الخدمات",
+          "description": "قم بتطبيق ما تعلمته عن الخدمات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخدمات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-22-2",
+          "title": "تمرين متوسط: الخدمات",
+          "description": "حل التمرين الثاني حول الخدمات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخدمات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-22-3",
+          "title": "تمرين متقدم: الخدمات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخدمات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخدمات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الخدمات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الخدمات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الخدمات؟",
+        "options": [
+          "تطبيق الخدمات في Kubernetes",
+          "تجاهل الخدمات في Kubernetes",
+          "إزالة الخدمات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخدمات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخدمات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-23",
+      "title": "Kubernetes: النشر - الجزء 23",
+      "description": "تعلم النشر في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النشر في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النشر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النشر في Kubernetes\nprint('Hello from Kubernetes - النشر!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-23-1",
+          "title": "تمرين أساسي: النشر",
+          "description": "قم بتطبيق ما تعلمته عن النشر في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النشر في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-23-2",
+          "title": "تمرين متوسط: النشر",
+          "description": "حل التمرين الثاني حول النشر في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النشر في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-23-3",
+          "title": "تمرين متقدم: النشر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النشر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النشر في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - النشر'\nprint(my_function())",
+          "expected_output": "Kubernetes - النشر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم النشر؟",
+        "options": [
+          "تطبيق النشر في Kubernetes",
+          "تجاهل النشر في Kubernetes",
+          "إزالة النشر من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النشر هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النشر"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-24",
+      "title": "Kubernetes: الإعدادات - الجزء 24",
+      "description": "تعلم الإعدادات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإعدادات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإعدادات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإعدادات في Kubernetes\nprint('Hello from Kubernetes - الإعدادات!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-24-1",
+          "title": "تمرين أساسي: الإعدادات",
+          "description": "قم بتطبيق ما تعلمته عن الإعدادات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإعدادات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإعدادات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإعدادات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-24-2",
+          "title": "تمرين متوسط: الإعدادات",
+          "description": "حل التمرين الثاني حول الإعدادات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإعدادات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإعدادات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإعدادات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-24-3",
+          "title": "تمرين متقدم: الإعدادات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإعدادات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإعدادات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الإعدادات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الإعدادات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الإعدادات؟",
+        "options": [
+          "تطبيق الإعدادات في Kubernetes",
+          "تجاهل الإعدادات في Kubernetes",
+          "إزالة الإعدادات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإعدادات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإعدادات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-25",
+      "title": "Kubernetes: الأحجام - الجزء 25",
+      "description": "تعلم الأحجام في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأحجام في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأحجام. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأحجام في Kubernetes\nprint('Hello from Kubernetes - الأحجام!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-25-1",
+          "title": "تمرين أساسي: الأحجام",
+          "description": "قم بتطبيق ما تعلمته عن الأحجام في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأحجام في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأحجام",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأحجام",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-25-2",
+          "title": "تمرين متوسط: الأحجام",
+          "description": "حل التمرين الثاني حول الأحجام في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأحجام في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحجام",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحجام",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-25-3",
+          "title": "تمرين متقدم: الأحجام",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأحجام.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأحجام في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الأحجام'\nprint(my_function())",
+          "expected_output": "Kubernetes - الأحجام",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الأحجام؟",
+        "options": [
+          "تطبيق الأحجام في Kubernetes",
+          "تجاهل الأحجام في Kubernetes",
+          "إزالة الأحجام من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأحجام هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأحجام"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-26",
+      "title": "Kubernetes: الشبكات - الجزء 26",
+      "description": "تعلم الشبكات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الشبكات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الشبكات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الشبكات في Kubernetes\nprint('Hello from Kubernetes - الشبكات!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-26-1",
+          "title": "تمرين أساسي: الشبكات",
+          "description": "قم بتطبيق ما تعلمته عن الشبكات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الشبكات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-26-2",
+          "title": "تمرين متوسط: الشبكات",
+          "description": "حل التمرين الثاني حول الشبكات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الشبكات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-26-3",
+          "title": "تمرين متقدم: الشبكات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الشبكات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الشبكات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الشبكات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الشبكات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الشبكات؟",
+        "options": [
+          "تطبيق الشبكات في Kubernetes",
+          "تجاهل الشبكات في Kubernetes",
+          "إزالة الشبكات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الشبكات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الشبكات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-27",
+      "title": "Kubernetes: الأمان - الجزء 27",
+      "description": "تعلم الأمان في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في Kubernetes\nprint('Hello from Kubernetes - الأمان!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-27-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-27-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-27-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الأمان'\nprint(my_function())",
+          "expected_output": "Kubernetes - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في Kubernetes",
+          "تجاهل الأمان في Kubernetes",
+          "إزالة الأمان من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-28",
+      "title": "Kubernetes: المراقبة - الجزء 28",
+      "description": "تعلم المراقبة في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في Kubernetes\nprint('Hello from Kubernetes - المراقبة!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-28-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-28-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-28-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - المراقبة'\nprint(my_function())",
+          "expected_output": "Kubernetes - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في Kubernetes",
+          "تجاهل المراقبة في Kubernetes",
+          "إزالة المراقبة من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-29",
+      "title": "Kubernetes: التوسع - الجزء 29",
+      "description": "تعلم التوسع في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوسع في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوسع. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوسع في Kubernetes\nprint('Hello from Kubernetes - التوسع!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-29-1",
+          "title": "تمرين أساسي: التوسع",
+          "description": "قم بتطبيق ما تعلمته عن التوسع في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوسع في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوسع",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوسع",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-29-2",
+          "title": "تمرين متوسط: التوسع",
+          "description": "حل التمرين الثاني حول التوسع في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوسع في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوسع",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوسع",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-29-3",
+          "title": "تمرين متقدم: التوسع",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوسع.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوسع في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - التوسع'\nprint(my_function())",
+          "expected_output": "Kubernetes - التوسع",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم التوسع؟",
+        "options": [
+          "تطبيق التوسع في Kubernetes",
+          "تجاهل التوسع في Kubernetes",
+          "إزالة التوسع من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوسع هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوسع"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-30",
+      "title": "Kubernetes: Helm - الجزء 30",
+      "description": "تعلم Helm في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Helm في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Helm. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Helm في Kubernetes\nprint('Hello from Kubernetes - Helm!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-30-1",
+          "title": "تمرين أساسي: Helm",
+          "description": "قم بتطبيق ما تعلمته عن Helm في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Helm في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Helm",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Helm",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-30-2",
+          "title": "تمرين متوسط: Helm",
+          "description": "حل التمرين الثاني حول Helm في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Helm في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Helm",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Helm",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-30-3",
+          "title": "تمرين متقدم: Helm",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Helm.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Helm في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - Helm'\nprint(my_function())",
+          "expected_output": "Kubernetes - Helm",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم Helm؟",
+        "options": [
+          "تطبيق Helm في Kubernetes",
+          "تجاهل Helm في Kubernetes",
+          "إزالة Helm من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Helm هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Helm"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-31",
+      "title": "Kubernetes: القرون - الجزء 31",
+      "description": "تعلم القرون في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس القرون في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن القرون. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ القرون في Kubernetes\nprint('Hello from Kubernetes - القرون!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-31-1",
+          "title": "تمرين أساسي: القرون",
+          "description": "قم بتطبيق ما تعلمته عن القرون في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن القرون في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن القرون",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن القرون",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-31-2",
+          "title": "تمرين متوسط: القرون",
+          "description": "حل التمرين الثاني حول القرون في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول القرون في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القرون",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القرون",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-31-3",
+          "title": "تمرين متقدم: القرون",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ القرون.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم القرون في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - القرون'\nprint(my_function())",
+          "expected_output": "Kubernetes - القرون",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم القرون؟",
+        "options": [
+          "تطبيق القرون في Kubernetes",
+          "تجاهل القرون في Kubernetes",
+          "إزالة القرون من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم القرون هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن القرون"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-32",
+      "title": "Kubernetes: الخدمات - الجزء 32",
+      "description": "تعلم الخدمات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخدمات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخدمات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخدمات في Kubernetes\nprint('Hello from Kubernetes - الخدمات!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-32-1",
+          "title": "تمرين أساسي: الخدمات",
+          "description": "قم بتطبيق ما تعلمته عن الخدمات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخدمات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-32-2",
+          "title": "تمرين متوسط: الخدمات",
+          "description": "حل التمرين الثاني حول الخدمات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخدمات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-32-3",
+          "title": "تمرين متقدم: الخدمات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخدمات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخدمات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الخدمات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الخدمات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الخدمات؟",
+        "options": [
+          "تطبيق الخدمات في Kubernetes",
+          "تجاهل الخدمات في Kubernetes",
+          "إزالة الخدمات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخدمات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخدمات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-33",
+      "title": "Kubernetes: النشر - الجزء 33",
+      "description": "تعلم النشر في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النشر في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النشر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النشر في Kubernetes\nprint('Hello from Kubernetes - النشر!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-33-1",
+          "title": "تمرين أساسي: النشر",
+          "description": "قم بتطبيق ما تعلمته عن النشر في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النشر في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-33-2",
+          "title": "تمرين متوسط: النشر",
+          "description": "حل التمرين الثاني حول النشر في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النشر في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-33-3",
+          "title": "تمرين متقدم: النشر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النشر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النشر في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - النشر'\nprint(my_function())",
+          "expected_output": "Kubernetes - النشر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم النشر؟",
+        "options": [
+          "تطبيق النشر في Kubernetes",
+          "تجاهل النشر في Kubernetes",
+          "إزالة النشر من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النشر هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النشر"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-34",
+      "title": "Kubernetes: الإعدادات - الجزء 34",
+      "description": "تعلم الإعدادات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإعدادات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإعدادات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإعدادات في Kubernetes\nprint('Hello from Kubernetes - الإعدادات!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-34-1",
+          "title": "تمرين أساسي: الإعدادات",
+          "description": "قم بتطبيق ما تعلمته عن الإعدادات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإعدادات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإعدادات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإعدادات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-34-2",
+          "title": "تمرين متوسط: الإعدادات",
+          "description": "حل التمرين الثاني حول الإعدادات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإعدادات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإعدادات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإعدادات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-34-3",
+          "title": "تمرين متقدم: الإعدادات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإعدادات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإعدادات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الإعدادات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الإعدادات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الإعدادات؟",
+        "options": [
+          "تطبيق الإعدادات في Kubernetes",
+          "تجاهل الإعدادات في Kubernetes",
+          "إزالة الإعدادات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإعدادات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإعدادات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-35",
+      "title": "Kubernetes: الأحجام - الجزء 35",
+      "description": "تعلم الأحجام في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأحجام في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأحجام. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأحجام في Kubernetes\nprint('Hello from Kubernetes - الأحجام!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-35-1",
+          "title": "تمرين أساسي: الأحجام",
+          "description": "قم بتطبيق ما تعلمته عن الأحجام في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأحجام في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأحجام",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأحجام",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-35-2",
+          "title": "تمرين متوسط: الأحجام",
+          "description": "حل التمرين الثاني حول الأحجام في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأحجام في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحجام",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحجام",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-35-3",
+          "title": "تمرين متقدم: الأحجام",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأحجام.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأحجام في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الأحجام'\nprint(my_function())",
+          "expected_output": "Kubernetes - الأحجام",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الأحجام؟",
+        "options": [
+          "تطبيق الأحجام في Kubernetes",
+          "تجاهل الأحجام في Kubernetes",
+          "إزالة الأحجام من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأحجام هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأحجام"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-36",
+      "title": "Kubernetes: الشبكات - الجزء 36",
+      "description": "تعلم الشبكات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الشبكات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الشبكات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الشبكات في Kubernetes\nprint('Hello from Kubernetes - الشبكات!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-36-1",
+          "title": "تمرين أساسي: الشبكات",
+          "description": "قم بتطبيق ما تعلمته عن الشبكات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الشبكات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-36-2",
+          "title": "تمرين متوسط: الشبكات",
+          "description": "حل التمرين الثاني حول الشبكات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الشبكات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-36-3",
+          "title": "تمرين متقدم: الشبكات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الشبكات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الشبكات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الشبكات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الشبكات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الشبكات؟",
+        "options": [
+          "تطبيق الشبكات في Kubernetes",
+          "تجاهل الشبكات في Kubernetes",
+          "إزالة الشبكات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الشبكات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الشبكات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-37",
+      "title": "Kubernetes: الأمان - الجزء 37",
+      "description": "تعلم الأمان في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في Kubernetes\nprint('Hello from Kubernetes - الأمان!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-37-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-37-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-37-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الأمان'\nprint(my_function())",
+          "expected_output": "Kubernetes - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في Kubernetes",
+          "تجاهل الأمان في Kubernetes",
+          "إزالة الأمان من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-38",
+      "title": "Kubernetes: المراقبة - الجزء 38",
+      "description": "تعلم المراقبة في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في Kubernetes\nprint('Hello from Kubernetes - المراقبة!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-38-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-38-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-38-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - المراقبة'\nprint(my_function())",
+          "expected_output": "Kubernetes - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في Kubernetes",
+          "تجاهل المراقبة في Kubernetes",
+          "إزالة المراقبة من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-39",
+      "title": "Kubernetes: التوسع - الجزء 39",
+      "description": "تعلم التوسع في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوسع في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوسع. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوسع في Kubernetes\nprint('Hello from Kubernetes - التوسع!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-39-1",
+          "title": "تمرين أساسي: التوسع",
+          "description": "قم بتطبيق ما تعلمته عن التوسع في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوسع في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوسع",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوسع",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-39-2",
+          "title": "تمرين متوسط: التوسع",
+          "description": "حل التمرين الثاني حول التوسع في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوسع في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوسع",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوسع",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-39-3",
+          "title": "تمرين متقدم: التوسع",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوسع.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوسع في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - التوسع'\nprint(my_function())",
+          "expected_output": "Kubernetes - التوسع",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم التوسع؟",
+        "options": [
+          "تطبيق التوسع في Kubernetes",
+          "تجاهل التوسع في Kubernetes",
+          "إزالة التوسع من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوسع هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوسع"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-40",
+      "title": "Kubernetes: Helm - الجزء 40",
+      "description": "تعلم Helm في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Helm في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Helm. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Helm في Kubernetes\nprint('Hello from Kubernetes - Helm!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-40-1",
+          "title": "تمرين أساسي: Helm",
+          "description": "قم بتطبيق ما تعلمته عن Helm في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Helm في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Helm",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Helm",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-40-2",
+          "title": "تمرين متوسط: Helm",
+          "description": "حل التمرين الثاني حول Helm في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Helm في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Helm",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Helm",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-40-3",
+          "title": "تمرين متقدم: Helm",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Helm.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Helm في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - Helm'\nprint(my_function())",
+          "expected_output": "Kubernetes - Helm",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم Helm؟",
+        "options": [
+          "تطبيق Helm في Kubernetes",
+          "تجاهل Helm في Kubernetes",
+          "إزالة Helm من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Helm هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Helm"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-41",
+      "title": "Kubernetes: القرون - الجزء 41",
+      "description": "تعلم القرون في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس القرون في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن القرون. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ القرون في Kubernetes\nprint('Hello from Kubernetes - القرون!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-41-1",
+          "title": "تمرين أساسي: القرون",
+          "description": "قم بتطبيق ما تعلمته عن القرون في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن القرون في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن القرون",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن القرون",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-41-2",
+          "title": "تمرين متوسط: القرون",
+          "description": "حل التمرين الثاني حول القرون في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول القرون في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القرون",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القرون",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-41-3",
+          "title": "تمرين متقدم: القرون",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ القرون.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم القرون في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - القرون'\nprint(my_function())",
+          "expected_output": "Kubernetes - القرون",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم القرون؟",
+        "options": [
+          "تطبيق القرون في Kubernetes",
+          "تجاهل القرون في Kubernetes",
+          "إزالة القرون من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم القرون هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن القرون"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-42",
+      "title": "Kubernetes: الخدمات - الجزء 42",
+      "description": "تعلم الخدمات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخدمات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخدمات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخدمات في Kubernetes\nprint('Hello from Kubernetes - الخدمات!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-42-1",
+          "title": "تمرين أساسي: الخدمات",
+          "description": "قم بتطبيق ما تعلمته عن الخدمات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخدمات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-42-2",
+          "title": "تمرين متوسط: الخدمات",
+          "description": "حل التمرين الثاني حول الخدمات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخدمات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-42-3",
+          "title": "تمرين متقدم: الخدمات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخدمات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخدمات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الخدمات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الخدمات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الخدمات؟",
+        "options": [
+          "تطبيق الخدمات في Kubernetes",
+          "تجاهل الخدمات في Kubernetes",
+          "إزالة الخدمات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخدمات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخدمات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-43",
+      "title": "Kubernetes: النشر - الجزء 43",
+      "description": "تعلم النشر في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النشر في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النشر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النشر في Kubernetes\nprint('Hello from Kubernetes - النشر!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-43-1",
+          "title": "تمرين أساسي: النشر",
+          "description": "قم بتطبيق ما تعلمته عن النشر في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النشر في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-43-2",
+          "title": "تمرين متوسط: النشر",
+          "description": "حل التمرين الثاني حول النشر في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النشر في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-43-3",
+          "title": "تمرين متقدم: النشر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النشر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النشر في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - النشر'\nprint(my_function())",
+          "expected_output": "Kubernetes - النشر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم النشر؟",
+        "options": [
+          "تطبيق النشر في Kubernetes",
+          "تجاهل النشر في Kubernetes",
+          "إزالة النشر من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النشر هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النشر"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-44",
+      "title": "Kubernetes: الإعدادات - الجزء 44",
+      "description": "تعلم الإعدادات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإعدادات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإعدادات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإعدادات في Kubernetes\nprint('Hello from Kubernetes - الإعدادات!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-44-1",
+          "title": "تمرين أساسي: الإعدادات",
+          "description": "قم بتطبيق ما تعلمته عن الإعدادات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإعدادات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإعدادات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإعدادات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-44-2",
+          "title": "تمرين متوسط: الإعدادات",
+          "description": "حل التمرين الثاني حول الإعدادات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإعدادات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإعدادات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإعدادات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-44-3",
+          "title": "تمرين متقدم: الإعدادات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإعدادات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإعدادات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الإعدادات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الإعدادات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الإعدادات؟",
+        "options": [
+          "تطبيق الإعدادات في Kubernetes",
+          "تجاهل الإعدادات في Kubernetes",
+          "إزالة الإعدادات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإعدادات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإعدادات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-45",
+      "title": "Kubernetes: الأحجام - الجزء 45",
+      "description": "تعلم الأحجام في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأحجام في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأحجام. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأحجام في Kubernetes\nprint('Hello from Kubernetes - الأحجام!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-45-1",
+          "title": "تمرين أساسي: الأحجام",
+          "description": "قم بتطبيق ما تعلمته عن الأحجام في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأحجام في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأحجام",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأحجام",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-45-2",
+          "title": "تمرين متوسط: الأحجام",
+          "description": "حل التمرين الثاني حول الأحجام في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأحجام في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحجام",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحجام",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-45-3",
+          "title": "تمرين متقدم: الأحجام",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأحجام.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأحجام في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الأحجام'\nprint(my_function())",
+          "expected_output": "Kubernetes - الأحجام",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الأحجام؟",
+        "options": [
+          "تطبيق الأحجام في Kubernetes",
+          "تجاهل الأحجام في Kubernetes",
+          "إزالة الأحجام من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأحجام هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأحجام"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-46",
+      "title": "Kubernetes: الشبكات - الجزء 46",
+      "description": "تعلم الشبكات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الشبكات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الشبكات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الشبكات في Kubernetes\nprint('Hello from Kubernetes - الشبكات!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-46-1",
+          "title": "تمرين أساسي: الشبكات",
+          "description": "قم بتطبيق ما تعلمته عن الشبكات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الشبكات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-46-2",
+          "title": "تمرين متوسط: الشبكات",
+          "description": "حل التمرين الثاني حول الشبكات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الشبكات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-46-3",
+          "title": "تمرين متقدم: الشبكات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الشبكات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الشبكات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الشبكات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الشبكات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الشبكات؟",
+        "options": [
+          "تطبيق الشبكات في Kubernetes",
+          "تجاهل الشبكات في Kubernetes",
+          "إزالة الشبكات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الشبكات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الشبكات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-47",
+      "title": "Kubernetes: الأمان - الجزء 47",
+      "description": "تعلم الأمان في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في Kubernetes\nprint('Hello from Kubernetes - الأمان!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-47-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-47-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-47-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الأمان'\nprint(my_function())",
+          "expected_output": "Kubernetes - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في Kubernetes",
+          "تجاهل الأمان في Kubernetes",
+          "إزالة الأمان من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-48",
+      "title": "Kubernetes: المراقبة - الجزء 48",
+      "description": "تعلم المراقبة في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في Kubernetes\nprint('Hello from Kubernetes - المراقبة!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-48-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-48-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-48-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - المراقبة'\nprint(my_function())",
+          "expected_output": "Kubernetes - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في Kubernetes",
+          "تجاهل المراقبة في Kubernetes",
+          "إزالة المراقبة من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-49",
+      "title": "Kubernetes: التوسع - الجزء 49",
+      "description": "تعلم التوسع في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوسع في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوسع. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوسع في Kubernetes\nprint('Hello from Kubernetes - التوسع!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-49-1",
+          "title": "تمرين أساسي: التوسع",
+          "description": "قم بتطبيق ما تعلمته عن التوسع في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوسع في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوسع",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوسع",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-49-2",
+          "title": "تمرين متوسط: التوسع",
+          "description": "حل التمرين الثاني حول التوسع في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوسع في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوسع",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوسع",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-49-3",
+          "title": "تمرين متقدم: التوسع",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوسع.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوسع في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - التوسع'\nprint(my_function())",
+          "expected_output": "Kubernetes - التوسع",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم التوسع؟",
+        "options": [
+          "تطبيق التوسع في Kubernetes",
+          "تجاهل التوسع في Kubernetes",
+          "إزالة التوسع من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوسع هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوسع"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-50",
+      "title": "Kubernetes: Helm - الجزء 50",
+      "description": "تعلم Helm في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Helm في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Helm. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Helm في Kubernetes\nprint('Hello from Kubernetes - Helm!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-50-1",
+          "title": "تمرين أساسي: Helm",
+          "description": "قم بتطبيق ما تعلمته عن Helm في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Helm في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Helm",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Helm",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-50-2",
+          "title": "تمرين متوسط: Helm",
+          "description": "حل التمرين الثاني حول Helm في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Helm في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Helm",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Helm",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-50-3",
+          "title": "تمرين متقدم: Helm",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Helm.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Helm في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - Helm'\nprint(my_function())",
+          "expected_output": "Kubernetes - Helm",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم Helm؟",
+        "options": [
+          "تطبيق Helm في Kubernetes",
+          "تجاهل Helm في Kubernetes",
+          "إزالة Helm من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Helm هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Helm"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-51",
+      "title": "Kubernetes: القرون - الجزء 51",
+      "description": "تعلم القرون في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس القرون في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن القرون. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ القرون في Kubernetes\nprint('Hello from Kubernetes - القرون!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-51-1",
+          "title": "تمرين أساسي: القرون",
+          "description": "قم بتطبيق ما تعلمته عن القرون في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن القرون في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن القرون",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن القرون",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-51-2",
+          "title": "تمرين متوسط: القرون",
+          "description": "حل التمرين الثاني حول القرون في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول القرون في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القرون",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن القرون",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-51-3",
+          "title": "تمرين متقدم: القرون",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ القرون.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم القرون في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - القرون'\nprint(my_function())",
+          "expected_output": "Kubernetes - القرون",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم القرون؟",
+        "options": [
+          "تطبيق القرون في Kubernetes",
+          "تجاهل القرون في Kubernetes",
+          "إزالة القرون من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم القرون هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن القرون"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-52",
+      "title": "Kubernetes: الخدمات - الجزء 52",
+      "description": "تعلم الخدمات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخدمات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخدمات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخدمات في Kubernetes\nprint('Hello from Kubernetes - الخدمات!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-52-1",
+          "title": "تمرين أساسي: الخدمات",
+          "description": "قم بتطبيق ما تعلمته عن الخدمات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخدمات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-52-2",
+          "title": "تمرين متوسط: الخدمات",
+          "description": "حل التمرين الثاني حول الخدمات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخدمات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-52-3",
+          "title": "تمرين متقدم: الخدمات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخدمات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخدمات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الخدمات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الخدمات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الخدمات؟",
+        "options": [
+          "تطبيق الخدمات في Kubernetes",
+          "تجاهل الخدمات في Kubernetes",
+          "إزالة الخدمات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخدمات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخدمات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-53",
+      "title": "Kubernetes: النشر - الجزء 53",
+      "description": "تعلم النشر في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النشر في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النشر. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النشر في Kubernetes\nprint('Hello from Kubernetes - النشر!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-53-1",
+          "title": "تمرين أساسي: النشر",
+          "description": "قم بتطبيق ما تعلمته عن النشر في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النشر في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النشر",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-53-2",
+          "title": "تمرين متوسط: النشر",
+          "description": "حل التمرين الثاني حول النشر في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النشر في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النشر",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-53-3",
+          "title": "تمرين متقدم: النشر",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النشر.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النشر في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - النشر'\nprint(my_function())",
+          "expected_output": "Kubernetes - النشر",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم النشر؟",
+        "options": [
+          "تطبيق النشر في Kubernetes",
+          "تجاهل النشر في Kubernetes",
+          "إزالة النشر من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النشر هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النشر"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-54",
+      "title": "Kubernetes: الإعدادات - الجزء 54",
+      "description": "تعلم الإعدادات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإعدادات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإعدادات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإعدادات في Kubernetes\nprint('Hello from Kubernetes - الإعدادات!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-54-1",
+          "title": "تمرين أساسي: الإعدادات",
+          "description": "قم بتطبيق ما تعلمته عن الإعدادات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإعدادات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإعدادات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإعدادات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-54-2",
+          "title": "تمرين متوسط: الإعدادات",
+          "description": "حل التمرين الثاني حول الإعدادات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإعدادات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإعدادات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإعدادات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-54-3",
+          "title": "تمرين متقدم: الإعدادات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإعدادات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإعدادات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الإعدادات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الإعدادات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الإعدادات؟",
+        "options": [
+          "تطبيق الإعدادات في Kubernetes",
+          "تجاهل الإعدادات في Kubernetes",
+          "إزالة الإعدادات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإعدادات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإعدادات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-55",
+      "title": "Kubernetes: الأحجام - الجزء 55",
+      "description": "تعلم الأحجام في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأحجام في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأحجام. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأحجام في Kubernetes\nprint('Hello from Kubernetes - الأحجام!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-55-1",
+          "title": "تمرين أساسي: الأحجام",
+          "description": "قم بتطبيق ما تعلمته عن الأحجام في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأحجام في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأحجام",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأحجام",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-55-2",
+          "title": "تمرين متوسط: الأحجام",
+          "description": "حل التمرين الثاني حول الأحجام في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأحجام في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحجام",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأحجام",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-55-3",
+          "title": "تمرين متقدم: الأحجام",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأحجام.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأحجام في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الأحجام'\nprint(my_function())",
+          "expected_output": "Kubernetes - الأحجام",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الأحجام؟",
+        "options": [
+          "تطبيق الأحجام في Kubernetes",
+          "تجاهل الأحجام في Kubernetes",
+          "إزالة الأحجام من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأحجام هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأحجام"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-56",
+      "title": "Kubernetes: الشبكات - الجزء 56",
+      "description": "تعلم الشبكات في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الشبكات في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الشبكات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الشبكات في Kubernetes\nprint('Hello from Kubernetes - الشبكات!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-56-1",
+          "title": "تمرين أساسي: الشبكات",
+          "description": "قم بتطبيق ما تعلمته عن الشبكات في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الشبكات في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-56-2",
+          "title": "تمرين متوسط: الشبكات",
+          "description": "حل التمرين الثاني حول الشبكات في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الشبكات في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-56-3",
+          "title": "تمرين متقدم: الشبكات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الشبكات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الشبكات في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الشبكات'\nprint(my_function())",
+          "expected_output": "Kubernetes - الشبكات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الشبكات؟",
+        "options": [
+          "تطبيق الشبكات في Kubernetes",
+          "تجاهل الشبكات في Kubernetes",
+          "إزالة الشبكات من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الشبكات هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الشبكات"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-57",
+      "title": "Kubernetes: الأمان - الجزء 57",
+      "description": "تعلم الأمان في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في Kubernetes\nprint('Hello from Kubernetes - الأمان!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-57-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-57-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-57-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - الأمان'\nprint(my_function())",
+          "expected_output": "Kubernetes - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في Kubernetes",
+          "تجاهل الأمان في Kubernetes",
+          "إزالة الأمان من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-58",
+      "title": "Kubernetes: المراقبة - الجزء 58",
+      "description": "تعلم المراقبة في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في Kubernetes\nprint('Hello from Kubernetes - المراقبة!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-58-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-58-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-58-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - المراقبة'\nprint(my_function())",
+          "expected_output": "Kubernetes - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في Kubernetes",
+          "تجاهل المراقبة في Kubernetes",
+          "إزالة المراقبة من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-59",
+      "title": "Kubernetes: التوسع - الجزء 59",
+      "description": "تعلم التوسع في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوسع في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوسع. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوسع في Kubernetes\nprint('Hello from Kubernetes - التوسع!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-59-1",
+          "title": "تمرين أساسي: التوسع",
+          "description": "قم بتطبيق ما تعلمته عن التوسع في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوسع في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوسع",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوسع",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-59-2",
+          "title": "تمرين متوسط: التوسع",
+          "description": "حل التمرين الثاني حول التوسع في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوسع في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوسع",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوسع",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-59-3",
+          "title": "تمرين متقدم: التوسع",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوسع.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوسع في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - التوسع'\nprint(my_function())",
+          "expected_output": "Kubernetes - التوسع",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم التوسع؟",
+        "options": [
+          "تطبيق التوسع في Kubernetes",
+          "تجاهل التوسع في Kubernetes",
+          "إزالة التوسع من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوسع هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوسع"
+        }
+      ]
+    },
+    {
+      "id": "kubernetes-60",
+      "title": "Kubernetes: Helm - الجزء 60",
+      "description": "تعلم Helm في Kubernetes بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Helm في Kubernetes. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Helm. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Helm في Kubernetes\nprint('Hello from Kubernetes - Helm!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-kubernetes-60-1",
+          "title": "تمرين أساسي: Helm",
+          "description": "قم بتطبيق ما تعلمته عن Helm في Kubernetes. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Helm في Kubernetes. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Helm",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Helm",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-kubernetes-60-2",
+          "title": "تمرين متوسط: Helm",
+          "description": "حل التمرين الثاني حول Helm في Kubernetes. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Helm في Kubernetes. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Kubernetes هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Helm",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Helm",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-kubernetes-60-3",
+          "title": "تمرين متقدم: Helm",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Helm.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Helm في Kubernetes.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Kubernetes - Helm'\nprint(my_function())",
+          "expected_output": "Kubernetes - Helm",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Kubernetes، أي من التالي يتعلق بمفهوم Helm؟",
+        "options": [
+          "تطبيق Helm في Kubernetes",
+          "تجاهل Helm في Kubernetes",
+          "إزالة Helm من Kubernetes",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Helm هو أحد المفاهيم الأساسية في Kubernetes وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Helm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "angular-1",
+      "title": "Angular: المكونات - الجزء 1",
+      "description": "تعلم المكونات في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المكونات في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المكونات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المكونات في Angular\nprint('Hello from Angular - المكونات!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-1-1",
+          "title": "تمرين أساسي: المكونات",
+          "description": "قم بتطبيق ما تعلمته عن المكونات في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المكونات في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-1-2",
+          "title": "تمرين متوسط: المكونات",
+          "description": "حل التمرين الثاني حول المكونات في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المكونات في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-1-3",
+          "title": "تمرين متقدم: المكونات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المكونات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المكونات في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - المكونات'\nprint(my_function())",
+          "expected_output": "Angular - المكونات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم المكونات؟",
+        "options": [
+          "تطبيق المكونات في Angular",
+          "تجاهل المكونات في Angular",
+          "إزالة المكونات من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المكونات هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المكونات"
+        }
+      ]
+    },
+    {
+      "id": "angular-2",
+      "title": "Angular: الخدمات - الجزء 2",
+      "description": "تعلم الخدمات في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخدمات في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخدمات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخدمات في Angular\nprint('Hello from Angular - الخدمات!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-2-1",
+          "title": "تمرين أساسي: الخدمات",
+          "description": "قم بتطبيق ما تعلمته عن الخدمات في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخدمات في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-2-2",
+          "title": "تمرين متوسط: الخدمات",
+          "description": "حل التمرين الثاني حول الخدمات في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخدمات في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-2-3",
+          "title": "تمرين متقدم: الخدمات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخدمات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخدمات في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الخدمات'\nprint(my_function())",
+          "expected_output": "Angular - الخدمات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الخدمات؟",
+        "options": [
+          "تطبيق الخدمات في Angular",
+          "تجاهل الخدمات في Angular",
+          "إزالة الخدمات من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخدمات هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخدمات"
+        }
+      ]
+    },
+    {
+      "id": "angular-3",
+      "title": "Angular: الحقن - الجزء 3",
+      "description": "تعلم الحقن في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحقن في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحقن. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحقن في Angular\nprint('Hello from Angular - الحقن!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-3-1",
+          "title": "تمرين أساسي: الحقن",
+          "description": "قم بتطبيق ما تعلمته عن الحقن في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحقن في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحقن",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحقن",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-3-2",
+          "title": "تمرين متوسط: الحقن",
+          "description": "حل التمرين الثاني حول الحقن في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحقن في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحقن",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحقن",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-3-3",
+          "title": "تمرين متقدم: الحقن",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحقن.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحقن في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الحقن'\nprint(my_function())",
+          "expected_output": "Angular - الحقن",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الحقن؟",
+        "options": [
+          "تطبيق الحقن في Angular",
+          "تجاهل الحقن في Angular",
+          "إزالة الحقن من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحقن هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحقن"
+        }
+      ]
+    },
+    {
+      "id": "angular-4",
+      "title": "Angular: التوجيه - الجزء 4",
+      "description": "تعلم التوجيه في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في Angular\nprint('Hello from Angular - التوجيه!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-4-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-4-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-4-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - التوجيه'\nprint(my_function())",
+          "expected_output": "Angular - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في Angular",
+          "تجاهل التوجيه في Angular",
+          "إزالة التوجيه من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "angular-5",
+      "title": "Angular: النماذج - الجزء 5",
+      "description": "تعلم النماذج في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النماذج في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النماذج. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النماذج في Angular\nprint('Hello from Angular - النماذج!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-5-1",
+          "title": "تمرين أساسي: النماذج",
+          "description": "قم بتطبيق ما تعلمته عن النماذج في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النماذج في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-5-2",
+          "title": "تمرين متوسط: النماذج",
+          "description": "حل التمرين الثاني حول النماذج في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النماذج في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-5-3",
+          "title": "تمرين متقدم: النماذج",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النماذج.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النماذج في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - النماذج'\nprint(my_function())",
+          "expected_output": "Angular - النماذج",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم النماذج؟",
+        "options": [
+          "تطبيق النماذج في Angular",
+          "تجاهل النماذج في Angular",
+          "إزالة النماذج من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النماذج هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النماذج"
+        }
+      ]
+    },
+    {
+      "id": "angular-6",
+      "title": "Angular: HTTP - الجزء 6",
+      "description": "تعلم HTTP في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في Angular\nprint('Hello from Angular - HTTP!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-6-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-6-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-6-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - HTTP'\nprint(my_function())",
+          "expected_output": "Angular - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في Angular",
+          "تجاهل HTTP في Angular",
+          "إزالة HTTP من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "angular-7",
+      "title": "Angular: الأنابيب - الجزء 7",
+      "description": "تعلم الأنابيب في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأنابيب في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأنابيب. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأنابيب في Angular\nprint('Hello from Angular - الأنابيب!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-7-1",
+          "title": "تمرين أساسي: الأنابيب",
+          "description": "قم بتطبيق ما تعلمته عن الأنابيب في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأنابيب في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأنابيب",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأنابيب",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-7-2",
+          "title": "تمرين متوسط: الأنابيب",
+          "description": "حل التمرين الثاني حول الأنابيب في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأنابيب في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأنابيب",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأنابيب",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-7-3",
+          "title": "تمرين متقدم: الأنابيب",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأنابيب.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأنابيب في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الأنابيب'\nprint(my_function())",
+          "expected_output": "Angular - الأنابيب",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الأنابيب؟",
+        "options": [
+          "تطبيق الأنابيب في Angular",
+          "تجاهل الأنابيب في Angular",
+          "إزالة الأنابيب من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأنابيب هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأنابيب"
+        }
+      ]
+    },
+    {
+      "id": "angular-8",
+      "title": "Angular: الدوال - الجزء 8",
+      "description": "تعلم الدوال في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Angular\nprint('Hello from Angular - الدوال!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-8-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-8-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-8-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الدوال'\nprint(my_function())",
+          "expected_output": "Angular - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Angular",
+          "تجاهل الدوال في Angular",
+          "إزالة الدوال من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "angular-9",
+      "title": "Angular: الاختبار - الجزء 9",
+      "description": "تعلم الاختبار في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Angular\nprint('Hello from Angular - الاختبار!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-9-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-9-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-9-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الاختبار'\nprint(my_function())",
+          "expected_output": "Angular - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Angular",
+          "تجاهل الاختبار في Angular",
+          "إزالة الاختبار من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "angular-10",
+      "title": "Angular: الأداء - الجزء 10",
+      "description": "تعلم الأداء في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في Angular\nprint('Hello from Angular - الأداء!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-10-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-10-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-10-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الأداء'\nprint(my_function())",
+          "expected_output": "Angular - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في Angular",
+          "تجاهل الأداء في Angular",
+          "إزالة الأداء من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    },
+    {
+      "id": "angular-11",
+      "title": "Angular: المكونات - الجزء 11",
+      "description": "تعلم المكونات في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المكونات في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المكونات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المكونات في Angular\nprint('Hello from Angular - المكونات!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-11-1",
+          "title": "تمرين أساسي: المكونات",
+          "description": "قم بتطبيق ما تعلمته عن المكونات في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المكونات في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-11-2",
+          "title": "تمرين متوسط: المكونات",
+          "description": "حل التمرين الثاني حول المكونات في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المكونات في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-11-3",
+          "title": "تمرين متقدم: المكونات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المكونات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المكونات في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - المكونات'\nprint(my_function())",
+          "expected_output": "Angular - المكونات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم المكونات؟",
+        "options": [
+          "تطبيق المكونات في Angular",
+          "تجاهل المكونات في Angular",
+          "إزالة المكونات من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المكونات هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المكونات"
+        }
+      ]
+    },
+    {
+      "id": "angular-12",
+      "title": "Angular: الخدمات - الجزء 12",
+      "description": "تعلم الخدمات في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخدمات في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخدمات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخدمات في Angular\nprint('Hello from Angular - الخدمات!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-12-1",
+          "title": "تمرين أساسي: الخدمات",
+          "description": "قم بتطبيق ما تعلمته عن الخدمات في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخدمات في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-12-2",
+          "title": "تمرين متوسط: الخدمات",
+          "description": "حل التمرين الثاني حول الخدمات في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخدمات في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-12-3",
+          "title": "تمرين متقدم: الخدمات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخدمات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخدمات في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الخدمات'\nprint(my_function())",
+          "expected_output": "Angular - الخدمات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الخدمات؟",
+        "options": [
+          "تطبيق الخدمات في Angular",
+          "تجاهل الخدمات في Angular",
+          "إزالة الخدمات من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخدمات هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخدمات"
+        }
+      ]
+    },
+    {
+      "id": "angular-13",
+      "title": "Angular: الحقن - الجزء 13",
+      "description": "تعلم الحقن في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحقن في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحقن. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحقن في Angular\nprint('Hello from Angular - الحقن!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-13-1",
+          "title": "تمرين أساسي: الحقن",
+          "description": "قم بتطبيق ما تعلمته عن الحقن في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحقن في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحقن",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحقن",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-13-2",
+          "title": "تمرين متوسط: الحقن",
+          "description": "حل التمرين الثاني حول الحقن في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحقن في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحقن",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحقن",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-13-3",
+          "title": "تمرين متقدم: الحقن",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحقن.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحقن في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الحقن'\nprint(my_function())",
+          "expected_output": "Angular - الحقن",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الحقن؟",
+        "options": [
+          "تطبيق الحقن في Angular",
+          "تجاهل الحقن في Angular",
+          "إزالة الحقن من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحقن هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحقن"
+        }
+      ]
+    },
+    {
+      "id": "angular-14",
+      "title": "Angular: التوجيه - الجزء 14",
+      "description": "تعلم التوجيه في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في Angular\nprint('Hello from Angular - التوجيه!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-14-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-14-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-14-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - التوجيه'\nprint(my_function())",
+          "expected_output": "Angular - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في Angular",
+          "تجاهل التوجيه في Angular",
+          "إزالة التوجيه من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "angular-15",
+      "title": "Angular: النماذج - الجزء 15",
+      "description": "تعلم النماذج في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النماذج في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النماذج. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النماذج في Angular\nprint('Hello from Angular - النماذج!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-15-1",
+          "title": "تمرين أساسي: النماذج",
+          "description": "قم بتطبيق ما تعلمته عن النماذج في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النماذج في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-15-2",
+          "title": "تمرين متوسط: النماذج",
+          "description": "حل التمرين الثاني حول النماذج في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النماذج في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-15-3",
+          "title": "تمرين متقدم: النماذج",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النماذج.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النماذج في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - النماذج'\nprint(my_function())",
+          "expected_output": "Angular - النماذج",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم النماذج؟",
+        "options": [
+          "تطبيق النماذج في Angular",
+          "تجاهل النماذج في Angular",
+          "إزالة النماذج من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النماذج هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النماذج"
+        }
+      ]
+    },
+    {
+      "id": "angular-16",
+      "title": "Angular: HTTP - الجزء 16",
+      "description": "تعلم HTTP في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في Angular\nprint('Hello from Angular - HTTP!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-16-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-16-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-16-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - HTTP'\nprint(my_function())",
+          "expected_output": "Angular - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في Angular",
+          "تجاهل HTTP في Angular",
+          "إزالة HTTP من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "angular-17",
+      "title": "Angular: الأنابيب - الجزء 17",
+      "description": "تعلم الأنابيب في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأنابيب في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأنابيب. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأنابيب في Angular\nprint('Hello from Angular - الأنابيب!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-17-1",
+          "title": "تمرين أساسي: الأنابيب",
+          "description": "قم بتطبيق ما تعلمته عن الأنابيب في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأنابيب في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأنابيب",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأنابيب",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-17-2",
+          "title": "تمرين متوسط: الأنابيب",
+          "description": "حل التمرين الثاني حول الأنابيب في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأنابيب في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأنابيب",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأنابيب",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-17-3",
+          "title": "تمرين متقدم: الأنابيب",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأنابيب.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأنابيب في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الأنابيب'\nprint(my_function())",
+          "expected_output": "Angular - الأنابيب",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الأنابيب؟",
+        "options": [
+          "تطبيق الأنابيب في Angular",
+          "تجاهل الأنابيب في Angular",
+          "إزالة الأنابيب من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأنابيب هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأنابيب"
+        }
+      ]
+    },
+    {
+      "id": "angular-18",
+      "title": "Angular: الدوال - الجزء 18",
+      "description": "تعلم الدوال في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Angular\nprint('Hello from Angular - الدوال!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-18-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-18-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-18-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الدوال'\nprint(my_function())",
+          "expected_output": "Angular - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Angular",
+          "تجاهل الدوال في Angular",
+          "إزالة الدوال من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "angular-19",
+      "title": "Angular: الاختبار - الجزء 19",
+      "description": "تعلم الاختبار في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Angular\nprint('Hello from Angular - الاختبار!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-19-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-19-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-19-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الاختبار'\nprint(my_function())",
+          "expected_output": "Angular - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Angular",
+          "تجاهل الاختبار في Angular",
+          "إزالة الاختبار من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "angular-20",
+      "title": "Angular: الأداء - الجزء 20",
+      "description": "تعلم الأداء في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في Angular\nprint('Hello from Angular - الأداء!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-20-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-20-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-20-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الأداء'\nprint(my_function())",
+          "expected_output": "Angular - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في Angular",
+          "تجاهل الأداء في Angular",
+          "إزالة الأداء من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    },
+    {
+      "id": "angular-21",
+      "title": "Angular: المكونات - الجزء 21",
+      "description": "تعلم المكونات في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المكونات في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المكونات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المكونات في Angular\nprint('Hello from Angular - المكونات!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-21-1",
+          "title": "تمرين أساسي: المكونات",
+          "description": "قم بتطبيق ما تعلمته عن المكونات في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المكونات في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-21-2",
+          "title": "تمرين متوسط: المكونات",
+          "description": "حل التمرين الثاني حول المكونات في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المكونات في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-21-3",
+          "title": "تمرين متقدم: المكونات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المكونات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المكونات في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - المكونات'\nprint(my_function())",
+          "expected_output": "Angular - المكونات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم المكونات؟",
+        "options": [
+          "تطبيق المكونات في Angular",
+          "تجاهل المكونات في Angular",
+          "إزالة المكونات من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المكونات هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المكونات"
+        }
+      ]
+    },
+    {
+      "id": "angular-22",
+      "title": "Angular: الخدمات - الجزء 22",
+      "description": "تعلم الخدمات في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخدمات في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخدمات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخدمات في Angular\nprint('Hello from Angular - الخدمات!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-22-1",
+          "title": "تمرين أساسي: الخدمات",
+          "description": "قم بتطبيق ما تعلمته عن الخدمات في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخدمات في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-22-2",
+          "title": "تمرين متوسط: الخدمات",
+          "description": "حل التمرين الثاني حول الخدمات في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخدمات في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-22-3",
+          "title": "تمرين متقدم: الخدمات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخدمات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخدمات في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الخدمات'\nprint(my_function())",
+          "expected_output": "Angular - الخدمات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الخدمات؟",
+        "options": [
+          "تطبيق الخدمات في Angular",
+          "تجاهل الخدمات في Angular",
+          "إزالة الخدمات من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخدمات هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخدمات"
+        }
+      ]
+    },
+    {
+      "id": "angular-23",
+      "title": "Angular: الحقن - الجزء 23",
+      "description": "تعلم الحقن في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحقن في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحقن. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحقن في Angular\nprint('Hello from Angular - الحقن!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-23-1",
+          "title": "تمرين أساسي: الحقن",
+          "description": "قم بتطبيق ما تعلمته عن الحقن في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحقن في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحقن",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحقن",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-23-2",
+          "title": "تمرين متوسط: الحقن",
+          "description": "حل التمرين الثاني حول الحقن في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحقن في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحقن",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحقن",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-23-3",
+          "title": "تمرين متقدم: الحقن",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحقن.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحقن في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الحقن'\nprint(my_function())",
+          "expected_output": "Angular - الحقن",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الحقن؟",
+        "options": [
+          "تطبيق الحقن في Angular",
+          "تجاهل الحقن في Angular",
+          "إزالة الحقن من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحقن هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحقن"
+        }
+      ]
+    },
+    {
+      "id": "angular-24",
+      "title": "Angular: التوجيه - الجزء 24",
+      "description": "تعلم التوجيه في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في Angular\nprint('Hello from Angular - التوجيه!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-24-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-24-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-24-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - التوجيه'\nprint(my_function())",
+          "expected_output": "Angular - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في Angular",
+          "تجاهل التوجيه في Angular",
+          "إزالة التوجيه من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "angular-25",
+      "title": "Angular: النماذج - الجزء 25",
+      "description": "تعلم النماذج في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النماذج في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النماذج. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النماذج في Angular\nprint('Hello from Angular - النماذج!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-25-1",
+          "title": "تمرين أساسي: النماذج",
+          "description": "قم بتطبيق ما تعلمته عن النماذج في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النماذج في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-25-2",
+          "title": "تمرين متوسط: النماذج",
+          "description": "حل التمرين الثاني حول النماذج في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النماذج في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-25-3",
+          "title": "تمرين متقدم: النماذج",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النماذج.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النماذج في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - النماذج'\nprint(my_function())",
+          "expected_output": "Angular - النماذج",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم النماذج؟",
+        "options": [
+          "تطبيق النماذج في Angular",
+          "تجاهل النماذج في Angular",
+          "إزالة النماذج من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النماذج هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النماذج"
+        }
+      ]
+    },
+    {
+      "id": "angular-26",
+      "title": "Angular: HTTP - الجزء 26",
+      "description": "تعلم HTTP في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في Angular\nprint('Hello from Angular - HTTP!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-26-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-26-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-26-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - HTTP'\nprint(my_function())",
+          "expected_output": "Angular - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في Angular",
+          "تجاهل HTTP في Angular",
+          "إزالة HTTP من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "angular-27",
+      "title": "Angular: الأنابيب - الجزء 27",
+      "description": "تعلم الأنابيب في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأنابيب في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأنابيب. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأنابيب في Angular\nprint('Hello from Angular - الأنابيب!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-27-1",
+          "title": "تمرين أساسي: الأنابيب",
+          "description": "قم بتطبيق ما تعلمته عن الأنابيب في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأنابيب في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأنابيب",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأنابيب",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-27-2",
+          "title": "تمرين متوسط: الأنابيب",
+          "description": "حل التمرين الثاني حول الأنابيب في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأنابيب في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأنابيب",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأنابيب",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-27-3",
+          "title": "تمرين متقدم: الأنابيب",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأنابيب.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأنابيب في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الأنابيب'\nprint(my_function())",
+          "expected_output": "Angular - الأنابيب",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الأنابيب؟",
+        "options": [
+          "تطبيق الأنابيب في Angular",
+          "تجاهل الأنابيب في Angular",
+          "إزالة الأنابيب من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأنابيب هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأنابيب"
+        }
+      ]
+    },
+    {
+      "id": "angular-28",
+      "title": "Angular: الدوال - الجزء 28",
+      "description": "تعلم الدوال في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Angular\nprint('Hello from Angular - الدوال!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-28-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-28-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-28-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الدوال'\nprint(my_function())",
+          "expected_output": "Angular - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Angular",
+          "تجاهل الدوال في Angular",
+          "إزالة الدوال من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "angular-29",
+      "title": "Angular: الاختبار - الجزء 29",
+      "description": "تعلم الاختبار في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Angular\nprint('Hello from Angular - الاختبار!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-29-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-29-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-29-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الاختبار'\nprint(my_function())",
+          "expected_output": "Angular - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Angular",
+          "تجاهل الاختبار في Angular",
+          "إزالة الاختبار من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "angular-30",
+      "title": "Angular: الأداء - الجزء 30",
+      "description": "تعلم الأداء في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في Angular\nprint('Hello from Angular - الأداء!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-30-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-30-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-30-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الأداء'\nprint(my_function())",
+          "expected_output": "Angular - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في Angular",
+          "تجاهل الأداء في Angular",
+          "إزالة الأداء من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    },
+    {
+      "id": "angular-31",
+      "title": "Angular: المكونات - الجزء 31",
+      "description": "تعلم المكونات في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المكونات في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المكونات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المكونات في Angular\nprint('Hello from Angular - المكونات!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-31-1",
+          "title": "تمرين أساسي: المكونات",
+          "description": "قم بتطبيق ما تعلمته عن المكونات في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المكونات في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-31-2",
+          "title": "تمرين متوسط: المكونات",
+          "description": "حل التمرين الثاني حول المكونات في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المكونات في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-31-3",
+          "title": "تمرين متقدم: المكونات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المكونات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المكونات في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - المكونات'\nprint(my_function())",
+          "expected_output": "Angular - المكونات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم المكونات؟",
+        "options": [
+          "تطبيق المكونات في Angular",
+          "تجاهل المكونات في Angular",
+          "إزالة المكونات من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المكونات هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المكونات"
+        }
+      ]
+    },
+    {
+      "id": "angular-32",
+      "title": "Angular: الخدمات - الجزء 32",
+      "description": "تعلم الخدمات في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخدمات في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخدمات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخدمات في Angular\nprint('Hello from Angular - الخدمات!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-32-1",
+          "title": "تمرين أساسي: الخدمات",
+          "description": "قم بتطبيق ما تعلمته عن الخدمات في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخدمات في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-32-2",
+          "title": "تمرين متوسط: الخدمات",
+          "description": "حل التمرين الثاني حول الخدمات في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخدمات في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-32-3",
+          "title": "تمرين متقدم: الخدمات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخدمات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخدمات في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الخدمات'\nprint(my_function())",
+          "expected_output": "Angular - الخدمات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الخدمات؟",
+        "options": [
+          "تطبيق الخدمات في Angular",
+          "تجاهل الخدمات في Angular",
+          "إزالة الخدمات من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخدمات هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخدمات"
+        }
+      ]
+    },
+    {
+      "id": "angular-33",
+      "title": "Angular: الحقن - الجزء 33",
+      "description": "تعلم الحقن في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحقن في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحقن. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحقن في Angular\nprint('Hello from Angular - الحقن!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-33-1",
+          "title": "تمرين أساسي: الحقن",
+          "description": "قم بتطبيق ما تعلمته عن الحقن في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحقن في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحقن",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحقن",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-33-2",
+          "title": "تمرين متوسط: الحقن",
+          "description": "حل التمرين الثاني حول الحقن في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحقن في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحقن",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحقن",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-33-3",
+          "title": "تمرين متقدم: الحقن",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحقن.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحقن في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الحقن'\nprint(my_function())",
+          "expected_output": "Angular - الحقن",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الحقن؟",
+        "options": [
+          "تطبيق الحقن في Angular",
+          "تجاهل الحقن في Angular",
+          "إزالة الحقن من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحقن هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحقن"
+        }
+      ]
+    },
+    {
+      "id": "angular-34",
+      "title": "Angular: التوجيه - الجزء 34",
+      "description": "تعلم التوجيه في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في Angular\nprint('Hello from Angular - التوجيه!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-34-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-34-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-34-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - التوجيه'\nprint(my_function())",
+          "expected_output": "Angular - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في Angular",
+          "تجاهل التوجيه في Angular",
+          "إزالة التوجيه من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "angular-35",
+      "title": "Angular: النماذج - الجزء 35",
+      "description": "تعلم النماذج في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النماذج في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النماذج. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النماذج في Angular\nprint('Hello from Angular - النماذج!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-35-1",
+          "title": "تمرين أساسي: النماذج",
+          "description": "قم بتطبيق ما تعلمته عن النماذج في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النماذج في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-35-2",
+          "title": "تمرين متوسط: النماذج",
+          "description": "حل التمرين الثاني حول النماذج في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النماذج في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-35-3",
+          "title": "تمرين متقدم: النماذج",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النماذج.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النماذج في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - النماذج'\nprint(my_function())",
+          "expected_output": "Angular - النماذج",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم النماذج؟",
+        "options": [
+          "تطبيق النماذج في Angular",
+          "تجاهل النماذج في Angular",
+          "إزالة النماذج من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النماذج هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النماذج"
+        }
+      ]
+    },
+    {
+      "id": "angular-36",
+      "title": "Angular: HTTP - الجزء 36",
+      "description": "تعلم HTTP في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في Angular\nprint('Hello from Angular - HTTP!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-36-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-36-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-36-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - HTTP'\nprint(my_function())",
+          "expected_output": "Angular - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في Angular",
+          "تجاهل HTTP في Angular",
+          "إزالة HTTP من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "angular-37",
+      "title": "Angular: الأنابيب - الجزء 37",
+      "description": "تعلم الأنابيب في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأنابيب في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأنابيب. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأنابيب في Angular\nprint('Hello from Angular - الأنابيب!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-37-1",
+          "title": "تمرين أساسي: الأنابيب",
+          "description": "قم بتطبيق ما تعلمته عن الأنابيب في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأنابيب في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأنابيب",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأنابيب",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-37-2",
+          "title": "تمرين متوسط: الأنابيب",
+          "description": "حل التمرين الثاني حول الأنابيب في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأنابيب في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأنابيب",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأنابيب",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-37-3",
+          "title": "تمرين متقدم: الأنابيب",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأنابيب.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأنابيب في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الأنابيب'\nprint(my_function())",
+          "expected_output": "Angular - الأنابيب",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الأنابيب؟",
+        "options": [
+          "تطبيق الأنابيب في Angular",
+          "تجاهل الأنابيب في Angular",
+          "إزالة الأنابيب من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأنابيب هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأنابيب"
+        }
+      ]
+    },
+    {
+      "id": "angular-38",
+      "title": "Angular: الدوال - الجزء 38",
+      "description": "تعلم الدوال في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Angular\nprint('Hello from Angular - الدوال!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-38-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-38-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-38-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الدوال'\nprint(my_function())",
+          "expected_output": "Angular - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Angular",
+          "تجاهل الدوال في Angular",
+          "إزالة الدوال من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "angular-39",
+      "title": "Angular: الاختبار - الجزء 39",
+      "description": "تعلم الاختبار في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Angular\nprint('Hello from Angular - الاختبار!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-39-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-39-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-39-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الاختبار'\nprint(my_function())",
+          "expected_output": "Angular - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Angular",
+          "تجاهل الاختبار في Angular",
+          "إزالة الاختبار من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "angular-40",
+      "title": "Angular: الأداء - الجزء 40",
+      "description": "تعلم الأداء في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في Angular\nprint('Hello from Angular - الأداء!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-40-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-40-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-40-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الأداء'\nprint(my_function())",
+          "expected_output": "Angular - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في Angular",
+          "تجاهل الأداء في Angular",
+          "إزالة الأداء من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    },
+    {
+      "id": "angular-41",
+      "title": "Angular: المكونات - الجزء 41",
+      "description": "تعلم المكونات في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المكونات في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المكونات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المكونات في Angular\nprint('Hello from Angular - المكونات!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-41-1",
+          "title": "تمرين أساسي: المكونات",
+          "description": "قم بتطبيق ما تعلمته عن المكونات في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المكونات في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-41-2",
+          "title": "تمرين متوسط: المكونات",
+          "description": "حل التمرين الثاني حول المكونات في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المكونات في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-41-3",
+          "title": "تمرين متقدم: المكونات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المكونات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المكونات في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - المكونات'\nprint(my_function())",
+          "expected_output": "Angular - المكونات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم المكونات؟",
+        "options": [
+          "تطبيق المكونات في Angular",
+          "تجاهل المكونات في Angular",
+          "إزالة المكونات من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المكونات هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المكونات"
+        }
+      ]
+    },
+    {
+      "id": "angular-42",
+      "title": "Angular: الخدمات - الجزء 42",
+      "description": "تعلم الخدمات في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخدمات في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخدمات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخدمات في Angular\nprint('Hello from Angular - الخدمات!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-42-1",
+          "title": "تمرين أساسي: الخدمات",
+          "description": "قم بتطبيق ما تعلمته عن الخدمات في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخدمات في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-42-2",
+          "title": "تمرين متوسط: الخدمات",
+          "description": "حل التمرين الثاني حول الخدمات في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخدمات في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-42-3",
+          "title": "تمرين متقدم: الخدمات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخدمات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخدمات في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الخدمات'\nprint(my_function())",
+          "expected_output": "Angular - الخدمات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الخدمات؟",
+        "options": [
+          "تطبيق الخدمات في Angular",
+          "تجاهل الخدمات في Angular",
+          "إزالة الخدمات من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخدمات هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخدمات"
+        }
+      ]
+    },
+    {
+      "id": "angular-43",
+      "title": "Angular: الحقن - الجزء 43",
+      "description": "تعلم الحقن في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحقن في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحقن. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحقن في Angular\nprint('Hello from Angular - الحقن!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-43-1",
+          "title": "تمرين أساسي: الحقن",
+          "description": "قم بتطبيق ما تعلمته عن الحقن في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحقن في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحقن",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحقن",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-43-2",
+          "title": "تمرين متوسط: الحقن",
+          "description": "حل التمرين الثاني حول الحقن في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحقن في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحقن",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحقن",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-43-3",
+          "title": "تمرين متقدم: الحقن",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحقن.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحقن في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الحقن'\nprint(my_function())",
+          "expected_output": "Angular - الحقن",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الحقن؟",
+        "options": [
+          "تطبيق الحقن في Angular",
+          "تجاهل الحقن في Angular",
+          "إزالة الحقن من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحقن هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحقن"
+        }
+      ]
+    },
+    {
+      "id": "angular-44",
+      "title": "Angular: التوجيه - الجزء 44",
+      "description": "تعلم التوجيه في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في Angular\nprint('Hello from Angular - التوجيه!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-44-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-44-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-44-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - التوجيه'\nprint(my_function())",
+          "expected_output": "Angular - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في Angular",
+          "تجاهل التوجيه في Angular",
+          "إزالة التوجيه من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "angular-45",
+      "title": "Angular: النماذج - الجزء 45",
+      "description": "تعلم النماذج في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النماذج في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النماذج. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النماذج في Angular\nprint('Hello from Angular - النماذج!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-45-1",
+          "title": "تمرين أساسي: النماذج",
+          "description": "قم بتطبيق ما تعلمته عن النماذج في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النماذج في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-45-2",
+          "title": "تمرين متوسط: النماذج",
+          "description": "حل التمرين الثاني حول النماذج في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النماذج في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-45-3",
+          "title": "تمرين متقدم: النماذج",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النماذج.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النماذج في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - النماذج'\nprint(my_function())",
+          "expected_output": "Angular - النماذج",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم النماذج؟",
+        "options": [
+          "تطبيق النماذج في Angular",
+          "تجاهل النماذج في Angular",
+          "إزالة النماذج من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النماذج هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النماذج"
+        }
+      ]
+    },
+    {
+      "id": "angular-46",
+      "title": "Angular: HTTP - الجزء 46",
+      "description": "تعلم HTTP في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في Angular\nprint('Hello from Angular - HTTP!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-46-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-46-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-46-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - HTTP'\nprint(my_function())",
+          "expected_output": "Angular - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في Angular",
+          "تجاهل HTTP في Angular",
+          "إزالة HTTP من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "angular-47",
+      "title": "Angular: الأنابيب - الجزء 47",
+      "description": "تعلم الأنابيب في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأنابيب في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأنابيب. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأنابيب في Angular\nprint('Hello from Angular - الأنابيب!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-47-1",
+          "title": "تمرين أساسي: الأنابيب",
+          "description": "قم بتطبيق ما تعلمته عن الأنابيب في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأنابيب في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأنابيب",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأنابيب",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-47-2",
+          "title": "تمرين متوسط: الأنابيب",
+          "description": "حل التمرين الثاني حول الأنابيب في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأنابيب في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأنابيب",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأنابيب",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-47-3",
+          "title": "تمرين متقدم: الأنابيب",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأنابيب.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأنابيب في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الأنابيب'\nprint(my_function())",
+          "expected_output": "Angular - الأنابيب",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الأنابيب؟",
+        "options": [
+          "تطبيق الأنابيب في Angular",
+          "تجاهل الأنابيب في Angular",
+          "إزالة الأنابيب من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأنابيب هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأنابيب"
+        }
+      ]
+    },
+    {
+      "id": "angular-48",
+      "title": "Angular: الدوال - الجزء 48",
+      "description": "تعلم الدوال في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Angular\nprint('Hello from Angular - الدوال!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-48-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-48-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-48-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الدوال'\nprint(my_function())",
+          "expected_output": "Angular - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Angular",
+          "تجاهل الدوال في Angular",
+          "إزالة الدوال من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "angular-49",
+      "title": "Angular: الاختبار - الجزء 49",
+      "description": "تعلم الاختبار في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Angular\nprint('Hello from Angular - الاختبار!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-49-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-49-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-49-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الاختبار'\nprint(my_function())",
+          "expected_output": "Angular - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Angular",
+          "تجاهل الاختبار في Angular",
+          "إزالة الاختبار من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "angular-50",
+      "title": "Angular: الأداء - الجزء 50",
+      "description": "تعلم الأداء في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في Angular\nprint('Hello from Angular - الأداء!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-50-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-50-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-50-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الأداء'\nprint(my_function())",
+          "expected_output": "Angular - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في Angular",
+          "تجاهل الأداء في Angular",
+          "إزالة الأداء من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    },
+    {
+      "id": "angular-51",
+      "title": "Angular: المكونات - الجزء 51",
+      "description": "تعلم المكونات في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المكونات في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المكونات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المكونات في Angular\nprint('Hello from Angular - المكونات!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-51-1",
+          "title": "تمرين أساسي: المكونات",
+          "description": "قم بتطبيق ما تعلمته عن المكونات في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المكونات في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-51-2",
+          "title": "تمرين متوسط: المكونات",
+          "description": "حل التمرين الثاني حول المكونات في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المكونات في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-51-3",
+          "title": "تمرين متقدم: المكونات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المكونات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المكونات في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - المكونات'\nprint(my_function())",
+          "expected_output": "Angular - المكونات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم المكونات؟",
+        "options": [
+          "تطبيق المكونات في Angular",
+          "تجاهل المكونات في Angular",
+          "إزالة المكونات من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المكونات هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المكونات"
+        }
+      ]
+    },
+    {
+      "id": "angular-52",
+      "title": "Angular: الخدمات - الجزء 52",
+      "description": "تعلم الخدمات في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخدمات في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخدمات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخدمات في Angular\nprint('Hello from Angular - الخدمات!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-52-1",
+          "title": "تمرين أساسي: الخدمات",
+          "description": "قم بتطبيق ما تعلمته عن الخدمات في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخدمات في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخدمات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-52-2",
+          "title": "تمرين متوسط: الخدمات",
+          "description": "حل التمرين الثاني حول الخدمات في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخدمات في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخدمات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-52-3",
+          "title": "تمرين متقدم: الخدمات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخدمات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخدمات في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الخدمات'\nprint(my_function())",
+          "expected_output": "Angular - الخدمات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الخدمات؟",
+        "options": [
+          "تطبيق الخدمات في Angular",
+          "تجاهل الخدمات في Angular",
+          "إزالة الخدمات من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخدمات هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخدمات"
+        }
+      ]
+    },
+    {
+      "id": "angular-53",
+      "title": "Angular: الحقن - الجزء 53",
+      "description": "تعلم الحقن في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحقن في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحقن. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحقن في Angular\nprint('Hello from Angular - الحقن!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-53-1",
+          "title": "تمرين أساسي: الحقن",
+          "description": "قم بتطبيق ما تعلمته عن الحقن في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحقن في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحقن",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحقن",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-53-2",
+          "title": "تمرين متوسط: الحقن",
+          "description": "حل التمرين الثاني حول الحقن في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحقن في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحقن",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحقن",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-53-3",
+          "title": "تمرين متقدم: الحقن",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحقن.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحقن في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الحقن'\nprint(my_function())",
+          "expected_output": "Angular - الحقن",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الحقن؟",
+        "options": [
+          "تطبيق الحقن في Angular",
+          "تجاهل الحقن في Angular",
+          "إزالة الحقن من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحقن هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحقن"
+        }
+      ]
+    },
+    {
+      "id": "angular-54",
+      "title": "Angular: التوجيه - الجزء 54",
+      "description": "تعلم التوجيه في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في Angular\nprint('Hello from Angular - التوجيه!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-54-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-54-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-54-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - التوجيه'\nprint(my_function())",
+          "expected_output": "Angular - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في Angular",
+          "تجاهل التوجيه في Angular",
+          "إزالة التوجيه من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "angular-55",
+      "title": "Angular: النماذج - الجزء 55",
+      "description": "تعلم النماذج في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس النماذج في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن النماذج. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ النماذج في Angular\nprint('Hello from Angular - النماذج!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-55-1",
+          "title": "تمرين أساسي: النماذج",
+          "description": "قم بتطبيق ما تعلمته عن النماذج في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن النماذج في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن النماذج",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-55-2",
+          "title": "تمرين متوسط: النماذج",
+          "description": "حل التمرين الثاني حول النماذج في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول النماذج في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن النماذج",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-55-3",
+          "title": "تمرين متقدم: النماذج",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ النماذج.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم النماذج في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - النماذج'\nprint(my_function())",
+          "expected_output": "Angular - النماذج",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم النماذج؟",
+        "options": [
+          "تطبيق النماذج في Angular",
+          "تجاهل النماذج في Angular",
+          "إزالة النماذج من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم النماذج هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن النماذج"
+        }
+      ]
+    },
+    {
+      "id": "angular-56",
+      "title": "Angular: HTTP - الجزء 56",
+      "description": "تعلم HTTP في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في Angular\nprint('Hello from Angular - HTTP!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-56-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-56-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-56-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - HTTP'\nprint(my_function())",
+          "expected_output": "Angular - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في Angular",
+          "تجاهل HTTP في Angular",
+          "إزالة HTTP من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "angular-57",
+      "title": "Angular: الأنابيب - الجزء 57",
+      "description": "تعلم الأنابيب في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأنابيب في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأنابيب. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأنابيب في Angular\nprint('Hello from Angular - الأنابيب!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-57-1",
+          "title": "تمرين أساسي: الأنابيب",
+          "description": "قم بتطبيق ما تعلمته عن الأنابيب في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأنابيب في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأنابيب",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأنابيب",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-57-2",
+          "title": "تمرين متوسط: الأنابيب",
+          "description": "حل التمرين الثاني حول الأنابيب في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأنابيب في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأنابيب",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأنابيب",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-57-3",
+          "title": "تمرين متقدم: الأنابيب",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأنابيب.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأنابيب في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الأنابيب'\nprint(my_function())",
+          "expected_output": "Angular - الأنابيب",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الأنابيب؟",
+        "options": [
+          "تطبيق الأنابيب في Angular",
+          "تجاهل الأنابيب في Angular",
+          "إزالة الأنابيب من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأنابيب هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأنابيب"
+        }
+      ]
+    },
+    {
+      "id": "angular-58",
+      "title": "Angular: الدوال - الجزء 58",
+      "description": "تعلم الدوال في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Angular\nprint('Hello from Angular - الدوال!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-58-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-58-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-58-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الدوال'\nprint(my_function())",
+          "expected_output": "Angular - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Angular",
+          "تجاهل الدوال في Angular",
+          "إزالة الدوال من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "angular-59",
+      "title": "Angular: الاختبار - الجزء 59",
+      "description": "تعلم الاختبار في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Angular\nprint('Hello from Angular - الاختبار!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-59-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-59-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-59-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الاختبار'\nprint(my_function())",
+          "expected_output": "Angular - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Angular",
+          "تجاهل الاختبار في Angular",
+          "إزالة الاختبار من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "angular-60",
+      "title": "Angular: الأداء - الجزء 60",
+      "description": "تعلم الأداء في Angular بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأداء في Angular. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأداء. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأداء في Angular\nprint('Hello from Angular - الأداء!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-angular-60-1",
+          "title": "تمرين أساسي: الأداء",
+          "description": "قم بتطبيق ما تعلمته عن الأداء في Angular. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأداء في Angular. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأداء",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-angular-60-2",
+          "title": "تمرين متوسط: الأداء",
+          "description": "حل التمرين الثاني حول الأداء في Angular. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأداء في Angular. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Angular هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأداء",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-angular-60-3",
+          "title": "تمرين متقدم: الأداء",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأداء.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأداء في Angular.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Angular - الأداء'\nprint(my_function())",
+          "expected_output": "Angular - الأداء",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Angular، أي من التالي يتعلق بمفهوم الأداء؟",
+        "options": [
+          "تطبيق الأداء في Angular",
+          "تجاهل الأداء في Angular",
+          "إزالة الأداء من Angular",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأداء هو أحد المفاهيم الأساسية في Angular وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأداء"
+        }
+      ]
+    }
+  ]
+}

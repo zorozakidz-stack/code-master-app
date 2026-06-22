@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "react-1",
+      "title": "React: JSX - الجزء 1",
+      "description": "تعلم JSX في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JSX في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JSX. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JSX في React\nprint('Hello from React - JSX!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-1-1",
+          "title": "تمرين أساسي: JSX",
+          "description": "قم بتطبيق ما تعلمته عن JSX في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JSX في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JSX",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JSX",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-1-2",
+          "title": "تمرين متوسط: JSX",
+          "description": "حل التمرين الثاني حول JSX في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JSX في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSX",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSX",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-1-3",
+          "title": "تمرين متقدم: JSX",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JSX.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JSX في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - JSX'\nprint(my_function())",
+          "expected_output": "React - JSX",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم JSX؟",
+        "options": [
+          "تطبيق JSX في React",
+          "تجاهل JSX في React",
+          "إزالة JSX من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JSX هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JSX"
+        }
+      ]
+    },
+    {
+      "id": "react-2",
+      "title": "React: المكونات - الجزء 2",
+      "description": "تعلم المكونات في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المكونات في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المكونات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المكونات في React\nprint('Hello from React - المكونات!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-2-1",
+          "title": "تمرين أساسي: المكونات",
+          "description": "قم بتطبيق ما تعلمته عن المكونات في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المكونات في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-2-2",
+          "title": "تمرين متوسط: المكونات",
+          "description": "حل التمرين الثاني حول المكونات في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المكونات في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-2-3",
+          "title": "تمرين متقدم: المكونات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المكونات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المكونات في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - المكونات'\nprint(my_function())",
+          "expected_output": "React - المكونات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم المكونات؟",
+        "options": [
+          "تطبيق المكونات في React",
+          "تجاهل المكونات في React",
+          "إزالة المكونات من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المكونات هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المكونات"
+        }
+      ]
+    },
+    {
+      "id": "react-3",
+      "title": "React: الحالة - الجزء 3",
+      "description": "تعلم الحالة في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحالة في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحالة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحالة في React\nprint('Hello from React - الحالة!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-3-1",
+          "title": "تمرين أساسي: الحالة",
+          "description": "قم بتطبيق ما تعلمته عن الحالة في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحالة في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحالة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحالة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-3-2",
+          "title": "تمرين متوسط: الحالة",
+          "description": "حل التمرين الثاني حول الحالة في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحالة في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحالة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحالة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-3-3",
+          "title": "تمرين متقدم: الحالة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحالة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحالة في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الحالة'\nprint(my_function())",
+          "expected_output": "React - الحالة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الحالة؟",
+        "options": [
+          "تطبيق الحالة في React",
+          "تجاهل الحالة في React",
+          "إزالة الحالة من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحالة هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحالة"
+        }
+      ]
+    },
+    {
+      "id": "react-4",
+      "title": "React: الخاصية - الجزء 4",
+      "description": "تعلم الخاصية في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخاصية في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخاصية. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخاصية في React\nprint('Hello from React - الخاصية!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-4-1",
+          "title": "تمرين أساسي: الخاصية",
+          "description": "قم بتطبيق ما تعلمته عن الخاصية في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخاصية في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخاصية",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخاصية",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-4-2",
+          "title": "تمرين متوسط: الخاصية",
+          "description": "حل التمرين الثاني حول الخاصية في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخاصية في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخاصية",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخاصية",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-4-3",
+          "title": "تمرين متقدم: الخاصية",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخاصية.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخاصية في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الخاصية'\nprint(my_function())",
+          "expected_output": "React - الخاصية",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الخاصية؟",
+        "options": [
+          "تطبيق الخاصية في React",
+          "تجاهل الخاصية في React",
+          "إزالة الخاصية من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخاصية هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخاصية"
+        }
+      ]
+    },
+    {
+      "id": "react-5",
+      "title": "React: الخطافات - الجزء 5",
+      "description": "تعلم الخطافات في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخطافات في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخطافات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخطافات في React\nprint('Hello from React - الخطافات!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-5-1",
+          "title": "تمرين أساسي: الخطافات",
+          "description": "قم بتطبيق ما تعلمته عن الخطافات في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخطافات في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخطافات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخطافات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-5-2",
+          "title": "تمرين متوسط: الخطافات",
+          "description": "حل التمرين الثاني حول الخطافات في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخطافات في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخطافات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخطافات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-5-3",
+          "title": "تمرين متقدم: الخطافات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخطافات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخطافات في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الخطافات'\nprint(my_function())",
+          "expected_output": "React - الخطافات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الخطافات؟",
+        "options": [
+          "تطبيق الخطافات في React",
+          "تجاهل الخطافات في React",
+          "إزالة الخطافات من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخطافات هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخطافات"
+        }
+      ]
+    },
+    {
+      "id": "react-6",
+      "title": "React: التوجيه - الجزء 6",
+      "description": "تعلم التوجيه في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في React\nprint('Hello from React - التوجيه!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-6-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-6-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-6-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - التوجيه'\nprint(my_function())",
+          "expected_output": "React - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في React",
+          "تجاهل التوجيه في React",
+          "إزالة التوجيه من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "react-7",
+      "title": "React: Redux - الجزء 7",
+      "description": "تعلم Redux في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Redux في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Redux. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Redux في React\nprint('Hello from React - Redux!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-7-1",
+          "title": "تمرين أساسي: Redux",
+          "description": "قم بتطبيق ما تعلمته عن Redux في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Redux في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Redux",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Redux",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-7-2",
+          "title": "تمرين متوسط: Redux",
+          "description": "حل التمرين الثاني حول Redux في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Redux في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Redux",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Redux",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-7-3",
+          "title": "تمرين متقدم: Redux",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Redux.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Redux في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - Redux'\nprint(my_function())",
+          "expected_output": "React - Redux",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم Redux؟",
+        "options": [
+          "تطبيق Redux في React",
+          "تجاهل Redux في React",
+          "إزالة Redux من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Redux هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Redux"
+        }
+      ]
+    },
+    {
+      "id": "react-8",
+      "title": "React: Context - الجزء 8",
+      "description": "تعلم Context في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Context في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Context. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Context في React\nprint('Hello from React - Context!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-8-1",
+          "title": "تمرين أساسي: Context",
+          "description": "قم بتطبيق ما تعلمته عن Context في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Context في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Context",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Context",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-8-2",
+          "title": "تمرين متوسط: Context",
+          "description": "حل التمرين الثاني حول Context في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Context في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Context",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Context",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-8-3",
+          "title": "تمرين متقدم: Context",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Context.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Context في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - Context'\nprint(my_function())",
+          "expected_output": "React - Context",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم Context؟",
+        "options": [
+          "تطبيق Context في React",
+          "تجاهل Context في React",
+          "إزالة Context من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Context هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Context"
+        }
+      ]
+    },
+    {
+      "id": "react-9",
+      "title": "React: HTTP - الجزء 9",
+      "description": "تعلم HTTP في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في React\nprint('Hello from React - HTTP!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-9-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-9-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-9-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - HTTP'\nprint(my_function())",
+          "expected_output": "React - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في React",
+          "تجاهل HTTP في React",
+          "إزالة HTTP من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "react-10",
+      "title": "React: الاختبار - الجزء 10",
+      "description": "تعلم الاختبار في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في React\nprint('Hello from React - الاختبار!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-10-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-10-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-10-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الاختبار'\nprint(my_function())",
+          "expected_output": "React - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في React",
+          "تجاهل الاختبار في React",
+          "إزالة الاختبار من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "react-11",
+      "title": "React: JSX - الجزء 11",
+      "description": "تعلم JSX في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JSX في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JSX. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JSX في React\nprint('Hello from React - JSX!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-11-1",
+          "title": "تمرين أساسي: JSX",
+          "description": "قم بتطبيق ما تعلمته عن JSX في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JSX في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JSX",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JSX",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-11-2",
+          "title": "تمرين متوسط: JSX",
+          "description": "حل التمرين الثاني حول JSX في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JSX في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSX",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSX",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-11-3",
+          "title": "تمرين متقدم: JSX",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JSX.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JSX في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - JSX'\nprint(my_function())",
+          "expected_output": "React - JSX",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم JSX؟",
+        "options": [
+          "تطبيق JSX في React",
+          "تجاهل JSX في React",
+          "إزالة JSX من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JSX هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JSX"
+        }
+      ]
+    },
+    {
+      "id": "react-12",
+      "title": "React: المكونات - الجزء 12",
+      "description": "تعلم المكونات في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المكونات في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المكونات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المكونات في React\nprint('Hello from React - المكونات!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-12-1",
+          "title": "تمرين أساسي: المكونات",
+          "description": "قم بتطبيق ما تعلمته عن المكونات في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المكونات في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-12-2",
+          "title": "تمرين متوسط: المكونات",
+          "description": "حل التمرين الثاني حول المكونات في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المكونات في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-12-3",
+          "title": "تمرين متقدم: المكونات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المكونات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المكونات في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - المكونات'\nprint(my_function())",
+          "expected_output": "React - المكونات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم المكونات؟",
+        "options": [
+          "تطبيق المكونات في React",
+          "تجاهل المكونات في React",
+          "إزالة المكونات من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المكونات هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المكونات"
+        }
+      ]
+    },
+    {
+      "id": "react-13",
+      "title": "React: الحالة - الجزء 13",
+      "description": "تعلم الحالة في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحالة في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحالة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحالة في React\nprint('Hello from React - الحالة!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-13-1",
+          "title": "تمرين أساسي: الحالة",
+          "description": "قم بتطبيق ما تعلمته عن الحالة في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحالة في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحالة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحالة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-13-2",
+          "title": "تمرين متوسط: الحالة",
+          "description": "حل التمرين الثاني حول الحالة في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحالة في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحالة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحالة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-13-3",
+          "title": "تمرين متقدم: الحالة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحالة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحالة في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الحالة'\nprint(my_function())",
+          "expected_output": "React - الحالة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الحالة؟",
+        "options": [
+          "تطبيق الحالة في React",
+          "تجاهل الحالة في React",
+          "إزالة الحالة من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحالة هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحالة"
+        }
+      ]
+    },
+    {
+      "id": "react-14",
+      "title": "React: الخاصية - الجزء 14",
+      "description": "تعلم الخاصية في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخاصية في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخاصية. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخاصية في React\nprint('Hello from React - الخاصية!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-14-1",
+          "title": "تمرين أساسي: الخاصية",
+          "description": "قم بتطبيق ما تعلمته عن الخاصية في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخاصية في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخاصية",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخاصية",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-14-2",
+          "title": "تمرين متوسط: الخاصية",
+          "description": "حل التمرين الثاني حول الخاصية في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخاصية في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخاصية",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخاصية",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-14-3",
+          "title": "تمرين متقدم: الخاصية",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخاصية.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخاصية في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الخاصية'\nprint(my_function())",
+          "expected_output": "React - الخاصية",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الخاصية؟",
+        "options": [
+          "تطبيق الخاصية في React",
+          "تجاهل الخاصية في React",
+          "إزالة الخاصية من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخاصية هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخاصية"
+        }
+      ]
+    },
+    {
+      "id": "react-15",
+      "title": "React: الخطافات - الجزء 15",
+      "description": "تعلم الخطافات في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخطافات في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخطافات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخطافات في React\nprint('Hello from React - الخطافات!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-15-1",
+          "title": "تمرين أساسي: الخطافات",
+          "description": "قم بتطبيق ما تعلمته عن الخطافات في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخطافات في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخطافات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخطافات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-15-2",
+          "title": "تمرين متوسط: الخطافات",
+          "description": "حل التمرين الثاني حول الخطافات في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخطافات في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخطافات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخطافات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-15-3",
+          "title": "تمرين متقدم: الخطافات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخطافات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخطافات في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الخطافات'\nprint(my_function())",
+          "expected_output": "React - الخطافات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الخطافات؟",
+        "options": [
+          "تطبيق الخطافات في React",
+          "تجاهل الخطافات في React",
+          "إزالة الخطافات من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخطافات هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخطافات"
+        }
+      ]
+    },
+    {
+      "id": "react-16",
+      "title": "React: التوجيه - الجزء 16",
+      "description": "تعلم التوجيه في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في React\nprint('Hello from React - التوجيه!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-16-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-16-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-16-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - التوجيه'\nprint(my_function())",
+          "expected_output": "React - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في React",
+          "تجاهل التوجيه في React",
+          "إزالة التوجيه من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "react-17",
+      "title": "React: Redux - الجزء 17",
+      "description": "تعلم Redux في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Redux في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Redux. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Redux في React\nprint('Hello from React - Redux!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-17-1",
+          "title": "تمرين أساسي: Redux",
+          "description": "قم بتطبيق ما تعلمته عن Redux في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Redux في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Redux",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Redux",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-17-2",
+          "title": "تمرين متوسط: Redux",
+          "description": "حل التمرين الثاني حول Redux في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Redux في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Redux",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Redux",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-17-3",
+          "title": "تمرين متقدم: Redux",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Redux.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Redux في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - Redux'\nprint(my_function())",
+          "expected_output": "React - Redux",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم Redux؟",
+        "options": [
+          "تطبيق Redux في React",
+          "تجاهل Redux في React",
+          "إزالة Redux من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Redux هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Redux"
+        }
+      ]
+    },
+    {
+      "id": "react-18",
+      "title": "React: Context - الجزء 18",
+      "description": "تعلم Context في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Context في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Context. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Context في React\nprint('Hello from React - Context!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-18-1",
+          "title": "تمرين أساسي: Context",
+          "description": "قم بتطبيق ما تعلمته عن Context في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Context في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Context",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Context",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-18-2",
+          "title": "تمرين متوسط: Context",
+          "description": "حل التمرين الثاني حول Context في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Context في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Context",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Context",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-18-3",
+          "title": "تمرين متقدم: Context",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Context.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Context في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - Context'\nprint(my_function())",
+          "expected_output": "React - Context",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم Context؟",
+        "options": [
+          "تطبيق Context في React",
+          "تجاهل Context في React",
+          "إزالة Context من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Context هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Context"
+        }
+      ]
+    },
+    {
+      "id": "react-19",
+      "title": "React: HTTP - الجزء 19",
+      "description": "تعلم HTTP في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في React\nprint('Hello from React - HTTP!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-19-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-19-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-19-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - HTTP'\nprint(my_function())",
+          "expected_output": "React - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في React",
+          "تجاهل HTTP في React",
+          "إزالة HTTP من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "react-20",
+      "title": "React: الاختبار - الجزء 20",
+      "description": "تعلم الاختبار في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في React\nprint('Hello from React - الاختبار!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-20-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-20-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-20-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الاختبار'\nprint(my_function())",
+          "expected_output": "React - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في React",
+          "تجاهل الاختبار في React",
+          "إزالة الاختبار من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "react-21",
+      "title": "React: JSX - الجزء 21",
+      "description": "تعلم JSX في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JSX في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JSX. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JSX في React\nprint('Hello from React - JSX!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-21-1",
+          "title": "تمرين أساسي: JSX",
+          "description": "قم بتطبيق ما تعلمته عن JSX في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JSX في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JSX",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JSX",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-21-2",
+          "title": "تمرين متوسط: JSX",
+          "description": "حل التمرين الثاني حول JSX في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JSX في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSX",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSX",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-21-3",
+          "title": "تمرين متقدم: JSX",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JSX.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JSX في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - JSX'\nprint(my_function())",
+          "expected_output": "React - JSX",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم JSX؟",
+        "options": [
+          "تطبيق JSX في React",
+          "تجاهل JSX في React",
+          "إزالة JSX من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JSX هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JSX"
+        }
+      ]
+    },
+    {
+      "id": "react-22",
+      "title": "React: المكونات - الجزء 22",
+      "description": "تعلم المكونات في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المكونات في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المكونات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المكونات في React\nprint('Hello from React - المكونات!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-22-1",
+          "title": "تمرين أساسي: المكونات",
+          "description": "قم بتطبيق ما تعلمته عن المكونات في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المكونات في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-22-2",
+          "title": "تمرين متوسط: المكونات",
+          "description": "حل التمرين الثاني حول المكونات في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المكونات في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-22-3",
+          "title": "تمرين متقدم: المكونات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المكونات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المكونات في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - المكونات'\nprint(my_function())",
+          "expected_output": "React - المكونات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم المكونات؟",
+        "options": [
+          "تطبيق المكونات في React",
+          "تجاهل المكونات في React",
+          "إزالة المكونات من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المكونات هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المكونات"
+        }
+      ]
+    },
+    {
+      "id": "react-23",
+      "title": "React: الحالة - الجزء 23",
+      "description": "تعلم الحالة في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحالة في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحالة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحالة في React\nprint('Hello from React - الحالة!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-23-1",
+          "title": "تمرين أساسي: الحالة",
+          "description": "قم بتطبيق ما تعلمته عن الحالة في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحالة في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحالة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحالة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-23-2",
+          "title": "تمرين متوسط: الحالة",
+          "description": "حل التمرين الثاني حول الحالة في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحالة في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحالة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحالة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-23-3",
+          "title": "تمرين متقدم: الحالة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحالة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحالة في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الحالة'\nprint(my_function())",
+          "expected_output": "React - الحالة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الحالة؟",
+        "options": [
+          "تطبيق الحالة في React",
+          "تجاهل الحالة في React",
+          "إزالة الحالة من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحالة هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحالة"
+        }
+      ]
+    },
+    {
+      "id": "react-24",
+      "title": "React: الخاصية - الجزء 24",
+      "description": "تعلم الخاصية في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخاصية في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخاصية. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخاصية في React\nprint('Hello from React - الخاصية!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-24-1",
+          "title": "تمرين أساسي: الخاصية",
+          "description": "قم بتطبيق ما تعلمته عن الخاصية في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخاصية في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخاصية",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخاصية",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-24-2",
+          "title": "تمرين متوسط: الخاصية",
+          "description": "حل التمرين الثاني حول الخاصية في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخاصية في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخاصية",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخاصية",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-24-3",
+          "title": "تمرين متقدم: الخاصية",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخاصية.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخاصية في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الخاصية'\nprint(my_function())",
+          "expected_output": "React - الخاصية",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الخاصية؟",
+        "options": [
+          "تطبيق الخاصية في React",
+          "تجاهل الخاصية في React",
+          "إزالة الخاصية من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخاصية هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخاصية"
+        }
+      ]
+    },
+    {
+      "id": "react-25",
+      "title": "React: الخطافات - الجزء 25",
+      "description": "تعلم الخطافات في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخطافات في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخطافات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخطافات في React\nprint('Hello from React - الخطافات!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-25-1",
+          "title": "تمرين أساسي: الخطافات",
+          "description": "قم بتطبيق ما تعلمته عن الخطافات في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخطافات في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخطافات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخطافات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-25-2",
+          "title": "تمرين متوسط: الخطافات",
+          "description": "حل التمرين الثاني حول الخطافات في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخطافات في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخطافات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخطافات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-25-3",
+          "title": "تمرين متقدم: الخطافات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخطافات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخطافات في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الخطافات'\nprint(my_function())",
+          "expected_output": "React - الخطافات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الخطافات؟",
+        "options": [
+          "تطبيق الخطافات في React",
+          "تجاهل الخطافات في React",
+          "إزالة الخطافات من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخطافات هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخطافات"
+        }
+      ]
+    },
+    {
+      "id": "react-26",
+      "title": "React: التوجيه - الجزء 26",
+      "description": "تعلم التوجيه في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في React\nprint('Hello from React - التوجيه!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-26-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-26-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-26-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - التوجيه'\nprint(my_function())",
+          "expected_output": "React - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في React",
+          "تجاهل التوجيه في React",
+          "إزالة التوجيه من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "react-27",
+      "title": "React: Redux - الجزء 27",
+      "description": "تعلم Redux في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Redux في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Redux. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Redux في React\nprint('Hello from React - Redux!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-27-1",
+          "title": "تمرين أساسي: Redux",
+          "description": "قم بتطبيق ما تعلمته عن Redux في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Redux في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Redux",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Redux",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-27-2",
+          "title": "تمرين متوسط: Redux",
+          "description": "حل التمرين الثاني حول Redux في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Redux في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Redux",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Redux",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-27-3",
+          "title": "تمرين متقدم: Redux",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Redux.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Redux في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - Redux'\nprint(my_function())",
+          "expected_output": "React - Redux",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم Redux؟",
+        "options": [
+          "تطبيق Redux في React",
+          "تجاهل Redux في React",
+          "إزالة Redux من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Redux هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Redux"
+        }
+      ]
+    },
+    {
+      "id": "react-28",
+      "title": "React: Context - الجزء 28",
+      "description": "تعلم Context في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Context في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Context. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Context في React\nprint('Hello from React - Context!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-28-1",
+          "title": "تمرين أساسي: Context",
+          "description": "قم بتطبيق ما تعلمته عن Context في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Context في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Context",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Context",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-28-2",
+          "title": "تمرين متوسط: Context",
+          "description": "حل التمرين الثاني حول Context في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Context في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Context",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Context",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-28-3",
+          "title": "تمرين متقدم: Context",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Context.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Context في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - Context'\nprint(my_function())",
+          "expected_output": "React - Context",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم Context؟",
+        "options": [
+          "تطبيق Context في React",
+          "تجاهل Context في React",
+          "إزالة Context من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Context هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Context"
+        }
+      ]
+    },
+    {
+      "id": "react-29",
+      "title": "React: HTTP - الجزء 29",
+      "description": "تعلم HTTP في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في React\nprint('Hello from React - HTTP!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-29-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-29-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-29-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - HTTP'\nprint(my_function())",
+          "expected_output": "React - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في React",
+          "تجاهل HTTP في React",
+          "إزالة HTTP من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "react-30",
+      "title": "React: الاختبار - الجزء 30",
+      "description": "تعلم الاختبار في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في React\nprint('Hello from React - الاختبار!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-30-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-30-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-30-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الاختبار'\nprint(my_function())",
+          "expected_output": "React - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في React",
+          "تجاهل الاختبار في React",
+          "إزالة الاختبار من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "react-31",
+      "title": "React: JSX - الجزء 31",
+      "description": "تعلم JSX في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JSX في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JSX. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JSX في React\nprint('Hello from React - JSX!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-31-1",
+          "title": "تمرين أساسي: JSX",
+          "description": "قم بتطبيق ما تعلمته عن JSX في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JSX في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JSX",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JSX",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-31-2",
+          "title": "تمرين متوسط: JSX",
+          "description": "حل التمرين الثاني حول JSX في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JSX في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSX",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSX",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-31-3",
+          "title": "تمرين متقدم: JSX",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JSX.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JSX في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - JSX'\nprint(my_function())",
+          "expected_output": "React - JSX",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم JSX؟",
+        "options": [
+          "تطبيق JSX في React",
+          "تجاهل JSX في React",
+          "إزالة JSX من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JSX هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JSX"
+        }
+      ]
+    },
+    {
+      "id": "react-32",
+      "title": "React: المكونات - الجزء 32",
+      "description": "تعلم المكونات في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المكونات في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المكونات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المكونات في React\nprint('Hello from React - المكونات!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-32-1",
+          "title": "تمرين أساسي: المكونات",
+          "description": "قم بتطبيق ما تعلمته عن المكونات في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المكونات في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-32-2",
+          "title": "تمرين متوسط: المكونات",
+          "description": "حل التمرين الثاني حول المكونات في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المكونات في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-32-3",
+          "title": "تمرين متقدم: المكونات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المكونات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المكونات في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - المكونات'\nprint(my_function())",
+          "expected_output": "React - المكونات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم المكونات؟",
+        "options": [
+          "تطبيق المكونات في React",
+          "تجاهل المكونات في React",
+          "إزالة المكونات من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المكونات هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المكونات"
+        }
+      ]
+    },
+    {
+      "id": "react-33",
+      "title": "React: الحالة - الجزء 33",
+      "description": "تعلم الحالة في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحالة في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحالة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحالة في React\nprint('Hello from React - الحالة!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-33-1",
+          "title": "تمرين أساسي: الحالة",
+          "description": "قم بتطبيق ما تعلمته عن الحالة في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحالة في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحالة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحالة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-33-2",
+          "title": "تمرين متوسط: الحالة",
+          "description": "حل التمرين الثاني حول الحالة في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحالة في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحالة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحالة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-33-3",
+          "title": "تمرين متقدم: الحالة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحالة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحالة في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الحالة'\nprint(my_function())",
+          "expected_output": "React - الحالة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الحالة؟",
+        "options": [
+          "تطبيق الحالة في React",
+          "تجاهل الحالة في React",
+          "إزالة الحالة من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحالة هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحالة"
+        }
+      ]
+    },
+    {
+      "id": "react-34",
+      "title": "React: الخاصية - الجزء 34",
+      "description": "تعلم الخاصية في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخاصية في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخاصية. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخاصية في React\nprint('Hello from React - الخاصية!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-34-1",
+          "title": "تمرين أساسي: الخاصية",
+          "description": "قم بتطبيق ما تعلمته عن الخاصية في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخاصية في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخاصية",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخاصية",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-34-2",
+          "title": "تمرين متوسط: الخاصية",
+          "description": "حل التمرين الثاني حول الخاصية في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخاصية في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخاصية",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخاصية",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-34-3",
+          "title": "تمرين متقدم: الخاصية",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخاصية.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخاصية في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الخاصية'\nprint(my_function())",
+          "expected_output": "React - الخاصية",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الخاصية؟",
+        "options": [
+          "تطبيق الخاصية في React",
+          "تجاهل الخاصية في React",
+          "إزالة الخاصية من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخاصية هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخاصية"
+        }
+      ]
+    },
+    {
+      "id": "react-35",
+      "title": "React: الخطافات - الجزء 35",
+      "description": "تعلم الخطافات في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخطافات في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخطافات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخطافات في React\nprint('Hello from React - الخطافات!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-35-1",
+          "title": "تمرين أساسي: الخطافات",
+          "description": "قم بتطبيق ما تعلمته عن الخطافات في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخطافات في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخطافات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخطافات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-35-2",
+          "title": "تمرين متوسط: الخطافات",
+          "description": "حل التمرين الثاني حول الخطافات في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخطافات في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخطافات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخطافات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-35-3",
+          "title": "تمرين متقدم: الخطافات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخطافات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخطافات في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الخطافات'\nprint(my_function())",
+          "expected_output": "React - الخطافات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الخطافات؟",
+        "options": [
+          "تطبيق الخطافات في React",
+          "تجاهل الخطافات في React",
+          "إزالة الخطافات من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخطافات هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخطافات"
+        }
+      ]
+    },
+    {
+      "id": "react-36",
+      "title": "React: التوجيه - الجزء 36",
+      "description": "تعلم التوجيه في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في React\nprint('Hello from React - التوجيه!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-36-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-36-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-36-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - التوجيه'\nprint(my_function())",
+          "expected_output": "React - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في React",
+          "تجاهل التوجيه في React",
+          "إزالة التوجيه من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "react-37",
+      "title": "React: Redux - الجزء 37",
+      "description": "تعلم Redux في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Redux في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Redux. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Redux في React\nprint('Hello from React - Redux!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-37-1",
+          "title": "تمرين أساسي: Redux",
+          "description": "قم بتطبيق ما تعلمته عن Redux في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Redux في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Redux",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Redux",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-37-2",
+          "title": "تمرين متوسط: Redux",
+          "description": "حل التمرين الثاني حول Redux في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Redux في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Redux",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Redux",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-37-3",
+          "title": "تمرين متقدم: Redux",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Redux.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Redux في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - Redux'\nprint(my_function())",
+          "expected_output": "React - Redux",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم Redux؟",
+        "options": [
+          "تطبيق Redux في React",
+          "تجاهل Redux في React",
+          "إزالة Redux من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Redux هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Redux"
+        }
+      ]
+    },
+    {
+      "id": "react-38",
+      "title": "React: Context - الجزء 38",
+      "description": "تعلم Context في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Context في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Context. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Context في React\nprint('Hello from React - Context!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-38-1",
+          "title": "تمرين أساسي: Context",
+          "description": "قم بتطبيق ما تعلمته عن Context في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Context في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Context",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Context",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-38-2",
+          "title": "تمرين متوسط: Context",
+          "description": "حل التمرين الثاني حول Context في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Context في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Context",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Context",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-38-3",
+          "title": "تمرين متقدم: Context",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Context.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Context في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - Context'\nprint(my_function())",
+          "expected_output": "React - Context",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم Context؟",
+        "options": [
+          "تطبيق Context في React",
+          "تجاهل Context في React",
+          "إزالة Context من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Context هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Context"
+        }
+      ]
+    },
+    {
+      "id": "react-39",
+      "title": "React: HTTP - الجزء 39",
+      "description": "تعلم HTTP في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في React\nprint('Hello from React - HTTP!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-39-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-39-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-39-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - HTTP'\nprint(my_function())",
+          "expected_output": "React - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في React",
+          "تجاهل HTTP في React",
+          "إزالة HTTP من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "react-40",
+      "title": "React: الاختبار - الجزء 40",
+      "description": "تعلم الاختبار في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في React\nprint('Hello from React - الاختبار!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-40-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-40-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-40-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الاختبار'\nprint(my_function())",
+          "expected_output": "React - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في React",
+          "تجاهل الاختبار في React",
+          "إزالة الاختبار من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "react-41",
+      "title": "React: JSX - الجزء 41",
+      "description": "تعلم JSX في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JSX في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JSX. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JSX في React\nprint('Hello from React - JSX!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-41-1",
+          "title": "تمرين أساسي: JSX",
+          "description": "قم بتطبيق ما تعلمته عن JSX في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JSX في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JSX",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JSX",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-41-2",
+          "title": "تمرين متوسط: JSX",
+          "description": "حل التمرين الثاني حول JSX في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JSX في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSX",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSX",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-41-3",
+          "title": "تمرين متقدم: JSX",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JSX.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JSX في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - JSX'\nprint(my_function())",
+          "expected_output": "React - JSX",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم JSX؟",
+        "options": [
+          "تطبيق JSX في React",
+          "تجاهل JSX في React",
+          "إزالة JSX من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JSX هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JSX"
+        }
+      ]
+    },
+    {
+      "id": "react-42",
+      "title": "React: المكونات - الجزء 42",
+      "description": "تعلم المكونات في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المكونات في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المكونات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المكونات في React\nprint('Hello from React - المكونات!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-42-1",
+          "title": "تمرين أساسي: المكونات",
+          "description": "قم بتطبيق ما تعلمته عن المكونات في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المكونات في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-42-2",
+          "title": "تمرين متوسط: المكونات",
+          "description": "حل التمرين الثاني حول المكونات في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المكونات في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-42-3",
+          "title": "تمرين متقدم: المكونات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المكونات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المكونات في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - المكونات'\nprint(my_function())",
+          "expected_output": "React - المكونات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم المكونات؟",
+        "options": [
+          "تطبيق المكونات في React",
+          "تجاهل المكونات في React",
+          "إزالة المكونات من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المكونات هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المكونات"
+        }
+      ]
+    },
+    {
+      "id": "react-43",
+      "title": "React: الحالة - الجزء 43",
+      "description": "تعلم الحالة في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحالة في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحالة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحالة في React\nprint('Hello from React - الحالة!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-43-1",
+          "title": "تمرين أساسي: الحالة",
+          "description": "قم بتطبيق ما تعلمته عن الحالة في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحالة في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحالة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحالة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-43-2",
+          "title": "تمرين متوسط: الحالة",
+          "description": "حل التمرين الثاني حول الحالة في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحالة في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحالة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحالة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-43-3",
+          "title": "تمرين متقدم: الحالة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحالة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحالة في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الحالة'\nprint(my_function())",
+          "expected_output": "React - الحالة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الحالة؟",
+        "options": [
+          "تطبيق الحالة في React",
+          "تجاهل الحالة في React",
+          "إزالة الحالة من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحالة هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحالة"
+        }
+      ]
+    },
+    {
+      "id": "react-44",
+      "title": "React: الخاصية - الجزء 44",
+      "description": "تعلم الخاصية في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخاصية في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخاصية. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخاصية في React\nprint('Hello from React - الخاصية!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-44-1",
+          "title": "تمرين أساسي: الخاصية",
+          "description": "قم بتطبيق ما تعلمته عن الخاصية في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخاصية في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخاصية",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخاصية",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-44-2",
+          "title": "تمرين متوسط: الخاصية",
+          "description": "حل التمرين الثاني حول الخاصية في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخاصية في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخاصية",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخاصية",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-44-3",
+          "title": "تمرين متقدم: الخاصية",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخاصية.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخاصية في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الخاصية'\nprint(my_function())",
+          "expected_output": "React - الخاصية",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الخاصية؟",
+        "options": [
+          "تطبيق الخاصية في React",
+          "تجاهل الخاصية في React",
+          "إزالة الخاصية من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخاصية هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخاصية"
+        }
+      ]
+    },
+    {
+      "id": "react-45",
+      "title": "React: الخطافات - الجزء 45",
+      "description": "تعلم الخطافات في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخطافات في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخطافات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخطافات في React\nprint('Hello from React - الخطافات!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-45-1",
+          "title": "تمرين أساسي: الخطافات",
+          "description": "قم بتطبيق ما تعلمته عن الخطافات في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخطافات في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخطافات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخطافات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-45-2",
+          "title": "تمرين متوسط: الخطافات",
+          "description": "حل التمرين الثاني حول الخطافات في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخطافات في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخطافات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخطافات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-45-3",
+          "title": "تمرين متقدم: الخطافات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخطافات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخطافات في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الخطافات'\nprint(my_function())",
+          "expected_output": "React - الخطافات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الخطافات؟",
+        "options": [
+          "تطبيق الخطافات في React",
+          "تجاهل الخطافات في React",
+          "إزالة الخطافات من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخطافات هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخطافات"
+        }
+      ]
+    },
+    {
+      "id": "react-46",
+      "title": "React: التوجيه - الجزء 46",
+      "description": "تعلم التوجيه في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في React\nprint('Hello from React - التوجيه!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-46-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-46-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-46-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - التوجيه'\nprint(my_function())",
+          "expected_output": "React - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في React",
+          "تجاهل التوجيه في React",
+          "إزالة التوجيه من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "react-47",
+      "title": "React: Redux - الجزء 47",
+      "description": "تعلم Redux في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Redux في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Redux. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Redux في React\nprint('Hello from React - Redux!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-47-1",
+          "title": "تمرين أساسي: Redux",
+          "description": "قم بتطبيق ما تعلمته عن Redux في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Redux في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Redux",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Redux",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-47-2",
+          "title": "تمرين متوسط: Redux",
+          "description": "حل التمرين الثاني حول Redux في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Redux في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Redux",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Redux",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-47-3",
+          "title": "تمرين متقدم: Redux",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Redux.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Redux في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - Redux'\nprint(my_function())",
+          "expected_output": "React - Redux",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم Redux؟",
+        "options": [
+          "تطبيق Redux في React",
+          "تجاهل Redux في React",
+          "إزالة Redux من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Redux هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Redux"
+        }
+      ]
+    },
+    {
+      "id": "react-48",
+      "title": "React: Context - الجزء 48",
+      "description": "تعلم Context في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Context في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Context. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Context في React\nprint('Hello from React - Context!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-48-1",
+          "title": "تمرين أساسي: Context",
+          "description": "قم بتطبيق ما تعلمته عن Context في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Context في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Context",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Context",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-48-2",
+          "title": "تمرين متوسط: Context",
+          "description": "حل التمرين الثاني حول Context في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Context في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Context",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Context",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-48-3",
+          "title": "تمرين متقدم: Context",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Context.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Context في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - Context'\nprint(my_function())",
+          "expected_output": "React - Context",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم Context؟",
+        "options": [
+          "تطبيق Context في React",
+          "تجاهل Context في React",
+          "إزالة Context من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Context هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Context"
+        }
+      ]
+    },
+    {
+      "id": "react-49",
+      "title": "React: HTTP - الجزء 49",
+      "description": "تعلم HTTP في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في React\nprint('Hello from React - HTTP!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-49-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-49-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-49-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - HTTP'\nprint(my_function())",
+          "expected_output": "React - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في React",
+          "تجاهل HTTP في React",
+          "إزالة HTTP من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "react-50",
+      "title": "React: الاختبار - الجزء 50",
+      "description": "تعلم الاختبار في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في React\nprint('Hello from React - الاختبار!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-50-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-50-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-50-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الاختبار'\nprint(my_function())",
+          "expected_output": "React - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في React",
+          "تجاهل الاختبار في React",
+          "إزالة الاختبار من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "react-51",
+      "title": "React: JSX - الجزء 51",
+      "description": "تعلم JSX في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JSX في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JSX. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JSX في React\nprint('Hello from React - JSX!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-51-1",
+          "title": "تمرين أساسي: JSX",
+          "description": "قم بتطبيق ما تعلمته عن JSX في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JSX في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JSX",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JSX",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-51-2",
+          "title": "تمرين متوسط: JSX",
+          "description": "حل التمرين الثاني حول JSX في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JSX في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSX",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JSX",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-51-3",
+          "title": "تمرين متقدم: JSX",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JSX.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JSX في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - JSX'\nprint(my_function())",
+          "expected_output": "React - JSX",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم JSX؟",
+        "options": [
+          "تطبيق JSX في React",
+          "تجاهل JSX في React",
+          "إزالة JSX من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JSX هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JSX"
+        }
+      ]
+    },
+    {
+      "id": "react-52",
+      "title": "React: المكونات - الجزء 52",
+      "description": "تعلم المكونات في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المكونات في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المكونات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المكونات في React\nprint('Hello from React - المكونات!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-52-1",
+          "title": "تمرين أساسي: المكونات",
+          "description": "قم بتطبيق ما تعلمته عن المكونات في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المكونات في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المكونات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-52-2",
+          "title": "تمرين متوسط: المكونات",
+          "description": "حل التمرين الثاني حول المكونات في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المكونات في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المكونات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-52-3",
+          "title": "تمرين متقدم: المكونات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المكونات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المكونات في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - المكونات'\nprint(my_function())",
+          "expected_output": "React - المكونات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم المكونات؟",
+        "options": [
+          "تطبيق المكونات في React",
+          "تجاهل المكونات في React",
+          "إزالة المكونات من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المكونات هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المكونات"
+        }
+      ]
+    },
+    {
+      "id": "react-53",
+      "title": "React: الحالة - الجزء 53",
+      "description": "تعلم الحالة في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحالة في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحالة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحالة في React\nprint('Hello from React - الحالة!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-53-1",
+          "title": "تمرين أساسي: الحالة",
+          "description": "قم بتطبيق ما تعلمته عن الحالة في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحالة في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحالة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحالة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-53-2",
+          "title": "تمرين متوسط: الحالة",
+          "description": "حل التمرين الثاني حول الحالة في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحالة في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحالة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحالة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-53-3",
+          "title": "تمرين متقدم: الحالة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحالة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحالة في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الحالة'\nprint(my_function())",
+          "expected_output": "React - الحالة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الحالة؟",
+        "options": [
+          "تطبيق الحالة في React",
+          "تجاهل الحالة في React",
+          "إزالة الحالة من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحالة هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحالة"
+        }
+      ]
+    },
+    {
+      "id": "react-54",
+      "title": "React: الخاصية - الجزء 54",
+      "description": "تعلم الخاصية في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخاصية في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخاصية. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخاصية في React\nprint('Hello from React - الخاصية!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-54-1",
+          "title": "تمرين أساسي: الخاصية",
+          "description": "قم بتطبيق ما تعلمته عن الخاصية في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخاصية في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخاصية",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخاصية",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-54-2",
+          "title": "تمرين متوسط: الخاصية",
+          "description": "حل التمرين الثاني حول الخاصية في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخاصية في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخاصية",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخاصية",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-54-3",
+          "title": "تمرين متقدم: الخاصية",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخاصية.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخاصية في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الخاصية'\nprint(my_function())",
+          "expected_output": "React - الخاصية",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الخاصية؟",
+        "options": [
+          "تطبيق الخاصية في React",
+          "تجاهل الخاصية في React",
+          "إزالة الخاصية من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخاصية هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخاصية"
+        }
+      ]
+    },
+    {
+      "id": "react-55",
+      "title": "React: الخطافات - الجزء 55",
+      "description": "تعلم الخطافات في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الخطافات في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الخطافات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الخطافات في React\nprint('Hello from React - الخطافات!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-55-1",
+          "title": "تمرين أساسي: الخطافات",
+          "description": "قم بتطبيق ما تعلمته عن الخطافات في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الخطافات في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الخطافات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الخطافات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-55-2",
+          "title": "تمرين متوسط: الخطافات",
+          "description": "حل التمرين الثاني حول الخطافات في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الخطافات في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخطافات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الخطافات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-55-3",
+          "title": "تمرين متقدم: الخطافات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الخطافات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الخطافات في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الخطافات'\nprint(my_function())",
+          "expected_output": "React - الخطافات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الخطافات؟",
+        "options": [
+          "تطبيق الخطافات في React",
+          "تجاهل الخطافات في React",
+          "إزالة الخطافات من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الخطافات هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الخطافات"
+        }
+      ]
+    },
+    {
+      "id": "react-56",
+      "title": "React: التوجيه - الجزء 56",
+      "description": "تعلم التوجيه في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في React\nprint('Hello from React - التوجيه!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-56-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-56-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-56-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - التوجيه'\nprint(my_function())",
+          "expected_output": "React - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في React",
+          "تجاهل التوجيه في React",
+          "إزالة التوجيه من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "react-57",
+      "title": "React: Redux - الجزء 57",
+      "description": "تعلم Redux في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Redux في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Redux. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Redux في React\nprint('Hello from React - Redux!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-57-1",
+          "title": "تمرين أساسي: Redux",
+          "description": "قم بتطبيق ما تعلمته عن Redux في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Redux في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Redux",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Redux",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-57-2",
+          "title": "تمرين متوسط: Redux",
+          "description": "حل التمرين الثاني حول Redux في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Redux في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Redux",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Redux",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-57-3",
+          "title": "تمرين متقدم: Redux",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Redux.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Redux في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - Redux'\nprint(my_function())",
+          "expected_output": "React - Redux",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم Redux؟",
+        "options": [
+          "تطبيق Redux في React",
+          "تجاهل Redux في React",
+          "إزالة Redux من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Redux هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Redux"
+        }
+      ]
+    },
+    {
+      "id": "react-58",
+      "title": "React: Context - الجزء 58",
+      "description": "تعلم Context في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Context في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Context. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Context في React\nprint('Hello from React - Context!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-58-1",
+          "title": "تمرين أساسي: Context",
+          "description": "قم بتطبيق ما تعلمته عن Context في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Context في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Context",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Context",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-58-2",
+          "title": "تمرين متوسط: Context",
+          "description": "حل التمرين الثاني حول Context في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Context في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Context",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Context",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-58-3",
+          "title": "تمرين متقدم: Context",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Context.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Context في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - Context'\nprint(my_function())",
+          "expected_output": "React - Context",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم Context؟",
+        "options": [
+          "تطبيق Context في React",
+          "تجاهل Context في React",
+          "إزالة Context من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Context هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Context"
+        }
+      ]
+    },
+    {
+      "id": "react-59",
+      "title": "React: HTTP - الجزء 59",
+      "description": "تعلم HTTP في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HTTP في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HTTP. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HTTP في React\nprint('Hello from React - HTTP!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-59-1",
+          "title": "تمرين أساسي: HTTP",
+          "description": "قم بتطبيق ما تعلمته عن HTTP في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HTTP في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HTTP",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-59-2",
+          "title": "تمرين متوسط: HTTP",
+          "description": "حل التمرين الثاني حول HTTP في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HTTP في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HTTP",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-59-3",
+          "title": "تمرين متقدم: HTTP",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HTTP.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HTTP في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - HTTP'\nprint(my_function())",
+          "expected_output": "React - HTTP",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم HTTP؟",
+        "options": [
+          "تطبيق HTTP في React",
+          "تجاهل HTTP في React",
+          "إزالة HTTP من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HTTP هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HTTP"
+        }
+      ]
+    },
+    {
+      "id": "react-60",
+      "title": "React: الاختبار - الجزء 60",
+      "description": "تعلم الاختبار في React بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في React. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في React\nprint('Hello from React - الاختبار!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-react-60-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في React. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في React. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-react-60-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في React. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في React. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود React هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-react-60-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في React.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'React - الاختبار'\nprint(my_function())",
+          "expected_output": "React - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في React، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في React",
+          "تجاهل الاختبار في React",
+          "إزالة الاختبار من React",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في React وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    }
+  ]
+}

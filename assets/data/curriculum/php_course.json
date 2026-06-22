@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "php-1",
+      "title": "PHP: المتغيرات - الجزء 1",
+      "description": "تعلم المتغيرات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في PHP\nprint('Hello from PHP - المتغيرات!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-1-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-1-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-1-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - المتغيرات'\nprint(my_function())",
+          "expected_output": "PHP - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في PHP",
+          "تجاهل المتغيرات في PHP",
+          "إزالة المتغيرات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "php-2",
+      "title": "PHP: الدوال - الجزء 2",
+      "description": "تعلم الدوال في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في PHP\nprint('Hello from PHP - الدوال!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-2-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-2-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-2-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الدوال'\nprint(my_function())",
+          "expected_output": "PHP - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في PHP",
+          "تجاهل الدوال في PHP",
+          "إزالة الدوال من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "php-3",
+      "title": "PHP: المصفوفات - الجزء 3",
+      "description": "تعلم المصفوفات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في PHP\nprint('Hello from PHP - المصفوفات!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-3-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-3-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-3-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - المصفوفات'\nprint(my_function())",
+          "expected_output": "PHP - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في PHP",
+          "تجاهل المصفوفات في PHP",
+          "إزالة المصفوفات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "php-4",
+      "title": "PHP: الكلاسات - الجزء 4",
+      "description": "تعلم الكلاسات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في PHP\nprint('Hello from PHP - الكلاسات!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-4-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-4-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-4-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الكلاسات'\nprint(my_function())",
+          "expected_output": "PHP - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في PHP",
+          "تجاهل الكلاسات في PHP",
+          "إزالة الكلاسات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "php-5",
+      "title": "PHP: PDO - الجزء 5",
+      "description": "تعلم PDO في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس PDO في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن PDO. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ PDO في PHP\nprint('Hello from PHP - PDO!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-5-1",
+          "title": "تمرين أساسي: PDO",
+          "description": "قم بتطبيق ما تعلمته عن PDO في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن PDO في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن PDO",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن PDO",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-5-2",
+          "title": "تمرين متوسط: PDO",
+          "description": "حل التمرين الثاني حول PDO في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول PDO في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن PDO",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن PDO",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-5-3",
+          "title": "تمرين متقدم: PDO",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ PDO.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم PDO في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - PDO'\nprint(my_function())",
+          "expected_output": "PHP - PDO",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم PDO؟",
+        "options": [
+          "تطبيق PDO في PHP",
+          "تجاهل PDO في PHP",
+          "إزالة PDO من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم PDO هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن PDO"
+        }
+      ]
+    },
+    {
+      "id": "php-6",
+      "title": "PHP: Laravel - الجزء 6",
+      "description": "تعلم Laravel في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Laravel في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Laravel. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Laravel في PHP\nprint('Hello from PHP - Laravel!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-6-1",
+          "title": "تمرين أساسي: Laravel",
+          "description": "قم بتطبيق ما تعلمته عن Laravel في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Laravel في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Laravel",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Laravel",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-6-2",
+          "title": "تمرين متوسط: Laravel",
+          "description": "حل التمرين الثاني حول Laravel في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Laravel في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Laravel",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Laravel",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-6-3",
+          "title": "تمرين متقدم: Laravel",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Laravel.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Laravel في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - Laravel'\nprint(my_function())",
+          "expected_output": "PHP - Laravel",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم Laravel؟",
+        "options": [
+          "تطبيق Laravel في PHP",
+          "تجاهل Laravel في PHP",
+          "إزالة Laravel من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Laravel هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Laravel"
+        }
+      ]
+    },
+    {
+      "id": "php-7",
+      "title": "PHP: WordPress - الجزء 7",
+      "description": "تعلم WordPress في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس WordPress في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن WordPress. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ WordPress في PHP\nprint('Hello from PHP - WordPress!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-7-1",
+          "title": "تمرين أساسي: WordPress",
+          "description": "قم بتطبيق ما تعلمته عن WordPress في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن WordPress في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن WordPress",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن WordPress",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-7-2",
+          "title": "تمرين متوسط: WordPress",
+          "description": "حل التمرين الثاني حول WordPress في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول WordPress في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WordPress",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WordPress",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-7-3",
+          "title": "تمرين متقدم: WordPress",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ WordPress.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم WordPress في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - WordPress'\nprint(my_function())",
+          "expected_output": "PHP - WordPress",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم WordPress؟",
+        "options": [
+          "تطبيق WordPress في PHP",
+          "تجاهل WordPress في PHP",
+          "إزالة WordPress من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم WordPress هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن WordPress"
+        }
+      ]
+    },
+    {
+      "id": "php-8",
+      "title": "PHP: الأمان - الجزء 8",
+      "description": "تعلم الأمان في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في PHP\nprint('Hello from PHP - الأمان!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-8-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-8-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-8-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الأمان'\nprint(my_function())",
+          "expected_output": "PHP - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في PHP",
+          "تجاهل الأمان في PHP",
+          "إزالة الأمان من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "php-9",
+      "title": "PHP: API - الجزء 9",
+      "description": "تعلم API في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في PHP\nprint('Hello from PHP - API!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-9-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-9-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-9-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - API'\nprint(my_function())",
+          "expected_output": "PHP - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في PHP",
+          "تجاهل API في PHP",
+          "إزالة API من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "php-10",
+      "title": "PHP: الاختبار - الجزء 10",
+      "description": "تعلم الاختبار في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في PHP\nprint('Hello from PHP - الاختبار!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-10-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-10-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-10-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الاختبار'\nprint(my_function())",
+          "expected_output": "PHP - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في PHP",
+          "تجاهل الاختبار في PHP",
+          "إزالة الاختبار من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "php-11",
+      "title": "PHP: المتغيرات - الجزء 11",
+      "description": "تعلم المتغيرات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في PHP\nprint('Hello from PHP - المتغيرات!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-11-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-11-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-11-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - المتغيرات'\nprint(my_function())",
+          "expected_output": "PHP - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في PHP",
+          "تجاهل المتغيرات في PHP",
+          "إزالة المتغيرات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "php-12",
+      "title": "PHP: الدوال - الجزء 12",
+      "description": "تعلم الدوال في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في PHP\nprint('Hello from PHP - الدوال!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-12-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-12-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-12-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الدوال'\nprint(my_function())",
+          "expected_output": "PHP - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في PHP",
+          "تجاهل الدوال في PHP",
+          "إزالة الدوال من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "php-13",
+      "title": "PHP: المصفوفات - الجزء 13",
+      "description": "تعلم المصفوفات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في PHP\nprint('Hello from PHP - المصفوفات!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-13-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-13-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-13-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - المصفوفات'\nprint(my_function())",
+          "expected_output": "PHP - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في PHP",
+          "تجاهل المصفوفات في PHP",
+          "إزالة المصفوفات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "php-14",
+      "title": "PHP: الكلاسات - الجزء 14",
+      "description": "تعلم الكلاسات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في PHP\nprint('Hello from PHP - الكلاسات!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-14-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-14-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-14-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الكلاسات'\nprint(my_function())",
+          "expected_output": "PHP - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في PHP",
+          "تجاهل الكلاسات في PHP",
+          "إزالة الكلاسات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "php-15",
+      "title": "PHP: PDO - الجزء 15",
+      "description": "تعلم PDO في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس PDO في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن PDO. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ PDO في PHP\nprint('Hello from PHP - PDO!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-15-1",
+          "title": "تمرين أساسي: PDO",
+          "description": "قم بتطبيق ما تعلمته عن PDO في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن PDO في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن PDO",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن PDO",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-15-2",
+          "title": "تمرين متوسط: PDO",
+          "description": "حل التمرين الثاني حول PDO في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول PDO في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن PDO",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن PDO",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-15-3",
+          "title": "تمرين متقدم: PDO",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ PDO.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم PDO في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - PDO'\nprint(my_function())",
+          "expected_output": "PHP - PDO",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم PDO؟",
+        "options": [
+          "تطبيق PDO في PHP",
+          "تجاهل PDO في PHP",
+          "إزالة PDO من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم PDO هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن PDO"
+        }
+      ]
+    },
+    {
+      "id": "php-16",
+      "title": "PHP: Laravel - الجزء 16",
+      "description": "تعلم Laravel في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Laravel في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Laravel. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Laravel في PHP\nprint('Hello from PHP - Laravel!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-16-1",
+          "title": "تمرين أساسي: Laravel",
+          "description": "قم بتطبيق ما تعلمته عن Laravel في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Laravel في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Laravel",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Laravel",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-16-2",
+          "title": "تمرين متوسط: Laravel",
+          "description": "حل التمرين الثاني حول Laravel في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Laravel في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Laravel",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Laravel",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-16-3",
+          "title": "تمرين متقدم: Laravel",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Laravel.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Laravel في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - Laravel'\nprint(my_function())",
+          "expected_output": "PHP - Laravel",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم Laravel؟",
+        "options": [
+          "تطبيق Laravel في PHP",
+          "تجاهل Laravel في PHP",
+          "إزالة Laravel من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Laravel هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Laravel"
+        }
+      ]
+    },
+    {
+      "id": "php-17",
+      "title": "PHP: WordPress - الجزء 17",
+      "description": "تعلم WordPress في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس WordPress في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن WordPress. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ WordPress في PHP\nprint('Hello from PHP - WordPress!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-17-1",
+          "title": "تمرين أساسي: WordPress",
+          "description": "قم بتطبيق ما تعلمته عن WordPress في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن WordPress في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن WordPress",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن WordPress",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-17-2",
+          "title": "تمرين متوسط: WordPress",
+          "description": "حل التمرين الثاني حول WordPress في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول WordPress في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WordPress",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WordPress",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-17-3",
+          "title": "تمرين متقدم: WordPress",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ WordPress.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم WordPress في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - WordPress'\nprint(my_function())",
+          "expected_output": "PHP - WordPress",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم WordPress؟",
+        "options": [
+          "تطبيق WordPress في PHP",
+          "تجاهل WordPress في PHP",
+          "إزالة WordPress من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم WordPress هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن WordPress"
+        }
+      ]
+    },
+    {
+      "id": "php-18",
+      "title": "PHP: الأمان - الجزء 18",
+      "description": "تعلم الأمان في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في PHP\nprint('Hello from PHP - الأمان!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-18-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-18-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-18-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الأمان'\nprint(my_function())",
+          "expected_output": "PHP - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في PHP",
+          "تجاهل الأمان في PHP",
+          "إزالة الأمان من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "php-19",
+      "title": "PHP: API - الجزء 19",
+      "description": "تعلم API في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في PHP\nprint('Hello from PHP - API!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-19-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-19-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-19-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - API'\nprint(my_function())",
+          "expected_output": "PHP - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في PHP",
+          "تجاهل API في PHP",
+          "إزالة API من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "php-20",
+      "title": "PHP: الاختبار - الجزء 20",
+      "description": "تعلم الاختبار في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في PHP\nprint('Hello from PHP - الاختبار!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-20-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-20-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-20-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الاختبار'\nprint(my_function())",
+          "expected_output": "PHP - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في PHP",
+          "تجاهل الاختبار في PHP",
+          "إزالة الاختبار من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "php-21",
+      "title": "PHP: المتغيرات - الجزء 21",
+      "description": "تعلم المتغيرات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في PHP\nprint('Hello from PHP - المتغيرات!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-21-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-21-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-21-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - المتغيرات'\nprint(my_function())",
+          "expected_output": "PHP - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في PHP",
+          "تجاهل المتغيرات في PHP",
+          "إزالة المتغيرات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "php-22",
+      "title": "PHP: الدوال - الجزء 22",
+      "description": "تعلم الدوال في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في PHP\nprint('Hello from PHP - الدوال!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-22-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-22-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-22-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الدوال'\nprint(my_function())",
+          "expected_output": "PHP - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في PHP",
+          "تجاهل الدوال في PHP",
+          "إزالة الدوال من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "php-23",
+      "title": "PHP: المصفوفات - الجزء 23",
+      "description": "تعلم المصفوفات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في PHP\nprint('Hello from PHP - المصفوفات!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-23-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-23-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-23-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - المصفوفات'\nprint(my_function())",
+          "expected_output": "PHP - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في PHP",
+          "تجاهل المصفوفات في PHP",
+          "إزالة المصفوفات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "php-24",
+      "title": "PHP: الكلاسات - الجزء 24",
+      "description": "تعلم الكلاسات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في PHP\nprint('Hello from PHP - الكلاسات!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-24-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-24-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-24-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الكلاسات'\nprint(my_function())",
+          "expected_output": "PHP - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في PHP",
+          "تجاهل الكلاسات في PHP",
+          "إزالة الكلاسات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "php-25",
+      "title": "PHP: PDO - الجزء 25",
+      "description": "تعلم PDO في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس PDO في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن PDO. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ PDO في PHP\nprint('Hello from PHP - PDO!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-25-1",
+          "title": "تمرين أساسي: PDO",
+          "description": "قم بتطبيق ما تعلمته عن PDO في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن PDO في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن PDO",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن PDO",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-25-2",
+          "title": "تمرين متوسط: PDO",
+          "description": "حل التمرين الثاني حول PDO في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول PDO في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن PDO",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن PDO",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-25-3",
+          "title": "تمرين متقدم: PDO",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ PDO.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم PDO في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - PDO'\nprint(my_function())",
+          "expected_output": "PHP - PDO",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم PDO؟",
+        "options": [
+          "تطبيق PDO في PHP",
+          "تجاهل PDO في PHP",
+          "إزالة PDO من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم PDO هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن PDO"
+        }
+      ]
+    },
+    {
+      "id": "php-26",
+      "title": "PHP: Laravel - الجزء 26",
+      "description": "تعلم Laravel في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Laravel في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Laravel. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Laravel في PHP\nprint('Hello from PHP - Laravel!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-26-1",
+          "title": "تمرين أساسي: Laravel",
+          "description": "قم بتطبيق ما تعلمته عن Laravel في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Laravel في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Laravel",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Laravel",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-26-2",
+          "title": "تمرين متوسط: Laravel",
+          "description": "حل التمرين الثاني حول Laravel في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Laravel في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Laravel",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Laravel",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-26-3",
+          "title": "تمرين متقدم: Laravel",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Laravel.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Laravel في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - Laravel'\nprint(my_function())",
+          "expected_output": "PHP - Laravel",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم Laravel؟",
+        "options": [
+          "تطبيق Laravel في PHP",
+          "تجاهل Laravel في PHP",
+          "إزالة Laravel من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Laravel هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Laravel"
+        }
+      ]
+    },
+    {
+      "id": "php-27",
+      "title": "PHP: WordPress - الجزء 27",
+      "description": "تعلم WordPress في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس WordPress في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن WordPress. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ WordPress في PHP\nprint('Hello from PHP - WordPress!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-27-1",
+          "title": "تمرين أساسي: WordPress",
+          "description": "قم بتطبيق ما تعلمته عن WordPress في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن WordPress في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن WordPress",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن WordPress",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-27-2",
+          "title": "تمرين متوسط: WordPress",
+          "description": "حل التمرين الثاني حول WordPress في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول WordPress في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WordPress",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WordPress",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-27-3",
+          "title": "تمرين متقدم: WordPress",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ WordPress.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم WordPress في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - WordPress'\nprint(my_function())",
+          "expected_output": "PHP - WordPress",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم WordPress؟",
+        "options": [
+          "تطبيق WordPress في PHP",
+          "تجاهل WordPress في PHP",
+          "إزالة WordPress من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم WordPress هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن WordPress"
+        }
+      ]
+    },
+    {
+      "id": "php-28",
+      "title": "PHP: الأمان - الجزء 28",
+      "description": "تعلم الأمان في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في PHP\nprint('Hello from PHP - الأمان!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-28-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-28-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-28-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الأمان'\nprint(my_function())",
+          "expected_output": "PHP - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في PHP",
+          "تجاهل الأمان في PHP",
+          "إزالة الأمان من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "php-29",
+      "title": "PHP: API - الجزء 29",
+      "description": "تعلم API في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في PHP\nprint('Hello from PHP - API!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-29-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-29-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-29-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - API'\nprint(my_function())",
+          "expected_output": "PHP - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في PHP",
+          "تجاهل API في PHP",
+          "إزالة API من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "php-30",
+      "title": "PHP: الاختبار - الجزء 30",
+      "description": "تعلم الاختبار في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في PHP\nprint('Hello from PHP - الاختبار!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-30-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-30-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-30-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الاختبار'\nprint(my_function())",
+          "expected_output": "PHP - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في PHP",
+          "تجاهل الاختبار في PHP",
+          "إزالة الاختبار من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "php-31",
+      "title": "PHP: المتغيرات - الجزء 31",
+      "description": "تعلم المتغيرات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في PHP\nprint('Hello from PHP - المتغيرات!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-31-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-31-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-31-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - المتغيرات'\nprint(my_function())",
+          "expected_output": "PHP - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في PHP",
+          "تجاهل المتغيرات في PHP",
+          "إزالة المتغيرات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "php-32",
+      "title": "PHP: الدوال - الجزء 32",
+      "description": "تعلم الدوال في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في PHP\nprint('Hello from PHP - الدوال!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-32-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-32-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-32-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الدوال'\nprint(my_function())",
+          "expected_output": "PHP - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في PHP",
+          "تجاهل الدوال في PHP",
+          "إزالة الدوال من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "php-33",
+      "title": "PHP: المصفوفات - الجزء 33",
+      "description": "تعلم المصفوفات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في PHP\nprint('Hello from PHP - المصفوفات!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-33-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-33-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-33-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - المصفوفات'\nprint(my_function())",
+          "expected_output": "PHP - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في PHP",
+          "تجاهل المصفوفات في PHP",
+          "إزالة المصفوفات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "php-34",
+      "title": "PHP: الكلاسات - الجزء 34",
+      "description": "تعلم الكلاسات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في PHP\nprint('Hello from PHP - الكلاسات!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-34-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-34-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-34-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الكلاسات'\nprint(my_function())",
+          "expected_output": "PHP - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في PHP",
+          "تجاهل الكلاسات في PHP",
+          "إزالة الكلاسات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "php-35",
+      "title": "PHP: PDO - الجزء 35",
+      "description": "تعلم PDO في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس PDO في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن PDO. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ PDO في PHP\nprint('Hello from PHP - PDO!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-35-1",
+          "title": "تمرين أساسي: PDO",
+          "description": "قم بتطبيق ما تعلمته عن PDO في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن PDO في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن PDO",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن PDO",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-35-2",
+          "title": "تمرين متوسط: PDO",
+          "description": "حل التمرين الثاني حول PDO في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول PDO في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن PDO",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن PDO",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-35-3",
+          "title": "تمرين متقدم: PDO",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ PDO.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم PDO في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - PDO'\nprint(my_function())",
+          "expected_output": "PHP - PDO",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم PDO؟",
+        "options": [
+          "تطبيق PDO في PHP",
+          "تجاهل PDO في PHP",
+          "إزالة PDO من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم PDO هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن PDO"
+        }
+      ]
+    },
+    {
+      "id": "php-36",
+      "title": "PHP: Laravel - الجزء 36",
+      "description": "تعلم Laravel في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Laravel في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Laravel. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Laravel في PHP\nprint('Hello from PHP - Laravel!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-36-1",
+          "title": "تمرين أساسي: Laravel",
+          "description": "قم بتطبيق ما تعلمته عن Laravel في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Laravel في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Laravel",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Laravel",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-36-2",
+          "title": "تمرين متوسط: Laravel",
+          "description": "حل التمرين الثاني حول Laravel في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Laravel في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Laravel",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Laravel",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-36-3",
+          "title": "تمرين متقدم: Laravel",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Laravel.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Laravel في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - Laravel'\nprint(my_function())",
+          "expected_output": "PHP - Laravel",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم Laravel؟",
+        "options": [
+          "تطبيق Laravel في PHP",
+          "تجاهل Laravel في PHP",
+          "إزالة Laravel من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Laravel هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Laravel"
+        }
+      ]
+    },
+    {
+      "id": "php-37",
+      "title": "PHP: WordPress - الجزء 37",
+      "description": "تعلم WordPress في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس WordPress في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن WordPress. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ WordPress في PHP\nprint('Hello from PHP - WordPress!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-37-1",
+          "title": "تمرين أساسي: WordPress",
+          "description": "قم بتطبيق ما تعلمته عن WordPress في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن WordPress في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن WordPress",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن WordPress",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-37-2",
+          "title": "تمرين متوسط: WordPress",
+          "description": "حل التمرين الثاني حول WordPress في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول WordPress في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WordPress",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WordPress",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-37-3",
+          "title": "تمرين متقدم: WordPress",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ WordPress.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم WordPress في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - WordPress'\nprint(my_function())",
+          "expected_output": "PHP - WordPress",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم WordPress؟",
+        "options": [
+          "تطبيق WordPress في PHP",
+          "تجاهل WordPress في PHP",
+          "إزالة WordPress من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم WordPress هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن WordPress"
+        }
+      ]
+    },
+    {
+      "id": "php-38",
+      "title": "PHP: الأمان - الجزء 38",
+      "description": "تعلم الأمان في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في PHP\nprint('Hello from PHP - الأمان!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-38-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-38-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-38-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الأمان'\nprint(my_function())",
+          "expected_output": "PHP - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في PHP",
+          "تجاهل الأمان في PHP",
+          "إزالة الأمان من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "php-39",
+      "title": "PHP: API - الجزء 39",
+      "description": "تعلم API في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في PHP\nprint('Hello from PHP - API!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-39-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-39-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-39-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - API'\nprint(my_function())",
+          "expected_output": "PHP - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في PHP",
+          "تجاهل API في PHP",
+          "إزالة API من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "php-40",
+      "title": "PHP: الاختبار - الجزء 40",
+      "description": "تعلم الاختبار في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في PHP\nprint('Hello from PHP - الاختبار!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-40-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-40-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-40-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الاختبار'\nprint(my_function())",
+          "expected_output": "PHP - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في PHP",
+          "تجاهل الاختبار في PHP",
+          "إزالة الاختبار من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "php-41",
+      "title": "PHP: المتغيرات - الجزء 41",
+      "description": "تعلم المتغيرات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في PHP\nprint('Hello from PHP - المتغيرات!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-41-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-41-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-41-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - المتغيرات'\nprint(my_function())",
+          "expected_output": "PHP - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في PHP",
+          "تجاهل المتغيرات في PHP",
+          "إزالة المتغيرات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "php-42",
+      "title": "PHP: الدوال - الجزء 42",
+      "description": "تعلم الدوال في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في PHP\nprint('Hello from PHP - الدوال!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-42-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-42-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-42-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الدوال'\nprint(my_function())",
+          "expected_output": "PHP - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في PHP",
+          "تجاهل الدوال في PHP",
+          "إزالة الدوال من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "php-43",
+      "title": "PHP: المصفوفات - الجزء 43",
+      "description": "تعلم المصفوفات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في PHP\nprint('Hello from PHP - المصفوفات!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-43-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-43-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-43-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - المصفوفات'\nprint(my_function())",
+          "expected_output": "PHP - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في PHP",
+          "تجاهل المصفوفات في PHP",
+          "إزالة المصفوفات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "php-44",
+      "title": "PHP: الكلاسات - الجزء 44",
+      "description": "تعلم الكلاسات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في PHP\nprint('Hello from PHP - الكلاسات!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-44-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-44-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-44-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الكلاسات'\nprint(my_function())",
+          "expected_output": "PHP - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في PHP",
+          "تجاهل الكلاسات في PHP",
+          "إزالة الكلاسات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "php-45",
+      "title": "PHP: PDO - الجزء 45",
+      "description": "تعلم PDO في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس PDO في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن PDO. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ PDO في PHP\nprint('Hello from PHP - PDO!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-45-1",
+          "title": "تمرين أساسي: PDO",
+          "description": "قم بتطبيق ما تعلمته عن PDO في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن PDO في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن PDO",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن PDO",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-45-2",
+          "title": "تمرين متوسط: PDO",
+          "description": "حل التمرين الثاني حول PDO في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول PDO في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن PDO",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن PDO",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-45-3",
+          "title": "تمرين متقدم: PDO",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ PDO.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم PDO في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - PDO'\nprint(my_function())",
+          "expected_output": "PHP - PDO",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم PDO؟",
+        "options": [
+          "تطبيق PDO في PHP",
+          "تجاهل PDO في PHP",
+          "إزالة PDO من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم PDO هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن PDO"
+        }
+      ]
+    },
+    {
+      "id": "php-46",
+      "title": "PHP: Laravel - الجزء 46",
+      "description": "تعلم Laravel في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Laravel في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Laravel. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Laravel في PHP\nprint('Hello from PHP - Laravel!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-46-1",
+          "title": "تمرين أساسي: Laravel",
+          "description": "قم بتطبيق ما تعلمته عن Laravel في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Laravel في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Laravel",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Laravel",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-46-2",
+          "title": "تمرين متوسط: Laravel",
+          "description": "حل التمرين الثاني حول Laravel في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Laravel في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Laravel",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Laravel",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-46-3",
+          "title": "تمرين متقدم: Laravel",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Laravel.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Laravel في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - Laravel'\nprint(my_function())",
+          "expected_output": "PHP - Laravel",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم Laravel؟",
+        "options": [
+          "تطبيق Laravel في PHP",
+          "تجاهل Laravel في PHP",
+          "إزالة Laravel من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Laravel هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Laravel"
+        }
+      ]
+    },
+    {
+      "id": "php-47",
+      "title": "PHP: WordPress - الجزء 47",
+      "description": "تعلم WordPress في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس WordPress في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن WordPress. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ WordPress في PHP\nprint('Hello from PHP - WordPress!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-47-1",
+          "title": "تمرين أساسي: WordPress",
+          "description": "قم بتطبيق ما تعلمته عن WordPress في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن WordPress في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن WordPress",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن WordPress",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-47-2",
+          "title": "تمرين متوسط: WordPress",
+          "description": "حل التمرين الثاني حول WordPress في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول WordPress في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WordPress",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WordPress",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-47-3",
+          "title": "تمرين متقدم: WordPress",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ WordPress.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم WordPress في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - WordPress'\nprint(my_function())",
+          "expected_output": "PHP - WordPress",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم WordPress؟",
+        "options": [
+          "تطبيق WordPress في PHP",
+          "تجاهل WordPress في PHP",
+          "إزالة WordPress من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم WordPress هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن WordPress"
+        }
+      ]
+    },
+    {
+      "id": "php-48",
+      "title": "PHP: الأمان - الجزء 48",
+      "description": "تعلم الأمان في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في PHP\nprint('Hello from PHP - الأمان!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-48-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-48-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-48-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الأمان'\nprint(my_function())",
+          "expected_output": "PHP - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في PHP",
+          "تجاهل الأمان في PHP",
+          "إزالة الأمان من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "php-49",
+      "title": "PHP: API - الجزء 49",
+      "description": "تعلم API في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في PHP\nprint('Hello from PHP - API!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-49-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-49-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-49-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - API'\nprint(my_function())",
+          "expected_output": "PHP - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في PHP",
+          "تجاهل API في PHP",
+          "إزالة API من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "php-50",
+      "title": "PHP: الاختبار - الجزء 50",
+      "description": "تعلم الاختبار في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في PHP\nprint('Hello from PHP - الاختبار!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-50-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-50-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-50-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الاختبار'\nprint(my_function())",
+          "expected_output": "PHP - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في PHP",
+          "تجاهل الاختبار في PHP",
+          "إزالة الاختبار من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "php-51",
+      "title": "PHP: المتغيرات - الجزء 51",
+      "description": "تعلم المتغيرات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في PHP\nprint('Hello from PHP - المتغيرات!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-51-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-51-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-51-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - المتغيرات'\nprint(my_function())",
+          "expected_output": "PHP - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في PHP",
+          "تجاهل المتغيرات في PHP",
+          "إزالة المتغيرات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "php-52",
+      "title": "PHP: الدوال - الجزء 52",
+      "description": "تعلم الدوال في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في PHP\nprint('Hello from PHP - الدوال!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-52-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-52-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-52-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الدوال'\nprint(my_function())",
+          "expected_output": "PHP - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في PHP",
+          "تجاهل الدوال في PHP",
+          "إزالة الدوال من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "php-53",
+      "title": "PHP: المصفوفات - الجزء 53",
+      "description": "تعلم المصفوفات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في PHP\nprint('Hello from PHP - المصفوفات!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-53-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-53-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-53-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - المصفوفات'\nprint(my_function())",
+          "expected_output": "PHP - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في PHP",
+          "تجاهل المصفوفات في PHP",
+          "إزالة المصفوفات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "php-54",
+      "title": "PHP: الكلاسات - الجزء 54",
+      "description": "تعلم الكلاسات في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في PHP\nprint('Hello from PHP - الكلاسات!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-54-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-54-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-54-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الكلاسات'\nprint(my_function())",
+          "expected_output": "PHP - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في PHP",
+          "تجاهل الكلاسات في PHP",
+          "إزالة الكلاسات من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "php-55",
+      "title": "PHP: PDO - الجزء 55",
+      "description": "تعلم PDO في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس PDO في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن PDO. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ PDO في PHP\nprint('Hello from PHP - PDO!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-55-1",
+          "title": "تمرين أساسي: PDO",
+          "description": "قم بتطبيق ما تعلمته عن PDO في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن PDO في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن PDO",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن PDO",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-55-2",
+          "title": "تمرين متوسط: PDO",
+          "description": "حل التمرين الثاني حول PDO في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول PDO في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن PDO",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن PDO",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-55-3",
+          "title": "تمرين متقدم: PDO",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ PDO.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم PDO في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - PDO'\nprint(my_function())",
+          "expected_output": "PHP - PDO",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم PDO؟",
+        "options": [
+          "تطبيق PDO في PHP",
+          "تجاهل PDO في PHP",
+          "إزالة PDO من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم PDO هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن PDO"
+        }
+      ]
+    },
+    {
+      "id": "php-56",
+      "title": "PHP: Laravel - الجزء 56",
+      "description": "تعلم Laravel في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Laravel في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Laravel. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Laravel في PHP\nprint('Hello from PHP - Laravel!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-56-1",
+          "title": "تمرين أساسي: Laravel",
+          "description": "قم بتطبيق ما تعلمته عن Laravel في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Laravel في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Laravel",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Laravel",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-56-2",
+          "title": "تمرين متوسط: Laravel",
+          "description": "حل التمرين الثاني حول Laravel في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Laravel في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Laravel",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Laravel",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-56-3",
+          "title": "تمرين متقدم: Laravel",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Laravel.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Laravel في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - Laravel'\nprint(my_function())",
+          "expected_output": "PHP - Laravel",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم Laravel؟",
+        "options": [
+          "تطبيق Laravel في PHP",
+          "تجاهل Laravel في PHP",
+          "إزالة Laravel من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Laravel هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Laravel"
+        }
+      ]
+    },
+    {
+      "id": "php-57",
+      "title": "PHP: WordPress - الجزء 57",
+      "description": "تعلم WordPress في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس WordPress في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن WordPress. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ WordPress في PHP\nprint('Hello from PHP - WordPress!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-57-1",
+          "title": "تمرين أساسي: WordPress",
+          "description": "قم بتطبيق ما تعلمته عن WordPress في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن WordPress في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن WordPress",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن WordPress",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-57-2",
+          "title": "تمرين متوسط: WordPress",
+          "description": "حل التمرين الثاني حول WordPress في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول WordPress في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WordPress",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WordPress",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-57-3",
+          "title": "تمرين متقدم: WordPress",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ WordPress.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم WordPress في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - WordPress'\nprint(my_function())",
+          "expected_output": "PHP - WordPress",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم WordPress؟",
+        "options": [
+          "تطبيق WordPress في PHP",
+          "تجاهل WordPress في PHP",
+          "إزالة WordPress من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم WordPress هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن WordPress"
+        }
+      ]
+    },
+    {
+      "id": "php-58",
+      "title": "PHP: الأمان - الجزء 58",
+      "description": "تعلم الأمان في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في PHP\nprint('Hello from PHP - الأمان!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-58-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-58-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-58-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الأمان'\nprint(my_function())",
+          "expected_output": "PHP - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في PHP",
+          "تجاهل الأمان في PHP",
+          "إزالة الأمان من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "php-59",
+      "title": "PHP: API - الجزء 59",
+      "description": "تعلم API في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في PHP\nprint('Hello from PHP - API!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-59-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-59-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-59-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - API'\nprint(my_function())",
+          "expected_output": "PHP - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في PHP",
+          "تجاهل API في PHP",
+          "إزالة API من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "php-60",
+      "title": "PHP: الاختبار - الجزء 60",
+      "description": "تعلم الاختبار في PHP بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في PHP. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في PHP\nprint('Hello from PHP - الاختبار!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-php-60-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في PHP. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في PHP. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-php-60-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في PHP. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في PHP. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود PHP هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-php-60-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في PHP.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'PHP - الاختبار'\nprint(my_function())",
+          "expected_output": "PHP - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في PHP، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في PHP",
+          "تجاهل الاختبار في PHP",
+          "إزالة الاختبار من PHP",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في PHP وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    }
+  ]
+}

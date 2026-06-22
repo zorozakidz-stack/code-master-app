@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "ruby-1",
+      "title": "Ruby: المتغيرات - الجزء 1",
+      "description": "تعلم المتغيرات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Ruby\nprint('Hello from Ruby - المتغيرات!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-1-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-1-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-1-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - المتغيرات'\nprint(my_function())",
+          "expected_output": "Ruby - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Ruby",
+          "تجاهل المتغيرات في Ruby",
+          "إزالة المتغيرات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-2",
+      "title": "Ruby: الدوال - الجزء 2",
+      "description": "تعلم الدوال في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Ruby\nprint('Hello from Ruby - الدوال!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-2-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-2-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-2-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الدوال'\nprint(my_function())",
+          "expected_output": "Ruby - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Ruby",
+          "تجاهل الدوال في Ruby",
+          "إزالة الدوال من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "ruby-3",
+      "title": "Ruby: المصفوفات - الجزء 3",
+      "description": "تعلم المصفوفات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في Ruby\nprint('Hello from Ruby - المصفوفات!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-3-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-3-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-3-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - المصفوفات'\nprint(my_function())",
+          "expected_output": "Ruby - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في Ruby",
+          "تجاهل المصفوفات في Ruby",
+          "إزالة المصفوفات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-4",
+      "title": "Ruby: الكلاسات - الجزء 4",
+      "description": "تعلم الكلاسات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Ruby\nprint('Hello from Ruby - الكلاسات!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-4-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-4-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-4-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الكلاسات'\nprint(my_function())",
+          "expected_output": "Ruby - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Ruby",
+          "تجاهل الكلاسات في Ruby",
+          "إزالة الكلاسات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-5",
+      "title": "Ruby: Rails - الجزء 5",
+      "description": "تعلم Rails في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Rails في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Rails. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Rails في Ruby\nprint('Hello from Ruby - Rails!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-5-1",
+          "title": "تمرين أساسي: Rails",
+          "description": "قم بتطبيق ما تعلمته عن Rails في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Rails في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Rails",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Rails",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-5-2",
+          "title": "تمرين متوسط: Rails",
+          "description": "حل التمرين الثاني حول Rails في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Rails في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Rails",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Rails",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-5-3",
+          "title": "تمرين متقدم: Rails",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Rails.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Rails في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - Rails'\nprint(my_function())",
+          "expected_output": "Ruby - Rails",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم Rails؟",
+        "options": [
+          "تطبيق Rails في Ruby",
+          "تجاهل Rails في Ruby",
+          "إزالة Rails من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Rails هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Rails"
+        }
+      ]
+    },
+    {
+      "id": "ruby-6",
+      "title": "Ruby: ActiveRecord - الجزء 6",
+      "description": "تعلم ActiveRecord في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ActiveRecord في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ActiveRecord. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ActiveRecord في Ruby\nprint('Hello from Ruby - ActiveRecord!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-6-1",
+          "title": "تمرين أساسي: ActiveRecord",
+          "description": "قم بتطبيق ما تعلمته عن ActiveRecord في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ActiveRecord في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ActiveRecord",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ActiveRecord",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-6-2",
+          "title": "تمرين متوسط: ActiveRecord",
+          "description": "حل التمرين الثاني حول ActiveRecord في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ActiveRecord في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ActiveRecord",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ActiveRecord",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-6-3",
+          "title": "تمرين متقدم: ActiveRecord",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ActiveRecord.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ActiveRecord في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - ActiveRecord'\nprint(my_function())",
+          "expected_output": "Ruby - ActiveRecord",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم ActiveRecord؟",
+        "options": [
+          "تطبيق ActiveRecord في Ruby",
+          "تجاهل ActiveRecord في Ruby",
+          "إزالة ActiveRecord من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ActiveRecord هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ActiveRecord"
+        }
+      ]
+    },
+    {
+      "id": "ruby-7",
+      "title": "Ruby: التوجيه - الجزء 7",
+      "description": "تعلم التوجيه في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في Ruby\nprint('Hello from Ruby - التوجيه!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-7-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-7-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-7-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - التوجيه'\nprint(my_function())",
+          "expected_output": "Ruby - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في Ruby",
+          "تجاهل التوجيه في Ruby",
+          "إزالة التوجيه من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "ruby-8",
+      "title": "Ruby: MVC - الجزء 8",
+      "description": "تعلم MVC في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس MVC في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن MVC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ MVC في Ruby\nprint('Hello from Ruby - MVC!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-8-1",
+          "title": "تمرين أساسي: MVC",
+          "description": "قم بتطبيق ما تعلمته عن MVC في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن MVC في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن MVC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن MVC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-8-2",
+          "title": "تمرين متوسط: MVC",
+          "description": "حل التمرين الثاني حول MVC في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول MVC في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن MVC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن MVC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-8-3",
+          "title": "تمرين متقدم: MVC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ MVC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم MVC في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - MVC'\nprint(my_function())",
+          "expected_output": "Ruby - MVC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم MVC؟",
+        "options": [
+          "تطبيق MVC في Ruby",
+          "تجاهل MVC في Ruby",
+          "إزالة MVC من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم MVC هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن MVC"
+        }
+      ]
+    },
+    {
+      "id": "ruby-9",
+      "title": "Ruby: API - الجزء 9",
+      "description": "تعلم API في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في Ruby\nprint('Hello from Ruby - API!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-9-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-9-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-9-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - API'\nprint(my_function())",
+          "expected_output": "Ruby - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في Ruby",
+          "تجاهل API في Ruby",
+          "إزالة API من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "ruby-10",
+      "title": "Ruby: الاختبار - الجزء 10",
+      "description": "تعلم الاختبار في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Ruby\nprint('Hello from Ruby - الاختبار!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-10-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-10-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-10-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الاختبار'\nprint(my_function())",
+          "expected_output": "Ruby - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Ruby",
+          "تجاهل الاختبار في Ruby",
+          "إزالة الاختبار من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "ruby-11",
+      "title": "Ruby: المتغيرات - الجزء 11",
+      "description": "تعلم المتغيرات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Ruby\nprint('Hello from Ruby - المتغيرات!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-11-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-11-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-11-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - المتغيرات'\nprint(my_function())",
+          "expected_output": "Ruby - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Ruby",
+          "تجاهل المتغيرات في Ruby",
+          "إزالة المتغيرات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-12",
+      "title": "Ruby: الدوال - الجزء 12",
+      "description": "تعلم الدوال في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Ruby\nprint('Hello from Ruby - الدوال!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-12-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-12-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-12-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الدوال'\nprint(my_function())",
+          "expected_output": "Ruby - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Ruby",
+          "تجاهل الدوال في Ruby",
+          "إزالة الدوال من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "ruby-13",
+      "title": "Ruby: المصفوفات - الجزء 13",
+      "description": "تعلم المصفوفات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في Ruby\nprint('Hello from Ruby - المصفوفات!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-13-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-13-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-13-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - المصفوفات'\nprint(my_function())",
+          "expected_output": "Ruby - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في Ruby",
+          "تجاهل المصفوفات في Ruby",
+          "إزالة المصفوفات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-14",
+      "title": "Ruby: الكلاسات - الجزء 14",
+      "description": "تعلم الكلاسات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Ruby\nprint('Hello from Ruby - الكلاسات!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-14-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-14-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-14-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الكلاسات'\nprint(my_function())",
+          "expected_output": "Ruby - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Ruby",
+          "تجاهل الكلاسات في Ruby",
+          "إزالة الكلاسات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-15",
+      "title": "Ruby: Rails - الجزء 15",
+      "description": "تعلم Rails في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Rails في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Rails. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Rails في Ruby\nprint('Hello from Ruby - Rails!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-15-1",
+          "title": "تمرين أساسي: Rails",
+          "description": "قم بتطبيق ما تعلمته عن Rails في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Rails في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Rails",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Rails",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-15-2",
+          "title": "تمرين متوسط: Rails",
+          "description": "حل التمرين الثاني حول Rails في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Rails في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Rails",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Rails",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-15-3",
+          "title": "تمرين متقدم: Rails",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Rails.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Rails في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - Rails'\nprint(my_function())",
+          "expected_output": "Ruby - Rails",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم Rails؟",
+        "options": [
+          "تطبيق Rails في Ruby",
+          "تجاهل Rails في Ruby",
+          "إزالة Rails من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Rails هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Rails"
+        }
+      ]
+    },
+    {
+      "id": "ruby-16",
+      "title": "Ruby: ActiveRecord - الجزء 16",
+      "description": "تعلم ActiveRecord في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ActiveRecord في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ActiveRecord. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ActiveRecord في Ruby\nprint('Hello from Ruby - ActiveRecord!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-16-1",
+          "title": "تمرين أساسي: ActiveRecord",
+          "description": "قم بتطبيق ما تعلمته عن ActiveRecord في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ActiveRecord في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ActiveRecord",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ActiveRecord",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-16-2",
+          "title": "تمرين متوسط: ActiveRecord",
+          "description": "حل التمرين الثاني حول ActiveRecord في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ActiveRecord في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ActiveRecord",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ActiveRecord",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-16-3",
+          "title": "تمرين متقدم: ActiveRecord",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ActiveRecord.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ActiveRecord في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - ActiveRecord'\nprint(my_function())",
+          "expected_output": "Ruby - ActiveRecord",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم ActiveRecord؟",
+        "options": [
+          "تطبيق ActiveRecord في Ruby",
+          "تجاهل ActiveRecord في Ruby",
+          "إزالة ActiveRecord من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ActiveRecord هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ActiveRecord"
+        }
+      ]
+    },
+    {
+      "id": "ruby-17",
+      "title": "Ruby: التوجيه - الجزء 17",
+      "description": "تعلم التوجيه في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في Ruby\nprint('Hello from Ruby - التوجيه!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-17-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-17-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-17-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - التوجيه'\nprint(my_function())",
+          "expected_output": "Ruby - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في Ruby",
+          "تجاهل التوجيه في Ruby",
+          "إزالة التوجيه من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "ruby-18",
+      "title": "Ruby: MVC - الجزء 18",
+      "description": "تعلم MVC في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس MVC في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن MVC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ MVC في Ruby\nprint('Hello from Ruby - MVC!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-18-1",
+          "title": "تمرين أساسي: MVC",
+          "description": "قم بتطبيق ما تعلمته عن MVC في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن MVC في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن MVC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن MVC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-18-2",
+          "title": "تمرين متوسط: MVC",
+          "description": "حل التمرين الثاني حول MVC في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول MVC في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن MVC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن MVC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-18-3",
+          "title": "تمرين متقدم: MVC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ MVC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم MVC في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - MVC'\nprint(my_function())",
+          "expected_output": "Ruby - MVC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم MVC؟",
+        "options": [
+          "تطبيق MVC في Ruby",
+          "تجاهل MVC في Ruby",
+          "إزالة MVC من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم MVC هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن MVC"
+        }
+      ]
+    },
+    {
+      "id": "ruby-19",
+      "title": "Ruby: API - الجزء 19",
+      "description": "تعلم API في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في Ruby\nprint('Hello from Ruby - API!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-19-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-19-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-19-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - API'\nprint(my_function())",
+          "expected_output": "Ruby - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في Ruby",
+          "تجاهل API في Ruby",
+          "إزالة API من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "ruby-20",
+      "title": "Ruby: الاختبار - الجزء 20",
+      "description": "تعلم الاختبار في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Ruby\nprint('Hello from Ruby - الاختبار!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-20-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-20-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-20-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الاختبار'\nprint(my_function())",
+          "expected_output": "Ruby - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Ruby",
+          "تجاهل الاختبار في Ruby",
+          "إزالة الاختبار من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "ruby-21",
+      "title": "Ruby: المتغيرات - الجزء 21",
+      "description": "تعلم المتغيرات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Ruby\nprint('Hello from Ruby - المتغيرات!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-21-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-21-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-21-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - المتغيرات'\nprint(my_function())",
+          "expected_output": "Ruby - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Ruby",
+          "تجاهل المتغيرات في Ruby",
+          "إزالة المتغيرات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-22",
+      "title": "Ruby: الدوال - الجزء 22",
+      "description": "تعلم الدوال في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Ruby\nprint('Hello from Ruby - الدوال!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-22-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-22-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-22-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الدوال'\nprint(my_function())",
+          "expected_output": "Ruby - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Ruby",
+          "تجاهل الدوال في Ruby",
+          "إزالة الدوال من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "ruby-23",
+      "title": "Ruby: المصفوفات - الجزء 23",
+      "description": "تعلم المصفوفات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في Ruby\nprint('Hello from Ruby - المصفوفات!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-23-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-23-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-23-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - المصفوفات'\nprint(my_function())",
+          "expected_output": "Ruby - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في Ruby",
+          "تجاهل المصفوفات في Ruby",
+          "إزالة المصفوفات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-24",
+      "title": "Ruby: الكلاسات - الجزء 24",
+      "description": "تعلم الكلاسات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Ruby\nprint('Hello from Ruby - الكلاسات!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-24-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-24-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-24-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الكلاسات'\nprint(my_function())",
+          "expected_output": "Ruby - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Ruby",
+          "تجاهل الكلاسات في Ruby",
+          "إزالة الكلاسات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-25",
+      "title": "Ruby: Rails - الجزء 25",
+      "description": "تعلم Rails في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Rails في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Rails. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Rails في Ruby\nprint('Hello from Ruby - Rails!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-25-1",
+          "title": "تمرين أساسي: Rails",
+          "description": "قم بتطبيق ما تعلمته عن Rails في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Rails في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Rails",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Rails",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-25-2",
+          "title": "تمرين متوسط: Rails",
+          "description": "حل التمرين الثاني حول Rails في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Rails في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Rails",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Rails",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-25-3",
+          "title": "تمرين متقدم: Rails",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Rails.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Rails في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - Rails'\nprint(my_function())",
+          "expected_output": "Ruby - Rails",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم Rails؟",
+        "options": [
+          "تطبيق Rails في Ruby",
+          "تجاهل Rails في Ruby",
+          "إزالة Rails من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Rails هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Rails"
+        }
+      ]
+    },
+    {
+      "id": "ruby-26",
+      "title": "Ruby: ActiveRecord - الجزء 26",
+      "description": "تعلم ActiveRecord في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ActiveRecord في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ActiveRecord. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ActiveRecord في Ruby\nprint('Hello from Ruby - ActiveRecord!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-26-1",
+          "title": "تمرين أساسي: ActiveRecord",
+          "description": "قم بتطبيق ما تعلمته عن ActiveRecord في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ActiveRecord في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ActiveRecord",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ActiveRecord",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-26-2",
+          "title": "تمرين متوسط: ActiveRecord",
+          "description": "حل التمرين الثاني حول ActiveRecord في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ActiveRecord في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ActiveRecord",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ActiveRecord",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-26-3",
+          "title": "تمرين متقدم: ActiveRecord",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ActiveRecord.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ActiveRecord في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - ActiveRecord'\nprint(my_function())",
+          "expected_output": "Ruby - ActiveRecord",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم ActiveRecord؟",
+        "options": [
+          "تطبيق ActiveRecord في Ruby",
+          "تجاهل ActiveRecord في Ruby",
+          "إزالة ActiveRecord من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ActiveRecord هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ActiveRecord"
+        }
+      ]
+    },
+    {
+      "id": "ruby-27",
+      "title": "Ruby: التوجيه - الجزء 27",
+      "description": "تعلم التوجيه في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في Ruby\nprint('Hello from Ruby - التوجيه!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-27-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-27-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-27-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - التوجيه'\nprint(my_function())",
+          "expected_output": "Ruby - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في Ruby",
+          "تجاهل التوجيه في Ruby",
+          "إزالة التوجيه من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "ruby-28",
+      "title": "Ruby: MVC - الجزء 28",
+      "description": "تعلم MVC في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس MVC في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن MVC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ MVC في Ruby\nprint('Hello from Ruby - MVC!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-28-1",
+          "title": "تمرين أساسي: MVC",
+          "description": "قم بتطبيق ما تعلمته عن MVC في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن MVC في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن MVC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن MVC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-28-2",
+          "title": "تمرين متوسط: MVC",
+          "description": "حل التمرين الثاني حول MVC في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول MVC في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن MVC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن MVC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-28-3",
+          "title": "تمرين متقدم: MVC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ MVC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم MVC في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - MVC'\nprint(my_function())",
+          "expected_output": "Ruby - MVC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم MVC؟",
+        "options": [
+          "تطبيق MVC في Ruby",
+          "تجاهل MVC في Ruby",
+          "إزالة MVC من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم MVC هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن MVC"
+        }
+      ]
+    },
+    {
+      "id": "ruby-29",
+      "title": "Ruby: API - الجزء 29",
+      "description": "تعلم API في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في Ruby\nprint('Hello from Ruby - API!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-29-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-29-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-29-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - API'\nprint(my_function())",
+          "expected_output": "Ruby - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في Ruby",
+          "تجاهل API في Ruby",
+          "إزالة API من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "ruby-30",
+      "title": "Ruby: الاختبار - الجزء 30",
+      "description": "تعلم الاختبار في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Ruby\nprint('Hello from Ruby - الاختبار!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-30-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-30-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-30-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الاختبار'\nprint(my_function())",
+          "expected_output": "Ruby - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Ruby",
+          "تجاهل الاختبار في Ruby",
+          "إزالة الاختبار من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "ruby-31",
+      "title": "Ruby: المتغيرات - الجزء 31",
+      "description": "تعلم المتغيرات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Ruby\nprint('Hello from Ruby - المتغيرات!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-31-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-31-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-31-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - المتغيرات'\nprint(my_function())",
+          "expected_output": "Ruby - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Ruby",
+          "تجاهل المتغيرات في Ruby",
+          "إزالة المتغيرات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-32",
+      "title": "Ruby: الدوال - الجزء 32",
+      "description": "تعلم الدوال في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Ruby\nprint('Hello from Ruby - الدوال!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-32-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-32-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-32-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الدوال'\nprint(my_function())",
+          "expected_output": "Ruby - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Ruby",
+          "تجاهل الدوال في Ruby",
+          "إزالة الدوال من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "ruby-33",
+      "title": "Ruby: المصفوفات - الجزء 33",
+      "description": "تعلم المصفوفات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في Ruby\nprint('Hello from Ruby - المصفوفات!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-33-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-33-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-33-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - المصفوفات'\nprint(my_function())",
+          "expected_output": "Ruby - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في Ruby",
+          "تجاهل المصفوفات في Ruby",
+          "إزالة المصفوفات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-34",
+      "title": "Ruby: الكلاسات - الجزء 34",
+      "description": "تعلم الكلاسات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Ruby\nprint('Hello from Ruby - الكلاسات!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-34-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-34-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-34-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الكلاسات'\nprint(my_function())",
+          "expected_output": "Ruby - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Ruby",
+          "تجاهل الكلاسات في Ruby",
+          "إزالة الكلاسات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-35",
+      "title": "Ruby: Rails - الجزء 35",
+      "description": "تعلم Rails في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Rails في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Rails. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Rails في Ruby\nprint('Hello from Ruby - Rails!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-35-1",
+          "title": "تمرين أساسي: Rails",
+          "description": "قم بتطبيق ما تعلمته عن Rails في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Rails في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Rails",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Rails",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-35-2",
+          "title": "تمرين متوسط: Rails",
+          "description": "حل التمرين الثاني حول Rails في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Rails في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Rails",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Rails",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-35-3",
+          "title": "تمرين متقدم: Rails",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Rails.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Rails في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - Rails'\nprint(my_function())",
+          "expected_output": "Ruby - Rails",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم Rails؟",
+        "options": [
+          "تطبيق Rails في Ruby",
+          "تجاهل Rails في Ruby",
+          "إزالة Rails من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Rails هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Rails"
+        }
+      ]
+    },
+    {
+      "id": "ruby-36",
+      "title": "Ruby: ActiveRecord - الجزء 36",
+      "description": "تعلم ActiveRecord في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ActiveRecord في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ActiveRecord. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ActiveRecord في Ruby\nprint('Hello from Ruby - ActiveRecord!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-36-1",
+          "title": "تمرين أساسي: ActiveRecord",
+          "description": "قم بتطبيق ما تعلمته عن ActiveRecord في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ActiveRecord في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ActiveRecord",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ActiveRecord",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-36-2",
+          "title": "تمرين متوسط: ActiveRecord",
+          "description": "حل التمرين الثاني حول ActiveRecord في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ActiveRecord في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ActiveRecord",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ActiveRecord",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-36-3",
+          "title": "تمرين متقدم: ActiveRecord",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ActiveRecord.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ActiveRecord في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - ActiveRecord'\nprint(my_function())",
+          "expected_output": "Ruby - ActiveRecord",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم ActiveRecord؟",
+        "options": [
+          "تطبيق ActiveRecord في Ruby",
+          "تجاهل ActiveRecord في Ruby",
+          "إزالة ActiveRecord من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ActiveRecord هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ActiveRecord"
+        }
+      ]
+    },
+    {
+      "id": "ruby-37",
+      "title": "Ruby: التوجيه - الجزء 37",
+      "description": "تعلم التوجيه في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في Ruby\nprint('Hello from Ruby - التوجيه!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-37-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-37-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-37-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - التوجيه'\nprint(my_function())",
+          "expected_output": "Ruby - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في Ruby",
+          "تجاهل التوجيه في Ruby",
+          "إزالة التوجيه من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "ruby-38",
+      "title": "Ruby: MVC - الجزء 38",
+      "description": "تعلم MVC في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس MVC في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن MVC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ MVC في Ruby\nprint('Hello from Ruby - MVC!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-38-1",
+          "title": "تمرين أساسي: MVC",
+          "description": "قم بتطبيق ما تعلمته عن MVC في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن MVC في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن MVC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن MVC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-38-2",
+          "title": "تمرين متوسط: MVC",
+          "description": "حل التمرين الثاني حول MVC في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول MVC في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن MVC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن MVC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-38-3",
+          "title": "تمرين متقدم: MVC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ MVC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم MVC في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - MVC'\nprint(my_function())",
+          "expected_output": "Ruby - MVC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم MVC؟",
+        "options": [
+          "تطبيق MVC في Ruby",
+          "تجاهل MVC في Ruby",
+          "إزالة MVC من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم MVC هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن MVC"
+        }
+      ]
+    },
+    {
+      "id": "ruby-39",
+      "title": "Ruby: API - الجزء 39",
+      "description": "تعلم API في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في Ruby\nprint('Hello from Ruby - API!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-39-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-39-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-39-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - API'\nprint(my_function())",
+          "expected_output": "Ruby - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في Ruby",
+          "تجاهل API في Ruby",
+          "إزالة API من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "ruby-40",
+      "title": "Ruby: الاختبار - الجزء 40",
+      "description": "تعلم الاختبار في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Ruby\nprint('Hello from Ruby - الاختبار!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-40-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-40-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-40-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الاختبار'\nprint(my_function())",
+          "expected_output": "Ruby - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Ruby",
+          "تجاهل الاختبار في Ruby",
+          "إزالة الاختبار من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "ruby-41",
+      "title": "Ruby: المتغيرات - الجزء 41",
+      "description": "تعلم المتغيرات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Ruby\nprint('Hello from Ruby - المتغيرات!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-41-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-41-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-41-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - المتغيرات'\nprint(my_function())",
+          "expected_output": "Ruby - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Ruby",
+          "تجاهل المتغيرات في Ruby",
+          "إزالة المتغيرات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-42",
+      "title": "Ruby: الدوال - الجزء 42",
+      "description": "تعلم الدوال في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Ruby\nprint('Hello from Ruby - الدوال!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-42-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-42-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-42-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الدوال'\nprint(my_function())",
+          "expected_output": "Ruby - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Ruby",
+          "تجاهل الدوال في Ruby",
+          "إزالة الدوال من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "ruby-43",
+      "title": "Ruby: المصفوفات - الجزء 43",
+      "description": "تعلم المصفوفات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في Ruby\nprint('Hello from Ruby - المصفوفات!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-43-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-43-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-43-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - المصفوفات'\nprint(my_function())",
+          "expected_output": "Ruby - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في Ruby",
+          "تجاهل المصفوفات في Ruby",
+          "إزالة المصفوفات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-44",
+      "title": "Ruby: الكلاسات - الجزء 44",
+      "description": "تعلم الكلاسات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Ruby\nprint('Hello from Ruby - الكلاسات!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-44-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-44-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-44-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الكلاسات'\nprint(my_function())",
+          "expected_output": "Ruby - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Ruby",
+          "تجاهل الكلاسات في Ruby",
+          "إزالة الكلاسات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-45",
+      "title": "Ruby: Rails - الجزء 45",
+      "description": "تعلم Rails في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Rails في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Rails. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Rails في Ruby\nprint('Hello from Ruby - Rails!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-45-1",
+          "title": "تمرين أساسي: Rails",
+          "description": "قم بتطبيق ما تعلمته عن Rails في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Rails في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Rails",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Rails",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-45-2",
+          "title": "تمرين متوسط: Rails",
+          "description": "حل التمرين الثاني حول Rails في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Rails في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Rails",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Rails",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-45-3",
+          "title": "تمرين متقدم: Rails",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Rails.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Rails في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - Rails'\nprint(my_function())",
+          "expected_output": "Ruby - Rails",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم Rails؟",
+        "options": [
+          "تطبيق Rails في Ruby",
+          "تجاهل Rails في Ruby",
+          "إزالة Rails من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Rails هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Rails"
+        }
+      ]
+    },
+    {
+      "id": "ruby-46",
+      "title": "Ruby: ActiveRecord - الجزء 46",
+      "description": "تعلم ActiveRecord في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ActiveRecord في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ActiveRecord. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ActiveRecord في Ruby\nprint('Hello from Ruby - ActiveRecord!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-46-1",
+          "title": "تمرين أساسي: ActiveRecord",
+          "description": "قم بتطبيق ما تعلمته عن ActiveRecord في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ActiveRecord في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ActiveRecord",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ActiveRecord",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-46-2",
+          "title": "تمرين متوسط: ActiveRecord",
+          "description": "حل التمرين الثاني حول ActiveRecord في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ActiveRecord في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ActiveRecord",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ActiveRecord",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-46-3",
+          "title": "تمرين متقدم: ActiveRecord",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ActiveRecord.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ActiveRecord في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - ActiveRecord'\nprint(my_function())",
+          "expected_output": "Ruby - ActiveRecord",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم ActiveRecord؟",
+        "options": [
+          "تطبيق ActiveRecord في Ruby",
+          "تجاهل ActiveRecord في Ruby",
+          "إزالة ActiveRecord من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ActiveRecord هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ActiveRecord"
+        }
+      ]
+    },
+    {
+      "id": "ruby-47",
+      "title": "Ruby: التوجيه - الجزء 47",
+      "description": "تعلم التوجيه في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في Ruby\nprint('Hello from Ruby - التوجيه!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-47-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-47-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-47-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - التوجيه'\nprint(my_function())",
+          "expected_output": "Ruby - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في Ruby",
+          "تجاهل التوجيه في Ruby",
+          "إزالة التوجيه من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "ruby-48",
+      "title": "Ruby: MVC - الجزء 48",
+      "description": "تعلم MVC في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس MVC في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن MVC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ MVC في Ruby\nprint('Hello from Ruby - MVC!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-48-1",
+          "title": "تمرين أساسي: MVC",
+          "description": "قم بتطبيق ما تعلمته عن MVC في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن MVC في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن MVC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن MVC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-48-2",
+          "title": "تمرين متوسط: MVC",
+          "description": "حل التمرين الثاني حول MVC في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول MVC في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن MVC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن MVC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-48-3",
+          "title": "تمرين متقدم: MVC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ MVC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم MVC في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - MVC'\nprint(my_function())",
+          "expected_output": "Ruby - MVC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم MVC؟",
+        "options": [
+          "تطبيق MVC في Ruby",
+          "تجاهل MVC في Ruby",
+          "إزالة MVC من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم MVC هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن MVC"
+        }
+      ]
+    },
+    {
+      "id": "ruby-49",
+      "title": "Ruby: API - الجزء 49",
+      "description": "تعلم API في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في Ruby\nprint('Hello from Ruby - API!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-49-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-49-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-49-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - API'\nprint(my_function())",
+          "expected_output": "Ruby - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في Ruby",
+          "تجاهل API في Ruby",
+          "إزالة API من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "ruby-50",
+      "title": "Ruby: الاختبار - الجزء 50",
+      "description": "تعلم الاختبار في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Ruby\nprint('Hello from Ruby - الاختبار!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-50-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-50-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-50-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الاختبار'\nprint(my_function())",
+          "expected_output": "Ruby - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Ruby",
+          "تجاهل الاختبار في Ruby",
+          "إزالة الاختبار من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    },
+    {
+      "id": "ruby-51",
+      "title": "Ruby: المتغيرات - الجزء 51",
+      "description": "تعلم المتغيرات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Ruby\nprint('Hello from Ruby - المتغيرات!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-51-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-51-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-51-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - المتغيرات'\nprint(my_function())",
+          "expected_output": "Ruby - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Ruby",
+          "تجاهل المتغيرات في Ruby",
+          "إزالة المتغيرات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-52",
+      "title": "Ruby: الدوال - الجزء 52",
+      "description": "تعلم الدوال في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Ruby\nprint('Hello from Ruby - الدوال!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-52-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-52-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-52-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الدوال'\nprint(my_function())",
+          "expected_output": "Ruby - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Ruby",
+          "تجاهل الدوال في Ruby",
+          "إزالة الدوال من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "ruby-53",
+      "title": "Ruby: المصفوفات - الجزء 53",
+      "description": "تعلم المصفوفات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في Ruby\nprint('Hello from Ruby - المصفوفات!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-53-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-53-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-53-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - المصفوفات'\nprint(my_function())",
+          "expected_output": "Ruby - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في Ruby",
+          "تجاهل المصفوفات في Ruby",
+          "إزالة المصفوفات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-54",
+      "title": "Ruby: الكلاسات - الجزء 54",
+      "description": "تعلم الكلاسات في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Ruby\nprint('Hello from Ruby - الكلاسات!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-54-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-54-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-54-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الكلاسات'\nprint(my_function())",
+          "expected_output": "Ruby - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Ruby",
+          "تجاهل الكلاسات في Ruby",
+          "إزالة الكلاسات من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "ruby-55",
+      "title": "Ruby: Rails - الجزء 55",
+      "description": "تعلم Rails في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Rails في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Rails. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Rails في Ruby\nprint('Hello from Ruby - Rails!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-55-1",
+          "title": "تمرين أساسي: Rails",
+          "description": "قم بتطبيق ما تعلمته عن Rails في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Rails في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Rails",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Rails",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-55-2",
+          "title": "تمرين متوسط: Rails",
+          "description": "حل التمرين الثاني حول Rails في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Rails في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Rails",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Rails",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-55-3",
+          "title": "تمرين متقدم: Rails",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Rails.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Rails في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - Rails'\nprint(my_function())",
+          "expected_output": "Ruby - Rails",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم Rails؟",
+        "options": [
+          "تطبيق Rails في Ruby",
+          "تجاهل Rails في Ruby",
+          "إزالة Rails من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Rails هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Rails"
+        }
+      ]
+    },
+    {
+      "id": "ruby-56",
+      "title": "Ruby: ActiveRecord - الجزء 56",
+      "description": "تعلم ActiveRecord في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس ActiveRecord في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن ActiveRecord. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ ActiveRecord في Ruby\nprint('Hello from Ruby - ActiveRecord!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-56-1",
+          "title": "تمرين أساسي: ActiveRecord",
+          "description": "قم بتطبيق ما تعلمته عن ActiveRecord في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن ActiveRecord في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن ActiveRecord",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن ActiveRecord",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-56-2",
+          "title": "تمرين متوسط: ActiveRecord",
+          "description": "حل التمرين الثاني حول ActiveRecord في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول ActiveRecord في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ActiveRecord",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن ActiveRecord",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-56-3",
+          "title": "تمرين متقدم: ActiveRecord",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ ActiveRecord.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم ActiveRecord في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - ActiveRecord'\nprint(my_function())",
+          "expected_output": "Ruby - ActiveRecord",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم ActiveRecord؟",
+        "options": [
+          "تطبيق ActiveRecord في Ruby",
+          "تجاهل ActiveRecord في Ruby",
+          "إزالة ActiveRecord من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم ActiveRecord هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن ActiveRecord"
+        }
+      ]
+    },
+    {
+      "id": "ruby-57",
+      "title": "Ruby: التوجيه - الجزء 57",
+      "description": "تعلم التوجيه في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التوجيه في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التوجيه. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التوجيه في Ruby\nprint('Hello from Ruby - التوجيه!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-57-1",
+          "title": "تمرين أساسي: التوجيه",
+          "description": "قم بتطبيق ما تعلمته عن التوجيه في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التوجيه في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التوجيه",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-57-2",
+          "title": "تمرين متوسط: التوجيه",
+          "description": "حل التمرين الثاني حول التوجيه في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التوجيه في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التوجيه",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-57-3",
+          "title": "تمرين متقدم: التوجيه",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التوجيه.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التوجيه في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - التوجيه'\nprint(my_function())",
+          "expected_output": "Ruby - التوجيه",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم التوجيه؟",
+        "options": [
+          "تطبيق التوجيه في Ruby",
+          "تجاهل التوجيه في Ruby",
+          "إزالة التوجيه من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التوجيه هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التوجيه"
+        }
+      ]
+    },
+    {
+      "id": "ruby-58",
+      "title": "Ruby: MVC - الجزء 58",
+      "description": "تعلم MVC في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس MVC في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن MVC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ MVC في Ruby\nprint('Hello from Ruby - MVC!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-58-1",
+          "title": "تمرين أساسي: MVC",
+          "description": "قم بتطبيق ما تعلمته عن MVC في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن MVC في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن MVC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن MVC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-58-2",
+          "title": "تمرين متوسط: MVC",
+          "description": "حل التمرين الثاني حول MVC في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول MVC في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن MVC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن MVC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-58-3",
+          "title": "تمرين متقدم: MVC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ MVC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم MVC في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - MVC'\nprint(my_function())",
+          "expected_output": "Ruby - MVC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم MVC؟",
+        "options": [
+          "تطبيق MVC في Ruby",
+          "تجاهل MVC في Ruby",
+          "إزالة MVC من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم MVC هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن MVC"
+        }
+      ]
+    },
+    {
+      "id": "ruby-59",
+      "title": "Ruby: API - الجزء 59",
+      "description": "تعلم API في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس API في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن API. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ API في Ruby\nprint('Hello from Ruby - API!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-59-1",
+          "title": "تمرين أساسي: API",
+          "description": "قم بتطبيق ما تعلمته عن API في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن API في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن API",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-59-2",
+          "title": "تمرين متوسط: API",
+          "description": "حل التمرين الثاني حول API في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول API في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن API",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-59-3",
+          "title": "تمرين متقدم: API",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ API.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم API في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - API'\nprint(my_function())",
+          "expected_output": "Ruby - API",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم API؟",
+        "options": [
+          "تطبيق API في Ruby",
+          "تجاهل API في Ruby",
+          "إزالة API من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم API هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن API"
+        }
+      ]
+    },
+    {
+      "id": "ruby-60",
+      "title": "Ruby: الاختبار - الجزء 60",
+      "description": "تعلم الاختبار في Ruby بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاختبار في Ruby. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاختبار. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاختبار في Ruby\nprint('Hello from Ruby - الاختبار!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-ruby-60-1",
+          "title": "تمرين أساسي: الاختبار",
+          "description": "قم بتطبيق ما تعلمته عن الاختبار في Ruby. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاختبار في Ruby. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاختبار",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-ruby-60-2",
+          "title": "تمرين متوسط: الاختبار",
+          "description": "حل التمرين الثاني حول الاختبار في Ruby. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاختبار في Ruby. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Ruby هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاختبار",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-ruby-60-3",
+          "title": "تمرين متقدم: الاختبار",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاختبار.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاختبار في Ruby.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Ruby - الاختبار'\nprint(my_function())",
+          "expected_output": "Ruby - الاختبار",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Ruby، أي من التالي يتعلق بمفهوم الاختبار؟",
+        "options": [
+          "تطبيق الاختبار في Ruby",
+          "تجاهل الاختبار في Ruby",
+          "إزالة الاختبار من Ruby",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاختبار هو أحد المفاهيم الأساسية في Ruby وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاختبار"
+        }
+      ]
+    }
+  ]
+}

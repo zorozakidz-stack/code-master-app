@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "swift-1",
+      "title": "Swift: المتغيرات - الجزء 1",
+      "description": "تعلم المتغيرات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Swift\nprint('Hello from Swift - المتغيرات!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-1-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-1-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-1-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - المتغيرات'\nprint(my_function())",
+          "expected_output": "Swift - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Swift",
+          "تجاهل المتغيرات في Swift",
+          "إزالة المتغيرات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "swift-2",
+      "title": "Swift: الدوال - الجزء 2",
+      "description": "تعلم الدوال في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Swift\nprint('Hello from Swift - الدوال!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-2-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-2-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-2-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الدوال'\nprint(my_function())",
+          "expected_output": "Swift - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Swift",
+          "تجاهل الدوال في Swift",
+          "إزالة الدوال من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "swift-3",
+      "title": "Swift: الهياكل - الجزء 3",
+      "description": "تعلم الهياكل في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الهياكل في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الهياكل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الهياكل في Swift\nprint('Hello from Swift - الهياكل!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-3-1",
+          "title": "تمرين أساسي: الهياكل",
+          "description": "قم بتطبيق ما تعلمته عن الهياكل في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الهياكل في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الهياكل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الهياكل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-3-2",
+          "title": "تمرين متوسط: الهياكل",
+          "description": "حل التمرين الثاني حول الهياكل في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الهياكل في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الهياكل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الهياكل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-3-3",
+          "title": "تمرين متقدم: الهياكل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الهياكل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الهياكل في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الهياكل'\nprint(my_function())",
+          "expected_output": "Swift - الهياكل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الهياكل؟",
+        "options": [
+          "تطبيق الهياكل في Swift",
+          "تجاهل الهياكل في Swift",
+          "إزالة الهياكل من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الهياكل هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الهياكل"
+        }
+      ]
+    },
+    {
+      "id": "swift-4",
+      "title": "Swift: الكلاسات - الجزء 4",
+      "description": "تعلم الكلاسات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Swift\nprint('Hello from Swift - الكلاسات!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-4-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-4-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-4-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الكلاسات'\nprint(my_function())",
+          "expected_output": "Swift - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Swift",
+          "تجاهل الكلاسات في Swift",
+          "إزالة الكلاسات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "swift-5",
+      "title": "Swift: البروتوكولات - الجزء 5",
+      "description": "تعلم البروتوكولات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس البروتوكولات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن البروتوكولات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ البروتوكولات في Swift\nprint('Hello from Swift - البروتوكولات!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-5-1",
+          "title": "تمرين أساسي: البروتوكولات",
+          "description": "قم بتطبيق ما تعلمته عن البروتوكولات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن البروتوكولات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن البروتوكولات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن البروتوكولات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-5-2",
+          "title": "تمرين متوسط: البروتوكولات",
+          "description": "حل التمرين الثاني حول البروتوكولات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول البروتوكولات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن البروتوكولات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن البروتوكولات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-5-3",
+          "title": "تمرين متقدم: البروتوكولات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ البروتوكولات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم البروتوكولات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - البروتوكولات'\nprint(my_function())",
+          "expected_output": "Swift - البروتوكولات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم البروتوكولات؟",
+        "options": [
+          "تطبيق البروتوكولات في Swift",
+          "تجاهل البروتوكولات في Swift",
+          "إزالة البروتوكولات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم البروتوكولات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن البروتوكولات"
+        }
+      ]
+    },
+    {
+      "id": "swift-6",
+      "title": "Swift: Closures - الجزء 6",
+      "description": "تعلم Closures في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Closures في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Closures. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Closures في Swift\nprint('Hello from Swift - Closures!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-6-1",
+          "title": "تمرين أساسي: Closures",
+          "description": "قم بتطبيق ما تعلمته عن Closures في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Closures في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Closures",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Closures",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-6-2",
+          "title": "تمرين متوسط: Closures",
+          "description": "حل التمرين الثاني حول Closures في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Closures في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Closures",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Closures",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-6-3",
+          "title": "تمرين متقدم: Closures",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Closures.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Closures في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - Closures'\nprint(my_function())",
+          "expected_output": "Swift - Closures",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم Closures؟",
+        "options": [
+          "تطبيق Closures في Swift",
+          "تجاهل Closures في Swift",
+          "إزالة Closures من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Closures هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Closures"
+        }
+      ]
+    },
+    {
+      "id": "swift-7",
+      "title": "Swift: async - الجزء 7",
+      "description": "تعلم async في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس async في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن async. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ async في Swift\nprint('Hello from Swift - async!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-7-1",
+          "title": "تمرين أساسي: async",
+          "description": "قم بتطبيق ما تعلمته عن async في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن async في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-7-2",
+          "title": "تمرين متوسط: async",
+          "description": "حل التمرين الثاني حول async في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول async في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-7-3",
+          "title": "تمرين متقدم: async",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ async.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم async في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - async'\nprint(my_function())",
+          "expected_output": "Swift - async",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم async؟",
+        "options": [
+          "تطبيق async في Swift",
+          "تجاهل async في Swift",
+          "إزالة async من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم async هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن async"
+        }
+      ]
+    },
+    {
+      "id": "swift-8",
+      "title": "Swift: SwiftUI - الجزء 8",
+      "description": "تعلم SwiftUI في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SwiftUI في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SwiftUI. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SwiftUI في Swift\nprint('Hello from Swift - SwiftUI!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-8-1",
+          "title": "تمرين أساسي: SwiftUI",
+          "description": "قم بتطبيق ما تعلمته عن SwiftUI في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SwiftUI في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SwiftUI",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SwiftUI",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-8-2",
+          "title": "تمرين متوسط: SwiftUI",
+          "description": "حل التمرين الثاني حول SwiftUI في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SwiftUI في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SwiftUI",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SwiftUI",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-8-3",
+          "title": "تمرين متقدم: SwiftUI",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SwiftUI.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SwiftUI في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - SwiftUI'\nprint(my_function())",
+          "expected_output": "Swift - SwiftUI",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم SwiftUI؟",
+        "options": [
+          "تطبيق SwiftUI في Swift",
+          "تجاهل SwiftUI في Swift",
+          "إزالة SwiftUI من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SwiftUI هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SwiftUI"
+        }
+      ]
+    },
+    {
+      "id": "swift-9",
+      "title": "Swift: UIKit - الجزء 9",
+      "description": "تعلم UIKit في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس UIKit في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن UIKit. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ UIKit في Swift\nprint('Hello from Swift - UIKit!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-9-1",
+          "title": "تمرين أساسي: UIKit",
+          "description": "قم بتطبيق ما تعلمته عن UIKit في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن UIKit في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن UIKit",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن UIKit",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-9-2",
+          "title": "تمرين متوسط: UIKit",
+          "description": "حل التمرين الثاني حول UIKit في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول UIKit في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن UIKit",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن UIKit",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-9-3",
+          "title": "تمرين متقدم: UIKit",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ UIKit.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم UIKit في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - UIKit'\nprint(my_function())",
+          "expected_output": "Swift - UIKit",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم UIKit؟",
+        "options": [
+          "تطبيق UIKit في Swift",
+          "تجاهل UIKit في Swift",
+          "إزالة UIKit من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم UIKit هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن UIKit"
+        }
+      ]
+    },
+    {
+      "id": "swift-10",
+      "title": "Swift: CoreData - الجزء 10",
+      "description": "تعلم CoreData في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CoreData في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CoreData. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CoreData في Swift\nprint('Hello from Swift - CoreData!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-10-1",
+          "title": "تمرين أساسي: CoreData",
+          "description": "قم بتطبيق ما تعلمته عن CoreData في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CoreData في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CoreData",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CoreData",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-10-2",
+          "title": "تمرين متوسط: CoreData",
+          "description": "حل التمرين الثاني حول CoreData في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CoreData في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CoreData",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CoreData",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-10-3",
+          "title": "تمرين متقدم: CoreData",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CoreData.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CoreData في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - CoreData'\nprint(my_function())",
+          "expected_output": "Swift - CoreData",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم CoreData؟",
+        "options": [
+          "تطبيق CoreData في Swift",
+          "تجاهل CoreData في Swift",
+          "إزالة CoreData من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CoreData هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CoreData"
+        }
+      ]
+    },
+    {
+      "id": "swift-11",
+      "title": "Swift: المتغيرات - الجزء 11",
+      "description": "تعلم المتغيرات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Swift\nprint('Hello from Swift - المتغيرات!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-11-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-11-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-11-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - المتغيرات'\nprint(my_function())",
+          "expected_output": "Swift - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Swift",
+          "تجاهل المتغيرات في Swift",
+          "إزالة المتغيرات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "swift-12",
+      "title": "Swift: الدوال - الجزء 12",
+      "description": "تعلم الدوال في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Swift\nprint('Hello from Swift - الدوال!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-12-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-12-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-12-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الدوال'\nprint(my_function())",
+          "expected_output": "Swift - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Swift",
+          "تجاهل الدوال في Swift",
+          "إزالة الدوال من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "swift-13",
+      "title": "Swift: الهياكل - الجزء 13",
+      "description": "تعلم الهياكل في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الهياكل في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الهياكل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الهياكل في Swift\nprint('Hello from Swift - الهياكل!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-13-1",
+          "title": "تمرين أساسي: الهياكل",
+          "description": "قم بتطبيق ما تعلمته عن الهياكل في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الهياكل في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الهياكل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الهياكل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-13-2",
+          "title": "تمرين متوسط: الهياكل",
+          "description": "حل التمرين الثاني حول الهياكل في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الهياكل في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الهياكل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الهياكل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-13-3",
+          "title": "تمرين متقدم: الهياكل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الهياكل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الهياكل في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الهياكل'\nprint(my_function())",
+          "expected_output": "Swift - الهياكل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الهياكل؟",
+        "options": [
+          "تطبيق الهياكل في Swift",
+          "تجاهل الهياكل في Swift",
+          "إزالة الهياكل من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الهياكل هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الهياكل"
+        }
+      ]
+    },
+    {
+      "id": "swift-14",
+      "title": "Swift: الكلاسات - الجزء 14",
+      "description": "تعلم الكلاسات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Swift\nprint('Hello from Swift - الكلاسات!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-14-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-14-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-14-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الكلاسات'\nprint(my_function())",
+          "expected_output": "Swift - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Swift",
+          "تجاهل الكلاسات في Swift",
+          "إزالة الكلاسات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "swift-15",
+      "title": "Swift: البروتوكولات - الجزء 15",
+      "description": "تعلم البروتوكولات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس البروتوكولات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن البروتوكولات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ البروتوكولات في Swift\nprint('Hello from Swift - البروتوكولات!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-15-1",
+          "title": "تمرين أساسي: البروتوكولات",
+          "description": "قم بتطبيق ما تعلمته عن البروتوكولات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن البروتوكولات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن البروتوكولات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن البروتوكولات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-15-2",
+          "title": "تمرين متوسط: البروتوكولات",
+          "description": "حل التمرين الثاني حول البروتوكولات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول البروتوكولات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن البروتوكولات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن البروتوكولات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-15-3",
+          "title": "تمرين متقدم: البروتوكولات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ البروتوكولات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم البروتوكولات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - البروتوكولات'\nprint(my_function())",
+          "expected_output": "Swift - البروتوكولات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم البروتوكولات؟",
+        "options": [
+          "تطبيق البروتوكولات في Swift",
+          "تجاهل البروتوكولات في Swift",
+          "إزالة البروتوكولات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم البروتوكولات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن البروتوكولات"
+        }
+      ]
+    },
+    {
+      "id": "swift-16",
+      "title": "Swift: Closures - الجزء 16",
+      "description": "تعلم Closures في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Closures في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Closures. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Closures في Swift\nprint('Hello from Swift - Closures!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-16-1",
+          "title": "تمرين أساسي: Closures",
+          "description": "قم بتطبيق ما تعلمته عن Closures في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Closures في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Closures",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Closures",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-16-2",
+          "title": "تمرين متوسط: Closures",
+          "description": "حل التمرين الثاني حول Closures في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Closures في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Closures",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Closures",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-16-3",
+          "title": "تمرين متقدم: Closures",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Closures.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Closures في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - Closures'\nprint(my_function())",
+          "expected_output": "Swift - Closures",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم Closures؟",
+        "options": [
+          "تطبيق Closures في Swift",
+          "تجاهل Closures في Swift",
+          "إزالة Closures من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Closures هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Closures"
+        }
+      ]
+    },
+    {
+      "id": "swift-17",
+      "title": "Swift: async - الجزء 17",
+      "description": "تعلم async في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس async في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن async. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ async في Swift\nprint('Hello from Swift - async!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-17-1",
+          "title": "تمرين أساسي: async",
+          "description": "قم بتطبيق ما تعلمته عن async في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن async في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-17-2",
+          "title": "تمرين متوسط: async",
+          "description": "حل التمرين الثاني حول async في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول async في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-17-3",
+          "title": "تمرين متقدم: async",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ async.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم async في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - async'\nprint(my_function())",
+          "expected_output": "Swift - async",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم async؟",
+        "options": [
+          "تطبيق async في Swift",
+          "تجاهل async في Swift",
+          "إزالة async من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم async هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن async"
+        }
+      ]
+    },
+    {
+      "id": "swift-18",
+      "title": "Swift: SwiftUI - الجزء 18",
+      "description": "تعلم SwiftUI في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SwiftUI في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SwiftUI. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SwiftUI في Swift\nprint('Hello from Swift - SwiftUI!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-18-1",
+          "title": "تمرين أساسي: SwiftUI",
+          "description": "قم بتطبيق ما تعلمته عن SwiftUI في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SwiftUI في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SwiftUI",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SwiftUI",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-18-2",
+          "title": "تمرين متوسط: SwiftUI",
+          "description": "حل التمرين الثاني حول SwiftUI في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SwiftUI في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SwiftUI",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SwiftUI",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-18-3",
+          "title": "تمرين متقدم: SwiftUI",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SwiftUI.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SwiftUI في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - SwiftUI'\nprint(my_function())",
+          "expected_output": "Swift - SwiftUI",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم SwiftUI؟",
+        "options": [
+          "تطبيق SwiftUI في Swift",
+          "تجاهل SwiftUI في Swift",
+          "إزالة SwiftUI من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SwiftUI هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SwiftUI"
+        }
+      ]
+    },
+    {
+      "id": "swift-19",
+      "title": "Swift: UIKit - الجزء 19",
+      "description": "تعلم UIKit في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس UIKit في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن UIKit. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ UIKit في Swift\nprint('Hello from Swift - UIKit!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-19-1",
+          "title": "تمرين أساسي: UIKit",
+          "description": "قم بتطبيق ما تعلمته عن UIKit في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن UIKit في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن UIKit",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن UIKit",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-19-2",
+          "title": "تمرين متوسط: UIKit",
+          "description": "حل التمرين الثاني حول UIKit في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول UIKit في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن UIKit",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن UIKit",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-19-3",
+          "title": "تمرين متقدم: UIKit",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ UIKit.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم UIKit في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - UIKit'\nprint(my_function())",
+          "expected_output": "Swift - UIKit",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم UIKit؟",
+        "options": [
+          "تطبيق UIKit في Swift",
+          "تجاهل UIKit في Swift",
+          "إزالة UIKit من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم UIKit هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن UIKit"
+        }
+      ]
+    },
+    {
+      "id": "swift-20",
+      "title": "Swift: CoreData - الجزء 20",
+      "description": "تعلم CoreData في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CoreData في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CoreData. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CoreData في Swift\nprint('Hello from Swift - CoreData!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-20-1",
+          "title": "تمرين أساسي: CoreData",
+          "description": "قم بتطبيق ما تعلمته عن CoreData في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CoreData في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CoreData",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CoreData",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-20-2",
+          "title": "تمرين متوسط: CoreData",
+          "description": "حل التمرين الثاني حول CoreData في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CoreData في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CoreData",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CoreData",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-20-3",
+          "title": "تمرين متقدم: CoreData",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CoreData.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CoreData في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - CoreData'\nprint(my_function())",
+          "expected_output": "Swift - CoreData",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم CoreData؟",
+        "options": [
+          "تطبيق CoreData في Swift",
+          "تجاهل CoreData في Swift",
+          "إزالة CoreData من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CoreData هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CoreData"
+        }
+      ]
+    },
+    {
+      "id": "swift-21",
+      "title": "Swift: المتغيرات - الجزء 21",
+      "description": "تعلم المتغيرات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Swift\nprint('Hello from Swift - المتغيرات!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-21-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-21-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-21-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - المتغيرات'\nprint(my_function())",
+          "expected_output": "Swift - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Swift",
+          "تجاهل المتغيرات في Swift",
+          "إزالة المتغيرات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "swift-22",
+      "title": "Swift: الدوال - الجزء 22",
+      "description": "تعلم الدوال في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Swift\nprint('Hello from Swift - الدوال!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-22-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-22-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-22-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الدوال'\nprint(my_function())",
+          "expected_output": "Swift - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Swift",
+          "تجاهل الدوال في Swift",
+          "إزالة الدوال من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "swift-23",
+      "title": "Swift: الهياكل - الجزء 23",
+      "description": "تعلم الهياكل في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الهياكل في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الهياكل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الهياكل في Swift\nprint('Hello from Swift - الهياكل!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-23-1",
+          "title": "تمرين أساسي: الهياكل",
+          "description": "قم بتطبيق ما تعلمته عن الهياكل في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الهياكل في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الهياكل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الهياكل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-23-2",
+          "title": "تمرين متوسط: الهياكل",
+          "description": "حل التمرين الثاني حول الهياكل في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الهياكل في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الهياكل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الهياكل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-23-3",
+          "title": "تمرين متقدم: الهياكل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الهياكل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الهياكل في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الهياكل'\nprint(my_function())",
+          "expected_output": "Swift - الهياكل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الهياكل؟",
+        "options": [
+          "تطبيق الهياكل في Swift",
+          "تجاهل الهياكل في Swift",
+          "إزالة الهياكل من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الهياكل هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الهياكل"
+        }
+      ]
+    },
+    {
+      "id": "swift-24",
+      "title": "Swift: الكلاسات - الجزء 24",
+      "description": "تعلم الكلاسات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Swift\nprint('Hello from Swift - الكلاسات!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-24-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-24-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-24-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الكلاسات'\nprint(my_function())",
+          "expected_output": "Swift - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Swift",
+          "تجاهل الكلاسات في Swift",
+          "إزالة الكلاسات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "swift-25",
+      "title": "Swift: البروتوكولات - الجزء 25",
+      "description": "تعلم البروتوكولات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس البروتوكولات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن البروتوكولات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ البروتوكولات في Swift\nprint('Hello from Swift - البروتوكولات!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-25-1",
+          "title": "تمرين أساسي: البروتوكولات",
+          "description": "قم بتطبيق ما تعلمته عن البروتوكولات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن البروتوكولات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن البروتوكولات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن البروتوكولات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-25-2",
+          "title": "تمرين متوسط: البروتوكولات",
+          "description": "حل التمرين الثاني حول البروتوكولات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول البروتوكولات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن البروتوكولات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن البروتوكولات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-25-3",
+          "title": "تمرين متقدم: البروتوكولات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ البروتوكولات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم البروتوكولات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - البروتوكولات'\nprint(my_function())",
+          "expected_output": "Swift - البروتوكولات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم البروتوكولات؟",
+        "options": [
+          "تطبيق البروتوكولات في Swift",
+          "تجاهل البروتوكولات في Swift",
+          "إزالة البروتوكولات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم البروتوكولات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن البروتوكولات"
+        }
+      ]
+    },
+    {
+      "id": "swift-26",
+      "title": "Swift: Closures - الجزء 26",
+      "description": "تعلم Closures في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Closures في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Closures. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Closures في Swift\nprint('Hello from Swift - Closures!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-26-1",
+          "title": "تمرين أساسي: Closures",
+          "description": "قم بتطبيق ما تعلمته عن Closures في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Closures في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Closures",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Closures",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-26-2",
+          "title": "تمرين متوسط: Closures",
+          "description": "حل التمرين الثاني حول Closures في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Closures في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Closures",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Closures",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-26-3",
+          "title": "تمرين متقدم: Closures",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Closures.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Closures في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - Closures'\nprint(my_function())",
+          "expected_output": "Swift - Closures",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم Closures؟",
+        "options": [
+          "تطبيق Closures في Swift",
+          "تجاهل Closures في Swift",
+          "إزالة Closures من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Closures هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Closures"
+        }
+      ]
+    },
+    {
+      "id": "swift-27",
+      "title": "Swift: async - الجزء 27",
+      "description": "تعلم async في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس async في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن async. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ async في Swift\nprint('Hello from Swift - async!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-27-1",
+          "title": "تمرين أساسي: async",
+          "description": "قم بتطبيق ما تعلمته عن async في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن async في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-27-2",
+          "title": "تمرين متوسط: async",
+          "description": "حل التمرين الثاني حول async في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول async في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-27-3",
+          "title": "تمرين متقدم: async",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ async.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم async في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - async'\nprint(my_function())",
+          "expected_output": "Swift - async",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم async؟",
+        "options": [
+          "تطبيق async في Swift",
+          "تجاهل async في Swift",
+          "إزالة async من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم async هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن async"
+        }
+      ]
+    },
+    {
+      "id": "swift-28",
+      "title": "Swift: SwiftUI - الجزء 28",
+      "description": "تعلم SwiftUI في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SwiftUI في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SwiftUI. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SwiftUI في Swift\nprint('Hello from Swift - SwiftUI!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-28-1",
+          "title": "تمرين أساسي: SwiftUI",
+          "description": "قم بتطبيق ما تعلمته عن SwiftUI في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SwiftUI في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SwiftUI",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SwiftUI",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-28-2",
+          "title": "تمرين متوسط: SwiftUI",
+          "description": "حل التمرين الثاني حول SwiftUI في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SwiftUI في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SwiftUI",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SwiftUI",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-28-3",
+          "title": "تمرين متقدم: SwiftUI",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SwiftUI.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SwiftUI في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - SwiftUI'\nprint(my_function())",
+          "expected_output": "Swift - SwiftUI",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم SwiftUI؟",
+        "options": [
+          "تطبيق SwiftUI في Swift",
+          "تجاهل SwiftUI في Swift",
+          "إزالة SwiftUI من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SwiftUI هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SwiftUI"
+        }
+      ]
+    },
+    {
+      "id": "swift-29",
+      "title": "Swift: UIKit - الجزء 29",
+      "description": "تعلم UIKit في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس UIKit في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن UIKit. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ UIKit في Swift\nprint('Hello from Swift - UIKit!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-29-1",
+          "title": "تمرين أساسي: UIKit",
+          "description": "قم بتطبيق ما تعلمته عن UIKit في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن UIKit في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن UIKit",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن UIKit",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-29-2",
+          "title": "تمرين متوسط: UIKit",
+          "description": "حل التمرين الثاني حول UIKit في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول UIKit في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن UIKit",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن UIKit",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-29-3",
+          "title": "تمرين متقدم: UIKit",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ UIKit.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم UIKit في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - UIKit'\nprint(my_function())",
+          "expected_output": "Swift - UIKit",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم UIKit؟",
+        "options": [
+          "تطبيق UIKit في Swift",
+          "تجاهل UIKit في Swift",
+          "إزالة UIKit من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم UIKit هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن UIKit"
+        }
+      ]
+    },
+    {
+      "id": "swift-30",
+      "title": "Swift: CoreData - الجزء 30",
+      "description": "تعلم CoreData في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CoreData في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CoreData. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CoreData في Swift\nprint('Hello from Swift - CoreData!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-30-1",
+          "title": "تمرين أساسي: CoreData",
+          "description": "قم بتطبيق ما تعلمته عن CoreData في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CoreData في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CoreData",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CoreData",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-30-2",
+          "title": "تمرين متوسط: CoreData",
+          "description": "حل التمرين الثاني حول CoreData في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CoreData في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CoreData",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CoreData",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-30-3",
+          "title": "تمرين متقدم: CoreData",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CoreData.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CoreData في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - CoreData'\nprint(my_function())",
+          "expected_output": "Swift - CoreData",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم CoreData؟",
+        "options": [
+          "تطبيق CoreData في Swift",
+          "تجاهل CoreData في Swift",
+          "إزالة CoreData من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CoreData هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CoreData"
+        }
+      ]
+    },
+    {
+      "id": "swift-31",
+      "title": "Swift: المتغيرات - الجزء 31",
+      "description": "تعلم المتغيرات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Swift\nprint('Hello from Swift - المتغيرات!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-31-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-31-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-31-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - المتغيرات'\nprint(my_function())",
+          "expected_output": "Swift - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Swift",
+          "تجاهل المتغيرات في Swift",
+          "إزالة المتغيرات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "swift-32",
+      "title": "Swift: الدوال - الجزء 32",
+      "description": "تعلم الدوال في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Swift\nprint('Hello from Swift - الدوال!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-32-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-32-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-32-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الدوال'\nprint(my_function())",
+          "expected_output": "Swift - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Swift",
+          "تجاهل الدوال في Swift",
+          "إزالة الدوال من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "swift-33",
+      "title": "Swift: الهياكل - الجزء 33",
+      "description": "تعلم الهياكل في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الهياكل في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الهياكل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الهياكل في Swift\nprint('Hello from Swift - الهياكل!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-33-1",
+          "title": "تمرين أساسي: الهياكل",
+          "description": "قم بتطبيق ما تعلمته عن الهياكل في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الهياكل في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الهياكل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الهياكل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-33-2",
+          "title": "تمرين متوسط: الهياكل",
+          "description": "حل التمرين الثاني حول الهياكل في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الهياكل في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الهياكل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الهياكل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-33-3",
+          "title": "تمرين متقدم: الهياكل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الهياكل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الهياكل في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الهياكل'\nprint(my_function())",
+          "expected_output": "Swift - الهياكل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الهياكل؟",
+        "options": [
+          "تطبيق الهياكل في Swift",
+          "تجاهل الهياكل في Swift",
+          "إزالة الهياكل من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الهياكل هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الهياكل"
+        }
+      ]
+    },
+    {
+      "id": "swift-34",
+      "title": "Swift: الكلاسات - الجزء 34",
+      "description": "تعلم الكلاسات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Swift\nprint('Hello from Swift - الكلاسات!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-34-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-34-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-34-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الكلاسات'\nprint(my_function())",
+          "expected_output": "Swift - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Swift",
+          "تجاهل الكلاسات في Swift",
+          "إزالة الكلاسات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "swift-35",
+      "title": "Swift: البروتوكولات - الجزء 35",
+      "description": "تعلم البروتوكولات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس البروتوكولات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن البروتوكولات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ البروتوكولات في Swift\nprint('Hello from Swift - البروتوكولات!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-35-1",
+          "title": "تمرين أساسي: البروتوكولات",
+          "description": "قم بتطبيق ما تعلمته عن البروتوكولات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن البروتوكولات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن البروتوكولات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن البروتوكولات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-35-2",
+          "title": "تمرين متوسط: البروتوكولات",
+          "description": "حل التمرين الثاني حول البروتوكولات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول البروتوكولات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن البروتوكولات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن البروتوكولات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-35-3",
+          "title": "تمرين متقدم: البروتوكولات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ البروتوكولات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم البروتوكولات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - البروتوكولات'\nprint(my_function())",
+          "expected_output": "Swift - البروتوكولات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم البروتوكولات؟",
+        "options": [
+          "تطبيق البروتوكولات في Swift",
+          "تجاهل البروتوكولات في Swift",
+          "إزالة البروتوكولات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم البروتوكولات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن البروتوكولات"
+        }
+      ]
+    },
+    {
+      "id": "swift-36",
+      "title": "Swift: Closures - الجزء 36",
+      "description": "تعلم Closures في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Closures في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Closures. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Closures في Swift\nprint('Hello from Swift - Closures!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-36-1",
+          "title": "تمرين أساسي: Closures",
+          "description": "قم بتطبيق ما تعلمته عن Closures في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Closures في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Closures",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Closures",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-36-2",
+          "title": "تمرين متوسط: Closures",
+          "description": "حل التمرين الثاني حول Closures في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Closures في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Closures",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Closures",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-36-3",
+          "title": "تمرين متقدم: Closures",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Closures.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Closures في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - Closures'\nprint(my_function())",
+          "expected_output": "Swift - Closures",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم Closures؟",
+        "options": [
+          "تطبيق Closures في Swift",
+          "تجاهل Closures في Swift",
+          "إزالة Closures من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Closures هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Closures"
+        }
+      ]
+    },
+    {
+      "id": "swift-37",
+      "title": "Swift: async - الجزء 37",
+      "description": "تعلم async في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس async في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن async. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ async في Swift\nprint('Hello from Swift - async!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-37-1",
+          "title": "تمرين أساسي: async",
+          "description": "قم بتطبيق ما تعلمته عن async في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن async في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-37-2",
+          "title": "تمرين متوسط: async",
+          "description": "حل التمرين الثاني حول async في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول async في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-37-3",
+          "title": "تمرين متقدم: async",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ async.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم async في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - async'\nprint(my_function())",
+          "expected_output": "Swift - async",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم async؟",
+        "options": [
+          "تطبيق async في Swift",
+          "تجاهل async في Swift",
+          "إزالة async من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم async هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن async"
+        }
+      ]
+    },
+    {
+      "id": "swift-38",
+      "title": "Swift: SwiftUI - الجزء 38",
+      "description": "تعلم SwiftUI في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SwiftUI في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SwiftUI. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SwiftUI في Swift\nprint('Hello from Swift - SwiftUI!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-38-1",
+          "title": "تمرين أساسي: SwiftUI",
+          "description": "قم بتطبيق ما تعلمته عن SwiftUI في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SwiftUI في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SwiftUI",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SwiftUI",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-38-2",
+          "title": "تمرين متوسط: SwiftUI",
+          "description": "حل التمرين الثاني حول SwiftUI في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SwiftUI في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SwiftUI",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SwiftUI",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-38-3",
+          "title": "تمرين متقدم: SwiftUI",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SwiftUI.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SwiftUI في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - SwiftUI'\nprint(my_function())",
+          "expected_output": "Swift - SwiftUI",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم SwiftUI؟",
+        "options": [
+          "تطبيق SwiftUI في Swift",
+          "تجاهل SwiftUI في Swift",
+          "إزالة SwiftUI من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SwiftUI هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SwiftUI"
+        }
+      ]
+    },
+    {
+      "id": "swift-39",
+      "title": "Swift: UIKit - الجزء 39",
+      "description": "تعلم UIKit في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس UIKit في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن UIKit. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ UIKit في Swift\nprint('Hello from Swift - UIKit!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-39-1",
+          "title": "تمرين أساسي: UIKit",
+          "description": "قم بتطبيق ما تعلمته عن UIKit في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن UIKit في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن UIKit",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن UIKit",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-39-2",
+          "title": "تمرين متوسط: UIKit",
+          "description": "حل التمرين الثاني حول UIKit في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول UIKit في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن UIKit",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن UIKit",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-39-3",
+          "title": "تمرين متقدم: UIKit",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ UIKit.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم UIKit في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - UIKit'\nprint(my_function())",
+          "expected_output": "Swift - UIKit",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم UIKit؟",
+        "options": [
+          "تطبيق UIKit في Swift",
+          "تجاهل UIKit في Swift",
+          "إزالة UIKit من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم UIKit هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن UIKit"
+        }
+      ]
+    },
+    {
+      "id": "swift-40",
+      "title": "Swift: CoreData - الجزء 40",
+      "description": "تعلم CoreData في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CoreData في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CoreData. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CoreData في Swift\nprint('Hello from Swift - CoreData!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-40-1",
+          "title": "تمرين أساسي: CoreData",
+          "description": "قم بتطبيق ما تعلمته عن CoreData في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CoreData في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CoreData",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CoreData",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-40-2",
+          "title": "تمرين متوسط: CoreData",
+          "description": "حل التمرين الثاني حول CoreData في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CoreData في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CoreData",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CoreData",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-40-3",
+          "title": "تمرين متقدم: CoreData",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CoreData.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CoreData في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - CoreData'\nprint(my_function())",
+          "expected_output": "Swift - CoreData",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم CoreData؟",
+        "options": [
+          "تطبيق CoreData في Swift",
+          "تجاهل CoreData في Swift",
+          "إزالة CoreData من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CoreData هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CoreData"
+        }
+      ]
+    },
+    {
+      "id": "swift-41",
+      "title": "Swift: المتغيرات - الجزء 41",
+      "description": "تعلم المتغيرات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Swift\nprint('Hello from Swift - المتغيرات!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-41-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-41-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-41-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - المتغيرات'\nprint(my_function())",
+          "expected_output": "Swift - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Swift",
+          "تجاهل المتغيرات في Swift",
+          "إزالة المتغيرات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "swift-42",
+      "title": "Swift: الدوال - الجزء 42",
+      "description": "تعلم الدوال في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Swift\nprint('Hello from Swift - الدوال!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-42-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-42-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-42-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الدوال'\nprint(my_function())",
+          "expected_output": "Swift - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Swift",
+          "تجاهل الدوال في Swift",
+          "إزالة الدوال من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "swift-43",
+      "title": "Swift: الهياكل - الجزء 43",
+      "description": "تعلم الهياكل في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الهياكل في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الهياكل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الهياكل في Swift\nprint('Hello from Swift - الهياكل!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-43-1",
+          "title": "تمرين أساسي: الهياكل",
+          "description": "قم بتطبيق ما تعلمته عن الهياكل في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الهياكل في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الهياكل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الهياكل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-43-2",
+          "title": "تمرين متوسط: الهياكل",
+          "description": "حل التمرين الثاني حول الهياكل في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الهياكل في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الهياكل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الهياكل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-43-3",
+          "title": "تمرين متقدم: الهياكل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الهياكل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الهياكل في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الهياكل'\nprint(my_function())",
+          "expected_output": "Swift - الهياكل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الهياكل؟",
+        "options": [
+          "تطبيق الهياكل في Swift",
+          "تجاهل الهياكل في Swift",
+          "إزالة الهياكل من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الهياكل هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الهياكل"
+        }
+      ]
+    },
+    {
+      "id": "swift-44",
+      "title": "Swift: الكلاسات - الجزء 44",
+      "description": "تعلم الكلاسات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Swift\nprint('Hello from Swift - الكلاسات!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-44-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-44-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-44-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الكلاسات'\nprint(my_function())",
+          "expected_output": "Swift - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Swift",
+          "تجاهل الكلاسات في Swift",
+          "إزالة الكلاسات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "swift-45",
+      "title": "Swift: البروتوكولات - الجزء 45",
+      "description": "تعلم البروتوكولات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس البروتوكولات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن البروتوكولات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ البروتوكولات في Swift\nprint('Hello from Swift - البروتوكولات!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-45-1",
+          "title": "تمرين أساسي: البروتوكولات",
+          "description": "قم بتطبيق ما تعلمته عن البروتوكولات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن البروتوكولات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن البروتوكولات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن البروتوكولات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-45-2",
+          "title": "تمرين متوسط: البروتوكولات",
+          "description": "حل التمرين الثاني حول البروتوكولات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول البروتوكولات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن البروتوكولات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن البروتوكولات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-45-3",
+          "title": "تمرين متقدم: البروتوكولات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ البروتوكولات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم البروتوكولات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - البروتوكولات'\nprint(my_function())",
+          "expected_output": "Swift - البروتوكولات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم البروتوكولات؟",
+        "options": [
+          "تطبيق البروتوكولات في Swift",
+          "تجاهل البروتوكولات في Swift",
+          "إزالة البروتوكولات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم البروتوكولات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن البروتوكولات"
+        }
+      ]
+    },
+    {
+      "id": "swift-46",
+      "title": "Swift: Closures - الجزء 46",
+      "description": "تعلم Closures في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Closures في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Closures. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Closures في Swift\nprint('Hello from Swift - Closures!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-46-1",
+          "title": "تمرين أساسي: Closures",
+          "description": "قم بتطبيق ما تعلمته عن Closures في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Closures في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Closures",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Closures",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-46-2",
+          "title": "تمرين متوسط: Closures",
+          "description": "حل التمرين الثاني حول Closures في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Closures في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Closures",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Closures",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-46-3",
+          "title": "تمرين متقدم: Closures",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Closures.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Closures في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - Closures'\nprint(my_function())",
+          "expected_output": "Swift - Closures",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم Closures؟",
+        "options": [
+          "تطبيق Closures في Swift",
+          "تجاهل Closures في Swift",
+          "إزالة Closures من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Closures هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Closures"
+        }
+      ]
+    },
+    {
+      "id": "swift-47",
+      "title": "Swift: async - الجزء 47",
+      "description": "تعلم async في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس async في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن async. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ async في Swift\nprint('Hello from Swift - async!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-47-1",
+          "title": "تمرين أساسي: async",
+          "description": "قم بتطبيق ما تعلمته عن async في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن async في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-47-2",
+          "title": "تمرين متوسط: async",
+          "description": "حل التمرين الثاني حول async في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول async في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-47-3",
+          "title": "تمرين متقدم: async",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ async.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم async في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - async'\nprint(my_function())",
+          "expected_output": "Swift - async",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم async؟",
+        "options": [
+          "تطبيق async في Swift",
+          "تجاهل async في Swift",
+          "إزالة async من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم async هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن async"
+        }
+      ]
+    },
+    {
+      "id": "swift-48",
+      "title": "Swift: SwiftUI - الجزء 48",
+      "description": "تعلم SwiftUI في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SwiftUI في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SwiftUI. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SwiftUI في Swift\nprint('Hello from Swift - SwiftUI!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-48-1",
+          "title": "تمرين أساسي: SwiftUI",
+          "description": "قم بتطبيق ما تعلمته عن SwiftUI في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SwiftUI في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SwiftUI",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SwiftUI",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-48-2",
+          "title": "تمرين متوسط: SwiftUI",
+          "description": "حل التمرين الثاني حول SwiftUI في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SwiftUI في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SwiftUI",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SwiftUI",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-48-3",
+          "title": "تمرين متقدم: SwiftUI",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SwiftUI.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SwiftUI في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - SwiftUI'\nprint(my_function())",
+          "expected_output": "Swift - SwiftUI",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم SwiftUI؟",
+        "options": [
+          "تطبيق SwiftUI في Swift",
+          "تجاهل SwiftUI في Swift",
+          "إزالة SwiftUI من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SwiftUI هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SwiftUI"
+        }
+      ]
+    },
+    {
+      "id": "swift-49",
+      "title": "Swift: UIKit - الجزء 49",
+      "description": "تعلم UIKit في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس UIKit في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن UIKit. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ UIKit في Swift\nprint('Hello from Swift - UIKit!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-49-1",
+          "title": "تمرين أساسي: UIKit",
+          "description": "قم بتطبيق ما تعلمته عن UIKit في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن UIKit في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن UIKit",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن UIKit",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-49-2",
+          "title": "تمرين متوسط: UIKit",
+          "description": "حل التمرين الثاني حول UIKit في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول UIKit في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن UIKit",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن UIKit",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-49-3",
+          "title": "تمرين متقدم: UIKit",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ UIKit.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم UIKit في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - UIKit'\nprint(my_function())",
+          "expected_output": "Swift - UIKit",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم UIKit؟",
+        "options": [
+          "تطبيق UIKit في Swift",
+          "تجاهل UIKit في Swift",
+          "إزالة UIKit من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم UIKit هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن UIKit"
+        }
+      ]
+    },
+    {
+      "id": "swift-50",
+      "title": "Swift: CoreData - الجزء 50",
+      "description": "تعلم CoreData في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CoreData في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CoreData. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CoreData في Swift\nprint('Hello from Swift - CoreData!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-50-1",
+          "title": "تمرين أساسي: CoreData",
+          "description": "قم بتطبيق ما تعلمته عن CoreData في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CoreData في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CoreData",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CoreData",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-50-2",
+          "title": "تمرين متوسط: CoreData",
+          "description": "حل التمرين الثاني حول CoreData في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CoreData في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CoreData",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CoreData",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-50-3",
+          "title": "تمرين متقدم: CoreData",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CoreData.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CoreData في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - CoreData'\nprint(my_function())",
+          "expected_output": "Swift - CoreData",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم CoreData؟",
+        "options": [
+          "تطبيق CoreData في Swift",
+          "تجاهل CoreData في Swift",
+          "إزالة CoreData من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CoreData هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CoreData"
+        }
+      ]
+    },
+    {
+      "id": "swift-51",
+      "title": "Swift: المتغيرات - الجزء 51",
+      "description": "تعلم المتغيرات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Swift\nprint('Hello from Swift - المتغيرات!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-51-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-51-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-51-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - المتغيرات'\nprint(my_function())",
+          "expected_output": "Swift - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Swift",
+          "تجاهل المتغيرات في Swift",
+          "إزالة المتغيرات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "swift-52",
+      "title": "Swift: الدوال - الجزء 52",
+      "description": "تعلم الدوال في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Swift\nprint('Hello from Swift - الدوال!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-52-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-52-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-52-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الدوال'\nprint(my_function())",
+          "expected_output": "Swift - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Swift",
+          "تجاهل الدوال في Swift",
+          "إزالة الدوال من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "swift-53",
+      "title": "Swift: الهياكل - الجزء 53",
+      "description": "تعلم الهياكل في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الهياكل في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الهياكل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الهياكل في Swift\nprint('Hello from Swift - الهياكل!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-53-1",
+          "title": "تمرين أساسي: الهياكل",
+          "description": "قم بتطبيق ما تعلمته عن الهياكل في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الهياكل في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الهياكل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الهياكل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-53-2",
+          "title": "تمرين متوسط: الهياكل",
+          "description": "حل التمرين الثاني حول الهياكل في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الهياكل في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الهياكل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الهياكل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-53-3",
+          "title": "تمرين متقدم: الهياكل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الهياكل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الهياكل في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الهياكل'\nprint(my_function())",
+          "expected_output": "Swift - الهياكل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الهياكل؟",
+        "options": [
+          "تطبيق الهياكل في Swift",
+          "تجاهل الهياكل في Swift",
+          "إزالة الهياكل من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الهياكل هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الهياكل"
+        }
+      ]
+    },
+    {
+      "id": "swift-54",
+      "title": "Swift: الكلاسات - الجزء 54",
+      "description": "تعلم الكلاسات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Swift\nprint('Hello from Swift - الكلاسات!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-54-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-54-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-54-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - الكلاسات'\nprint(my_function())",
+          "expected_output": "Swift - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Swift",
+          "تجاهل الكلاسات في Swift",
+          "إزالة الكلاسات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "swift-55",
+      "title": "Swift: البروتوكولات - الجزء 55",
+      "description": "تعلم البروتوكولات في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس البروتوكولات في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن البروتوكولات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ البروتوكولات في Swift\nprint('Hello from Swift - البروتوكولات!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-55-1",
+          "title": "تمرين أساسي: البروتوكولات",
+          "description": "قم بتطبيق ما تعلمته عن البروتوكولات في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن البروتوكولات في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن البروتوكولات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن البروتوكولات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-55-2",
+          "title": "تمرين متوسط: البروتوكولات",
+          "description": "حل التمرين الثاني حول البروتوكولات في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول البروتوكولات في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن البروتوكولات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن البروتوكولات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-55-3",
+          "title": "تمرين متقدم: البروتوكولات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ البروتوكولات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم البروتوكولات في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - البروتوكولات'\nprint(my_function())",
+          "expected_output": "Swift - البروتوكولات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم البروتوكولات؟",
+        "options": [
+          "تطبيق البروتوكولات في Swift",
+          "تجاهل البروتوكولات في Swift",
+          "إزالة البروتوكولات من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم البروتوكولات هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن البروتوكولات"
+        }
+      ]
+    },
+    {
+      "id": "swift-56",
+      "title": "Swift: Closures - الجزء 56",
+      "description": "تعلم Closures في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Closures في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Closures. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Closures في Swift\nprint('Hello from Swift - Closures!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-56-1",
+          "title": "تمرين أساسي: Closures",
+          "description": "قم بتطبيق ما تعلمته عن Closures في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Closures في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Closures",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Closures",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-56-2",
+          "title": "تمرين متوسط: Closures",
+          "description": "حل التمرين الثاني حول Closures في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Closures في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Closures",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Closures",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-56-3",
+          "title": "تمرين متقدم: Closures",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Closures.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Closures في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - Closures'\nprint(my_function())",
+          "expected_output": "Swift - Closures",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم Closures؟",
+        "options": [
+          "تطبيق Closures في Swift",
+          "تجاهل Closures في Swift",
+          "إزالة Closures من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Closures هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Closures"
+        }
+      ]
+    },
+    {
+      "id": "swift-57",
+      "title": "Swift: async - الجزء 57",
+      "description": "تعلم async في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس async في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن async. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ async في Swift\nprint('Hello from Swift - async!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-57-1",
+          "title": "تمرين أساسي: async",
+          "description": "قم بتطبيق ما تعلمته عن async في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن async في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن async",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-57-2",
+          "title": "تمرين متوسط: async",
+          "description": "حل التمرين الثاني حول async في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول async في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن async",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-57-3",
+          "title": "تمرين متقدم: async",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ async.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم async في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - async'\nprint(my_function())",
+          "expected_output": "Swift - async",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم async؟",
+        "options": [
+          "تطبيق async في Swift",
+          "تجاهل async في Swift",
+          "إزالة async من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم async هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن async"
+        }
+      ]
+    },
+    {
+      "id": "swift-58",
+      "title": "Swift: SwiftUI - الجزء 58",
+      "description": "تعلم SwiftUI في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SwiftUI في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SwiftUI. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SwiftUI في Swift\nprint('Hello from Swift - SwiftUI!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-58-1",
+          "title": "تمرين أساسي: SwiftUI",
+          "description": "قم بتطبيق ما تعلمته عن SwiftUI في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SwiftUI في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SwiftUI",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SwiftUI",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-58-2",
+          "title": "تمرين متوسط: SwiftUI",
+          "description": "حل التمرين الثاني حول SwiftUI في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SwiftUI في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SwiftUI",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SwiftUI",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-58-3",
+          "title": "تمرين متقدم: SwiftUI",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SwiftUI.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SwiftUI في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - SwiftUI'\nprint(my_function())",
+          "expected_output": "Swift - SwiftUI",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم SwiftUI؟",
+        "options": [
+          "تطبيق SwiftUI في Swift",
+          "تجاهل SwiftUI في Swift",
+          "إزالة SwiftUI من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SwiftUI هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SwiftUI"
+        }
+      ]
+    },
+    {
+      "id": "swift-59",
+      "title": "Swift: UIKit - الجزء 59",
+      "description": "تعلم UIKit في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس UIKit في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن UIKit. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ UIKit في Swift\nprint('Hello from Swift - UIKit!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-59-1",
+          "title": "تمرين أساسي: UIKit",
+          "description": "قم بتطبيق ما تعلمته عن UIKit في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن UIKit في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن UIKit",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن UIKit",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-59-2",
+          "title": "تمرين متوسط: UIKit",
+          "description": "حل التمرين الثاني حول UIKit في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول UIKit في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن UIKit",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن UIKit",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-59-3",
+          "title": "تمرين متقدم: UIKit",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ UIKit.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم UIKit في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - UIKit'\nprint(my_function())",
+          "expected_output": "Swift - UIKit",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم UIKit؟",
+        "options": [
+          "تطبيق UIKit في Swift",
+          "تجاهل UIKit في Swift",
+          "إزالة UIKit من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم UIKit هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن UIKit"
+        }
+      ]
+    },
+    {
+      "id": "swift-60",
+      "title": "Swift: CoreData - الجزء 60",
+      "description": "تعلم CoreData في Swift بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس CoreData في Swift. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن CoreData. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ CoreData في Swift\nprint('Hello from Swift - CoreData!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-swift-60-1",
+          "title": "تمرين أساسي: CoreData",
+          "description": "قم بتطبيق ما تعلمته عن CoreData في Swift. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن CoreData في Swift. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن CoreData",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن CoreData",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-swift-60-2",
+          "title": "تمرين متوسط: CoreData",
+          "description": "حل التمرين الثاني حول CoreData في Swift. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول CoreData في Swift. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Swift هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CoreData",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن CoreData",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-swift-60-3",
+          "title": "تمرين متقدم: CoreData",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ CoreData.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم CoreData في Swift.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Swift - CoreData'\nprint(my_function())",
+          "expected_output": "Swift - CoreData",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Swift، أي من التالي يتعلق بمفهوم CoreData؟",
+        "options": [
+          "تطبيق CoreData في Swift",
+          "تجاهل CoreData في Swift",
+          "إزالة CoreData من Swift",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم CoreData هو أحد المفاهيم الأساسية في Swift وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن CoreData"
+        }
+      ]
+    }
+  ]
+}

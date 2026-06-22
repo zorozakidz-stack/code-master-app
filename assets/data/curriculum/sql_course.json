@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "sql-1",
+      "title": "SQL: SELECT - الجزء 1",
+      "description": "تعلم SELECT في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SELECT في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SELECT. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SELECT في SQL\nprint('Hello from SQL - SELECT!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-1-1",
+          "title": "تمرين أساسي: SELECT",
+          "description": "قم بتطبيق ما تعلمته عن SELECT في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SELECT في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SELECT",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SELECT",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-1-2",
+          "title": "تمرين متوسط: SELECT",
+          "description": "حل التمرين الثاني حول SELECT في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SELECT في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SELECT",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SELECT",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-1-3",
+          "title": "تمرين متقدم: SELECT",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SELECT.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SELECT في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - SELECT'\nprint(my_function())",
+          "expected_output": "SQL - SELECT",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم SELECT؟",
+        "options": [
+          "تطبيق SELECT في SQL",
+          "تجاهل SELECT في SQL",
+          "إزالة SELECT من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SELECT هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SELECT"
+        }
+      ]
+    },
+    {
+      "id": "sql-2",
+      "title": "SQL: WHERE - الجزء 2",
+      "description": "تعلم WHERE في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس WHERE في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن WHERE. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ WHERE في SQL\nprint('Hello from SQL - WHERE!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-2-1",
+          "title": "تمرين أساسي: WHERE",
+          "description": "قم بتطبيق ما تعلمته عن WHERE في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن WHERE في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن WHERE",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن WHERE",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-2-2",
+          "title": "تمرين متوسط: WHERE",
+          "description": "حل التمرين الثاني حول WHERE في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول WHERE في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WHERE",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WHERE",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-2-3",
+          "title": "تمرين متقدم: WHERE",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ WHERE.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم WHERE في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - WHERE'\nprint(my_function())",
+          "expected_output": "SQL - WHERE",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم WHERE؟",
+        "options": [
+          "تطبيق WHERE في SQL",
+          "تجاهل WHERE في SQL",
+          "إزالة WHERE من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم WHERE هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن WHERE"
+        }
+      ]
+    },
+    {
+      "id": "sql-3",
+      "title": "SQL: JOIN - الجزء 3",
+      "description": "تعلم JOIN في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JOIN في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JOIN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JOIN في SQL\nprint('Hello from SQL - JOIN!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-3-1",
+          "title": "تمرين أساسي: JOIN",
+          "description": "قم بتطبيق ما تعلمته عن JOIN في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JOIN في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JOIN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JOIN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-3-2",
+          "title": "تمرين متوسط: JOIN",
+          "description": "حل التمرين الثاني حول JOIN في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JOIN في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JOIN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JOIN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-3-3",
+          "title": "تمرين متقدم: JOIN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JOIN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JOIN في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - JOIN'\nprint(my_function())",
+          "expected_output": "SQL - JOIN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم JOIN؟",
+        "options": [
+          "تطبيق JOIN في SQL",
+          "تجاهل JOIN في SQL",
+          "إزالة JOIN من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JOIN هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JOIN"
+        }
+      ]
+    },
+    {
+      "id": "sql-4",
+      "title": "SQL: GROUP BY - الجزء 4",
+      "description": "تعلم GROUP BY في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس GROUP BY في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن GROUP BY. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ GROUP BY في SQL\nprint('Hello from SQL - GROUP BY!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-4-1",
+          "title": "تمرين أساسي: GROUP BY",
+          "description": "قم بتطبيق ما تعلمته عن GROUP BY في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن GROUP BY في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن GROUP BY",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن GROUP BY",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-4-2",
+          "title": "تمرين متوسط: GROUP BY",
+          "description": "حل التمرين الثاني حول GROUP BY في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول GROUP BY في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GROUP BY",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GROUP BY",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-4-3",
+          "title": "تمرين متقدم: GROUP BY",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ GROUP BY.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم GROUP BY في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - GROUP BY'\nprint(my_function())",
+          "expected_output": "SQL - GROUP BY",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم GROUP BY؟",
+        "options": [
+          "تطبيق GROUP BY في SQL",
+          "تجاهل GROUP BY في SQL",
+          "إزالة GROUP BY من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم GROUP BY هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن GROUP BY"
+        }
+      ]
+    },
+    {
+      "id": "sql-5",
+      "title": "SQL: HAVING - الجزء 5",
+      "description": "تعلم HAVING في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HAVING في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HAVING. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HAVING في SQL\nprint('Hello from SQL - HAVING!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-5-1",
+          "title": "تمرين أساسي: HAVING",
+          "description": "قم بتطبيق ما تعلمته عن HAVING في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HAVING في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HAVING",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HAVING",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-5-2",
+          "title": "تمرين متوسط: HAVING",
+          "description": "حل التمرين الثاني حول HAVING في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HAVING في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HAVING",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HAVING",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-5-3",
+          "title": "تمرين متقدم: HAVING",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HAVING.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HAVING في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - HAVING'\nprint(my_function())",
+          "expected_output": "SQL - HAVING",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم HAVING؟",
+        "options": [
+          "تطبيق HAVING في SQL",
+          "تجاهل HAVING في SQL",
+          "إزالة HAVING من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HAVING هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HAVING"
+        }
+      ]
+    },
+    {
+      "id": "sql-6",
+      "title": "SQL: الاستعلامات - الجزء 6",
+      "description": "تعلم الاستعلامات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستعلامات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستعلامات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستعلامات في SQL\nprint('Hello from SQL - الاستعلامات!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-6-1",
+          "title": "تمرين أساسي: الاستعلامات",
+          "description": "قم بتطبيق ما تعلمته عن الاستعلامات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستعلامات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستعلامات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستعلامات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-6-2",
+          "title": "تمرين متوسط: الاستعلامات",
+          "description": "حل التمرين الثاني حول الاستعلامات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستعلامات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستعلامات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستعلامات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-6-3",
+          "title": "تمرين متقدم: الاستعلامات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستعلامات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستعلامات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الاستعلامات'\nprint(my_function())",
+          "expected_output": "SQL - الاستعلامات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الاستعلامات؟",
+        "options": [
+          "تطبيق الاستعلامات في SQL",
+          "تجاهل الاستعلامات في SQL",
+          "إزالة الاستعلامات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستعلامات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستعلامات"
+        }
+      ]
+    },
+    {
+      "id": "sql-7",
+      "title": "SQL: الفهارس - الجزء 7",
+      "description": "تعلم الفهارس في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الفهارس في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الفهارس. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الفهارس في SQL\nprint('Hello from SQL - الفهارس!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-7-1",
+          "title": "تمرين أساسي: الفهارس",
+          "description": "قم بتطبيق ما تعلمته عن الفهارس في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الفهارس في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الفهارس",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الفهارس",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-7-2",
+          "title": "تمرين متوسط: الفهارس",
+          "description": "حل التمرين الثاني حول الفهارس في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الفهارس في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الفهارس",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الفهارس",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-7-3",
+          "title": "تمرين متقدم: الفهارس",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الفهارس.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الفهارس في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الفهارس'\nprint(my_function())",
+          "expected_output": "SQL - الفهارس",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الفهارس؟",
+        "options": [
+          "تطبيق الفهارس في SQL",
+          "تجاهل الفهارس في SQL",
+          "إزالة الفهارس من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الفهارس هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الفهارس"
+        }
+      ]
+    },
+    {
+      "id": "sql-8",
+      "title": "SQL: المشاهدات - الجزء 8",
+      "description": "تعلم المشاهدات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المشاهدات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المشاهدات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المشاهدات في SQL\nprint('Hello from SQL - المشاهدات!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-8-1",
+          "title": "تمرين أساسي: المشاهدات",
+          "description": "قم بتطبيق ما تعلمته عن المشاهدات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المشاهدات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المشاهدات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المشاهدات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-8-2",
+          "title": "تمرين متوسط: المشاهدات",
+          "description": "حل التمرين الثاني حول المشاهدات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المشاهدات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المشاهدات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المشاهدات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-8-3",
+          "title": "تمرين متقدم: المشاهدات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المشاهدات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المشاهدات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - المشاهدات'\nprint(my_function())",
+          "expected_output": "SQL - المشاهدات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم المشاهدات؟",
+        "options": [
+          "تطبيق المشاهدات في SQL",
+          "تجاهل المشاهدات في SQL",
+          "إزالة المشاهدات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المشاهدات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المشاهدات"
+        }
+      ]
+    },
+    {
+      "id": "sql-9",
+      "title": "SQL: الإجراءات - الجزء 9",
+      "description": "تعلم الإجراءات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإجراءات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإجراءات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإجراءات في SQL\nprint('Hello from SQL - الإجراءات!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-9-1",
+          "title": "تمرين أساسي: الإجراءات",
+          "description": "قم بتطبيق ما تعلمته عن الإجراءات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإجراءات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإجراءات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإجراءات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-9-2",
+          "title": "تمرين متوسط: الإجراءات",
+          "description": "حل التمرين الثاني حول الإجراءات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإجراءات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإجراءات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإجراءات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-9-3",
+          "title": "تمرين متقدم: الإجراءات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإجراءات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإجراءات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الإجراءات'\nprint(my_function())",
+          "expected_output": "SQL - الإجراءات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الإجراءات؟",
+        "options": [
+          "تطبيق الإجراءات في SQL",
+          "تجاهل الإجراءات في SQL",
+          "إزالة الإجراءات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإجراءات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإجراءات"
+        }
+      ]
+    },
+    {
+      "id": "sql-10",
+      "title": "SQL: المحفزات - الجزء 10",
+      "description": "تعلم المحفزات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المحفزات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المحفزات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المحفزات في SQL\nprint('Hello from SQL - المحفزات!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-10-1",
+          "title": "تمرين أساسي: المحفزات",
+          "description": "قم بتطبيق ما تعلمته عن المحفزات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المحفزات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المحفزات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المحفزات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-10-2",
+          "title": "تمرين متوسط: المحفزات",
+          "description": "حل التمرين الثاني حول المحفزات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المحفزات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المحفزات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المحفزات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-10-3",
+          "title": "تمرين متقدم: المحفزات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المحفزات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المحفزات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - المحفزات'\nprint(my_function())",
+          "expected_output": "SQL - المحفزات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم المحفزات؟",
+        "options": [
+          "تطبيق المحفزات في SQL",
+          "تجاهل المحفزات في SQL",
+          "إزالة المحفزات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المحفزات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المحفزات"
+        }
+      ]
+    },
+    {
+      "id": "sql-11",
+      "title": "SQL: SELECT - الجزء 11",
+      "description": "تعلم SELECT في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SELECT في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SELECT. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SELECT في SQL\nprint('Hello from SQL - SELECT!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-11-1",
+          "title": "تمرين أساسي: SELECT",
+          "description": "قم بتطبيق ما تعلمته عن SELECT في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SELECT في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SELECT",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SELECT",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-11-2",
+          "title": "تمرين متوسط: SELECT",
+          "description": "حل التمرين الثاني حول SELECT في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SELECT في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SELECT",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SELECT",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-11-3",
+          "title": "تمرين متقدم: SELECT",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SELECT.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SELECT في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - SELECT'\nprint(my_function())",
+          "expected_output": "SQL - SELECT",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم SELECT؟",
+        "options": [
+          "تطبيق SELECT في SQL",
+          "تجاهل SELECT في SQL",
+          "إزالة SELECT من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SELECT هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SELECT"
+        }
+      ]
+    },
+    {
+      "id": "sql-12",
+      "title": "SQL: WHERE - الجزء 12",
+      "description": "تعلم WHERE في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس WHERE في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن WHERE. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ WHERE في SQL\nprint('Hello from SQL - WHERE!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-12-1",
+          "title": "تمرين أساسي: WHERE",
+          "description": "قم بتطبيق ما تعلمته عن WHERE في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن WHERE في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن WHERE",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن WHERE",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-12-2",
+          "title": "تمرين متوسط: WHERE",
+          "description": "حل التمرين الثاني حول WHERE في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول WHERE في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WHERE",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WHERE",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-12-3",
+          "title": "تمرين متقدم: WHERE",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ WHERE.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم WHERE في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - WHERE'\nprint(my_function())",
+          "expected_output": "SQL - WHERE",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم WHERE؟",
+        "options": [
+          "تطبيق WHERE في SQL",
+          "تجاهل WHERE في SQL",
+          "إزالة WHERE من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم WHERE هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن WHERE"
+        }
+      ]
+    },
+    {
+      "id": "sql-13",
+      "title": "SQL: JOIN - الجزء 13",
+      "description": "تعلم JOIN في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JOIN في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JOIN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JOIN في SQL\nprint('Hello from SQL - JOIN!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-13-1",
+          "title": "تمرين أساسي: JOIN",
+          "description": "قم بتطبيق ما تعلمته عن JOIN في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JOIN في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JOIN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JOIN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-13-2",
+          "title": "تمرين متوسط: JOIN",
+          "description": "حل التمرين الثاني حول JOIN في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JOIN في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JOIN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JOIN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-13-3",
+          "title": "تمرين متقدم: JOIN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JOIN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JOIN في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - JOIN'\nprint(my_function())",
+          "expected_output": "SQL - JOIN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم JOIN؟",
+        "options": [
+          "تطبيق JOIN في SQL",
+          "تجاهل JOIN في SQL",
+          "إزالة JOIN من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JOIN هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JOIN"
+        }
+      ]
+    },
+    {
+      "id": "sql-14",
+      "title": "SQL: GROUP BY - الجزء 14",
+      "description": "تعلم GROUP BY في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس GROUP BY في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن GROUP BY. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ GROUP BY في SQL\nprint('Hello from SQL - GROUP BY!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-14-1",
+          "title": "تمرين أساسي: GROUP BY",
+          "description": "قم بتطبيق ما تعلمته عن GROUP BY في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن GROUP BY في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن GROUP BY",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن GROUP BY",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-14-2",
+          "title": "تمرين متوسط: GROUP BY",
+          "description": "حل التمرين الثاني حول GROUP BY في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول GROUP BY في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GROUP BY",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GROUP BY",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-14-3",
+          "title": "تمرين متقدم: GROUP BY",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ GROUP BY.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم GROUP BY في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - GROUP BY'\nprint(my_function())",
+          "expected_output": "SQL - GROUP BY",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم GROUP BY؟",
+        "options": [
+          "تطبيق GROUP BY في SQL",
+          "تجاهل GROUP BY في SQL",
+          "إزالة GROUP BY من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم GROUP BY هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن GROUP BY"
+        }
+      ]
+    },
+    {
+      "id": "sql-15",
+      "title": "SQL: HAVING - الجزء 15",
+      "description": "تعلم HAVING في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HAVING في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HAVING. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HAVING في SQL\nprint('Hello from SQL - HAVING!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-15-1",
+          "title": "تمرين أساسي: HAVING",
+          "description": "قم بتطبيق ما تعلمته عن HAVING في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HAVING في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HAVING",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HAVING",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-15-2",
+          "title": "تمرين متوسط: HAVING",
+          "description": "حل التمرين الثاني حول HAVING في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HAVING في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HAVING",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HAVING",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-15-3",
+          "title": "تمرين متقدم: HAVING",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HAVING.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HAVING في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - HAVING'\nprint(my_function())",
+          "expected_output": "SQL - HAVING",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم HAVING؟",
+        "options": [
+          "تطبيق HAVING في SQL",
+          "تجاهل HAVING في SQL",
+          "إزالة HAVING من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HAVING هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HAVING"
+        }
+      ]
+    },
+    {
+      "id": "sql-16",
+      "title": "SQL: الاستعلامات - الجزء 16",
+      "description": "تعلم الاستعلامات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستعلامات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستعلامات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستعلامات في SQL\nprint('Hello from SQL - الاستعلامات!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-16-1",
+          "title": "تمرين أساسي: الاستعلامات",
+          "description": "قم بتطبيق ما تعلمته عن الاستعلامات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستعلامات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستعلامات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستعلامات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-16-2",
+          "title": "تمرين متوسط: الاستعلامات",
+          "description": "حل التمرين الثاني حول الاستعلامات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستعلامات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستعلامات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستعلامات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-16-3",
+          "title": "تمرين متقدم: الاستعلامات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستعلامات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستعلامات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الاستعلامات'\nprint(my_function())",
+          "expected_output": "SQL - الاستعلامات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الاستعلامات؟",
+        "options": [
+          "تطبيق الاستعلامات في SQL",
+          "تجاهل الاستعلامات في SQL",
+          "إزالة الاستعلامات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستعلامات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستعلامات"
+        }
+      ]
+    },
+    {
+      "id": "sql-17",
+      "title": "SQL: الفهارس - الجزء 17",
+      "description": "تعلم الفهارس في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الفهارس في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الفهارس. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الفهارس في SQL\nprint('Hello from SQL - الفهارس!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-17-1",
+          "title": "تمرين أساسي: الفهارس",
+          "description": "قم بتطبيق ما تعلمته عن الفهارس في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الفهارس في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الفهارس",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الفهارس",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-17-2",
+          "title": "تمرين متوسط: الفهارس",
+          "description": "حل التمرين الثاني حول الفهارس في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الفهارس في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الفهارس",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الفهارس",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-17-3",
+          "title": "تمرين متقدم: الفهارس",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الفهارس.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الفهارس في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الفهارس'\nprint(my_function())",
+          "expected_output": "SQL - الفهارس",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الفهارس؟",
+        "options": [
+          "تطبيق الفهارس في SQL",
+          "تجاهل الفهارس في SQL",
+          "إزالة الفهارس من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الفهارس هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الفهارس"
+        }
+      ]
+    },
+    {
+      "id": "sql-18",
+      "title": "SQL: المشاهدات - الجزء 18",
+      "description": "تعلم المشاهدات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المشاهدات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المشاهدات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المشاهدات في SQL\nprint('Hello from SQL - المشاهدات!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-18-1",
+          "title": "تمرين أساسي: المشاهدات",
+          "description": "قم بتطبيق ما تعلمته عن المشاهدات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المشاهدات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المشاهدات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المشاهدات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-18-2",
+          "title": "تمرين متوسط: المشاهدات",
+          "description": "حل التمرين الثاني حول المشاهدات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المشاهدات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المشاهدات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المشاهدات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-18-3",
+          "title": "تمرين متقدم: المشاهدات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المشاهدات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المشاهدات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - المشاهدات'\nprint(my_function())",
+          "expected_output": "SQL - المشاهدات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم المشاهدات؟",
+        "options": [
+          "تطبيق المشاهدات في SQL",
+          "تجاهل المشاهدات في SQL",
+          "إزالة المشاهدات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المشاهدات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المشاهدات"
+        }
+      ]
+    },
+    {
+      "id": "sql-19",
+      "title": "SQL: الإجراءات - الجزء 19",
+      "description": "تعلم الإجراءات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإجراءات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإجراءات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإجراءات في SQL\nprint('Hello from SQL - الإجراءات!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-19-1",
+          "title": "تمرين أساسي: الإجراءات",
+          "description": "قم بتطبيق ما تعلمته عن الإجراءات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإجراءات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإجراءات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإجراءات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-19-2",
+          "title": "تمرين متوسط: الإجراءات",
+          "description": "حل التمرين الثاني حول الإجراءات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإجراءات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإجراءات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإجراءات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-19-3",
+          "title": "تمرين متقدم: الإجراءات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإجراءات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإجراءات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الإجراءات'\nprint(my_function())",
+          "expected_output": "SQL - الإجراءات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الإجراءات؟",
+        "options": [
+          "تطبيق الإجراءات في SQL",
+          "تجاهل الإجراءات في SQL",
+          "إزالة الإجراءات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإجراءات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإجراءات"
+        }
+      ]
+    },
+    {
+      "id": "sql-20",
+      "title": "SQL: المحفزات - الجزء 20",
+      "description": "تعلم المحفزات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المحفزات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المحفزات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المحفزات في SQL\nprint('Hello from SQL - المحفزات!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-20-1",
+          "title": "تمرين أساسي: المحفزات",
+          "description": "قم بتطبيق ما تعلمته عن المحفزات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المحفزات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المحفزات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المحفزات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-20-2",
+          "title": "تمرين متوسط: المحفزات",
+          "description": "حل التمرين الثاني حول المحفزات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المحفزات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المحفزات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المحفزات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-20-3",
+          "title": "تمرين متقدم: المحفزات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المحفزات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المحفزات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - المحفزات'\nprint(my_function())",
+          "expected_output": "SQL - المحفزات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم المحفزات؟",
+        "options": [
+          "تطبيق المحفزات في SQL",
+          "تجاهل المحفزات في SQL",
+          "إزالة المحفزات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المحفزات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المحفزات"
+        }
+      ]
+    },
+    {
+      "id": "sql-21",
+      "title": "SQL: SELECT - الجزء 21",
+      "description": "تعلم SELECT في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SELECT في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SELECT. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SELECT في SQL\nprint('Hello from SQL - SELECT!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-21-1",
+          "title": "تمرين أساسي: SELECT",
+          "description": "قم بتطبيق ما تعلمته عن SELECT في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SELECT في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SELECT",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SELECT",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-21-2",
+          "title": "تمرين متوسط: SELECT",
+          "description": "حل التمرين الثاني حول SELECT في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SELECT في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SELECT",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SELECT",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-21-3",
+          "title": "تمرين متقدم: SELECT",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SELECT.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SELECT في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - SELECT'\nprint(my_function())",
+          "expected_output": "SQL - SELECT",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم SELECT؟",
+        "options": [
+          "تطبيق SELECT في SQL",
+          "تجاهل SELECT في SQL",
+          "إزالة SELECT من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SELECT هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SELECT"
+        }
+      ]
+    },
+    {
+      "id": "sql-22",
+      "title": "SQL: WHERE - الجزء 22",
+      "description": "تعلم WHERE في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس WHERE في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن WHERE. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ WHERE في SQL\nprint('Hello from SQL - WHERE!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-22-1",
+          "title": "تمرين أساسي: WHERE",
+          "description": "قم بتطبيق ما تعلمته عن WHERE في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن WHERE في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن WHERE",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن WHERE",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-22-2",
+          "title": "تمرين متوسط: WHERE",
+          "description": "حل التمرين الثاني حول WHERE في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول WHERE في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WHERE",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WHERE",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-22-3",
+          "title": "تمرين متقدم: WHERE",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ WHERE.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم WHERE في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - WHERE'\nprint(my_function())",
+          "expected_output": "SQL - WHERE",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم WHERE؟",
+        "options": [
+          "تطبيق WHERE في SQL",
+          "تجاهل WHERE في SQL",
+          "إزالة WHERE من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم WHERE هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن WHERE"
+        }
+      ]
+    },
+    {
+      "id": "sql-23",
+      "title": "SQL: JOIN - الجزء 23",
+      "description": "تعلم JOIN في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JOIN في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JOIN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JOIN في SQL\nprint('Hello from SQL - JOIN!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-23-1",
+          "title": "تمرين أساسي: JOIN",
+          "description": "قم بتطبيق ما تعلمته عن JOIN في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JOIN في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JOIN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JOIN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-23-2",
+          "title": "تمرين متوسط: JOIN",
+          "description": "حل التمرين الثاني حول JOIN في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JOIN في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JOIN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JOIN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-23-3",
+          "title": "تمرين متقدم: JOIN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JOIN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JOIN في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - JOIN'\nprint(my_function())",
+          "expected_output": "SQL - JOIN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم JOIN؟",
+        "options": [
+          "تطبيق JOIN في SQL",
+          "تجاهل JOIN في SQL",
+          "إزالة JOIN من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JOIN هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JOIN"
+        }
+      ]
+    },
+    {
+      "id": "sql-24",
+      "title": "SQL: GROUP BY - الجزء 24",
+      "description": "تعلم GROUP BY في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس GROUP BY في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن GROUP BY. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ GROUP BY في SQL\nprint('Hello from SQL - GROUP BY!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-24-1",
+          "title": "تمرين أساسي: GROUP BY",
+          "description": "قم بتطبيق ما تعلمته عن GROUP BY في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن GROUP BY في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن GROUP BY",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن GROUP BY",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-24-2",
+          "title": "تمرين متوسط: GROUP BY",
+          "description": "حل التمرين الثاني حول GROUP BY في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول GROUP BY في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GROUP BY",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GROUP BY",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-24-3",
+          "title": "تمرين متقدم: GROUP BY",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ GROUP BY.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم GROUP BY في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - GROUP BY'\nprint(my_function())",
+          "expected_output": "SQL - GROUP BY",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم GROUP BY؟",
+        "options": [
+          "تطبيق GROUP BY في SQL",
+          "تجاهل GROUP BY في SQL",
+          "إزالة GROUP BY من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم GROUP BY هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن GROUP BY"
+        }
+      ]
+    },
+    {
+      "id": "sql-25",
+      "title": "SQL: HAVING - الجزء 25",
+      "description": "تعلم HAVING في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HAVING في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HAVING. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HAVING في SQL\nprint('Hello from SQL - HAVING!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-25-1",
+          "title": "تمرين أساسي: HAVING",
+          "description": "قم بتطبيق ما تعلمته عن HAVING في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HAVING في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HAVING",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HAVING",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-25-2",
+          "title": "تمرين متوسط: HAVING",
+          "description": "حل التمرين الثاني حول HAVING في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HAVING في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HAVING",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HAVING",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-25-3",
+          "title": "تمرين متقدم: HAVING",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HAVING.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HAVING في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - HAVING'\nprint(my_function())",
+          "expected_output": "SQL - HAVING",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم HAVING؟",
+        "options": [
+          "تطبيق HAVING في SQL",
+          "تجاهل HAVING في SQL",
+          "إزالة HAVING من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HAVING هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HAVING"
+        }
+      ]
+    },
+    {
+      "id": "sql-26",
+      "title": "SQL: الاستعلامات - الجزء 26",
+      "description": "تعلم الاستعلامات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستعلامات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستعلامات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستعلامات في SQL\nprint('Hello from SQL - الاستعلامات!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-26-1",
+          "title": "تمرين أساسي: الاستعلامات",
+          "description": "قم بتطبيق ما تعلمته عن الاستعلامات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستعلامات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستعلامات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستعلامات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-26-2",
+          "title": "تمرين متوسط: الاستعلامات",
+          "description": "حل التمرين الثاني حول الاستعلامات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستعلامات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستعلامات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستعلامات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-26-3",
+          "title": "تمرين متقدم: الاستعلامات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستعلامات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستعلامات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الاستعلامات'\nprint(my_function())",
+          "expected_output": "SQL - الاستعلامات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الاستعلامات؟",
+        "options": [
+          "تطبيق الاستعلامات في SQL",
+          "تجاهل الاستعلامات في SQL",
+          "إزالة الاستعلامات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستعلامات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستعلامات"
+        }
+      ]
+    },
+    {
+      "id": "sql-27",
+      "title": "SQL: الفهارس - الجزء 27",
+      "description": "تعلم الفهارس في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الفهارس في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الفهارس. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الفهارس في SQL\nprint('Hello from SQL - الفهارس!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-27-1",
+          "title": "تمرين أساسي: الفهارس",
+          "description": "قم بتطبيق ما تعلمته عن الفهارس في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الفهارس في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الفهارس",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الفهارس",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-27-2",
+          "title": "تمرين متوسط: الفهارس",
+          "description": "حل التمرين الثاني حول الفهارس في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الفهارس في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الفهارس",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الفهارس",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-27-3",
+          "title": "تمرين متقدم: الفهارس",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الفهارس.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الفهارس في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الفهارس'\nprint(my_function())",
+          "expected_output": "SQL - الفهارس",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الفهارس؟",
+        "options": [
+          "تطبيق الفهارس في SQL",
+          "تجاهل الفهارس في SQL",
+          "إزالة الفهارس من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الفهارس هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الفهارس"
+        }
+      ]
+    },
+    {
+      "id": "sql-28",
+      "title": "SQL: المشاهدات - الجزء 28",
+      "description": "تعلم المشاهدات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المشاهدات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المشاهدات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المشاهدات في SQL\nprint('Hello from SQL - المشاهدات!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-28-1",
+          "title": "تمرين أساسي: المشاهدات",
+          "description": "قم بتطبيق ما تعلمته عن المشاهدات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المشاهدات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المشاهدات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المشاهدات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-28-2",
+          "title": "تمرين متوسط: المشاهدات",
+          "description": "حل التمرين الثاني حول المشاهدات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المشاهدات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المشاهدات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المشاهدات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-28-3",
+          "title": "تمرين متقدم: المشاهدات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المشاهدات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المشاهدات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - المشاهدات'\nprint(my_function())",
+          "expected_output": "SQL - المشاهدات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم المشاهدات؟",
+        "options": [
+          "تطبيق المشاهدات في SQL",
+          "تجاهل المشاهدات في SQL",
+          "إزالة المشاهدات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المشاهدات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المشاهدات"
+        }
+      ]
+    },
+    {
+      "id": "sql-29",
+      "title": "SQL: الإجراءات - الجزء 29",
+      "description": "تعلم الإجراءات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإجراءات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإجراءات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإجراءات في SQL\nprint('Hello from SQL - الإجراءات!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-29-1",
+          "title": "تمرين أساسي: الإجراءات",
+          "description": "قم بتطبيق ما تعلمته عن الإجراءات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإجراءات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإجراءات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإجراءات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-29-2",
+          "title": "تمرين متوسط: الإجراءات",
+          "description": "حل التمرين الثاني حول الإجراءات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإجراءات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإجراءات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإجراءات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-29-3",
+          "title": "تمرين متقدم: الإجراءات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإجراءات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإجراءات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الإجراءات'\nprint(my_function())",
+          "expected_output": "SQL - الإجراءات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الإجراءات؟",
+        "options": [
+          "تطبيق الإجراءات في SQL",
+          "تجاهل الإجراءات في SQL",
+          "إزالة الإجراءات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإجراءات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإجراءات"
+        }
+      ]
+    },
+    {
+      "id": "sql-30",
+      "title": "SQL: المحفزات - الجزء 30",
+      "description": "تعلم المحفزات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المحفزات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المحفزات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المحفزات في SQL\nprint('Hello from SQL - المحفزات!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-30-1",
+          "title": "تمرين أساسي: المحفزات",
+          "description": "قم بتطبيق ما تعلمته عن المحفزات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المحفزات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المحفزات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المحفزات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-30-2",
+          "title": "تمرين متوسط: المحفزات",
+          "description": "حل التمرين الثاني حول المحفزات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المحفزات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المحفزات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المحفزات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-30-3",
+          "title": "تمرين متقدم: المحفزات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المحفزات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المحفزات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - المحفزات'\nprint(my_function())",
+          "expected_output": "SQL - المحفزات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم المحفزات؟",
+        "options": [
+          "تطبيق المحفزات في SQL",
+          "تجاهل المحفزات في SQL",
+          "إزالة المحفزات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المحفزات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المحفزات"
+        }
+      ]
+    },
+    {
+      "id": "sql-31",
+      "title": "SQL: SELECT - الجزء 31",
+      "description": "تعلم SELECT في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SELECT في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SELECT. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SELECT في SQL\nprint('Hello from SQL - SELECT!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-31-1",
+          "title": "تمرين أساسي: SELECT",
+          "description": "قم بتطبيق ما تعلمته عن SELECT في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SELECT في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SELECT",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SELECT",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-31-2",
+          "title": "تمرين متوسط: SELECT",
+          "description": "حل التمرين الثاني حول SELECT في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SELECT في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SELECT",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SELECT",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-31-3",
+          "title": "تمرين متقدم: SELECT",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SELECT.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SELECT في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - SELECT'\nprint(my_function())",
+          "expected_output": "SQL - SELECT",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم SELECT؟",
+        "options": [
+          "تطبيق SELECT في SQL",
+          "تجاهل SELECT في SQL",
+          "إزالة SELECT من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SELECT هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SELECT"
+        }
+      ]
+    },
+    {
+      "id": "sql-32",
+      "title": "SQL: WHERE - الجزء 32",
+      "description": "تعلم WHERE في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس WHERE في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن WHERE. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ WHERE في SQL\nprint('Hello from SQL - WHERE!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-32-1",
+          "title": "تمرين أساسي: WHERE",
+          "description": "قم بتطبيق ما تعلمته عن WHERE في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن WHERE في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن WHERE",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن WHERE",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-32-2",
+          "title": "تمرين متوسط: WHERE",
+          "description": "حل التمرين الثاني حول WHERE في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول WHERE في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WHERE",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WHERE",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-32-3",
+          "title": "تمرين متقدم: WHERE",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ WHERE.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم WHERE في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - WHERE'\nprint(my_function())",
+          "expected_output": "SQL - WHERE",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم WHERE؟",
+        "options": [
+          "تطبيق WHERE في SQL",
+          "تجاهل WHERE في SQL",
+          "إزالة WHERE من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم WHERE هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن WHERE"
+        }
+      ]
+    },
+    {
+      "id": "sql-33",
+      "title": "SQL: JOIN - الجزء 33",
+      "description": "تعلم JOIN في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JOIN في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JOIN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JOIN في SQL\nprint('Hello from SQL - JOIN!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-33-1",
+          "title": "تمرين أساسي: JOIN",
+          "description": "قم بتطبيق ما تعلمته عن JOIN في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JOIN في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JOIN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JOIN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-33-2",
+          "title": "تمرين متوسط: JOIN",
+          "description": "حل التمرين الثاني حول JOIN في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JOIN في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JOIN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JOIN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-33-3",
+          "title": "تمرين متقدم: JOIN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JOIN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JOIN في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - JOIN'\nprint(my_function())",
+          "expected_output": "SQL - JOIN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم JOIN؟",
+        "options": [
+          "تطبيق JOIN في SQL",
+          "تجاهل JOIN في SQL",
+          "إزالة JOIN من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JOIN هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JOIN"
+        }
+      ]
+    },
+    {
+      "id": "sql-34",
+      "title": "SQL: GROUP BY - الجزء 34",
+      "description": "تعلم GROUP BY في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس GROUP BY في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن GROUP BY. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ GROUP BY في SQL\nprint('Hello from SQL - GROUP BY!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-34-1",
+          "title": "تمرين أساسي: GROUP BY",
+          "description": "قم بتطبيق ما تعلمته عن GROUP BY في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن GROUP BY في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن GROUP BY",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن GROUP BY",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-34-2",
+          "title": "تمرين متوسط: GROUP BY",
+          "description": "حل التمرين الثاني حول GROUP BY في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول GROUP BY في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GROUP BY",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GROUP BY",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-34-3",
+          "title": "تمرين متقدم: GROUP BY",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ GROUP BY.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم GROUP BY في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - GROUP BY'\nprint(my_function())",
+          "expected_output": "SQL - GROUP BY",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم GROUP BY؟",
+        "options": [
+          "تطبيق GROUP BY في SQL",
+          "تجاهل GROUP BY في SQL",
+          "إزالة GROUP BY من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم GROUP BY هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن GROUP BY"
+        }
+      ]
+    },
+    {
+      "id": "sql-35",
+      "title": "SQL: HAVING - الجزء 35",
+      "description": "تعلم HAVING في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HAVING في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HAVING. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HAVING في SQL\nprint('Hello from SQL - HAVING!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-35-1",
+          "title": "تمرين أساسي: HAVING",
+          "description": "قم بتطبيق ما تعلمته عن HAVING في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HAVING في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HAVING",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HAVING",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-35-2",
+          "title": "تمرين متوسط: HAVING",
+          "description": "حل التمرين الثاني حول HAVING في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HAVING في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HAVING",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HAVING",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-35-3",
+          "title": "تمرين متقدم: HAVING",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HAVING.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HAVING في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - HAVING'\nprint(my_function())",
+          "expected_output": "SQL - HAVING",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم HAVING؟",
+        "options": [
+          "تطبيق HAVING في SQL",
+          "تجاهل HAVING في SQL",
+          "إزالة HAVING من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HAVING هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HAVING"
+        }
+      ]
+    },
+    {
+      "id": "sql-36",
+      "title": "SQL: الاستعلامات - الجزء 36",
+      "description": "تعلم الاستعلامات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستعلامات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستعلامات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستعلامات في SQL\nprint('Hello from SQL - الاستعلامات!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-36-1",
+          "title": "تمرين أساسي: الاستعلامات",
+          "description": "قم بتطبيق ما تعلمته عن الاستعلامات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستعلامات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستعلامات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستعلامات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-36-2",
+          "title": "تمرين متوسط: الاستعلامات",
+          "description": "حل التمرين الثاني حول الاستعلامات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستعلامات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستعلامات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستعلامات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-36-3",
+          "title": "تمرين متقدم: الاستعلامات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستعلامات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستعلامات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الاستعلامات'\nprint(my_function())",
+          "expected_output": "SQL - الاستعلامات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الاستعلامات؟",
+        "options": [
+          "تطبيق الاستعلامات في SQL",
+          "تجاهل الاستعلامات في SQL",
+          "إزالة الاستعلامات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستعلامات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستعلامات"
+        }
+      ]
+    },
+    {
+      "id": "sql-37",
+      "title": "SQL: الفهارس - الجزء 37",
+      "description": "تعلم الفهارس في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الفهارس في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الفهارس. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الفهارس في SQL\nprint('Hello from SQL - الفهارس!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-37-1",
+          "title": "تمرين أساسي: الفهارس",
+          "description": "قم بتطبيق ما تعلمته عن الفهارس في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الفهارس في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الفهارس",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الفهارس",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-37-2",
+          "title": "تمرين متوسط: الفهارس",
+          "description": "حل التمرين الثاني حول الفهارس في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الفهارس في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الفهارس",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الفهارس",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-37-3",
+          "title": "تمرين متقدم: الفهارس",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الفهارس.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الفهارس في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الفهارس'\nprint(my_function())",
+          "expected_output": "SQL - الفهارس",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الفهارس؟",
+        "options": [
+          "تطبيق الفهارس في SQL",
+          "تجاهل الفهارس في SQL",
+          "إزالة الفهارس من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الفهارس هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الفهارس"
+        }
+      ]
+    },
+    {
+      "id": "sql-38",
+      "title": "SQL: المشاهدات - الجزء 38",
+      "description": "تعلم المشاهدات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المشاهدات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المشاهدات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المشاهدات في SQL\nprint('Hello from SQL - المشاهدات!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-38-1",
+          "title": "تمرين أساسي: المشاهدات",
+          "description": "قم بتطبيق ما تعلمته عن المشاهدات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المشاهدات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المشاهدات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المشاهدات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-38-2",
+          "title": "تمرين متوسط: المشاهدات",
+          "description": "حل التمرين الثاني حول المشاهدات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المشاهدات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المشاهدات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المشاهدات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-38-3",
+          "title": "تمرين متقدم: المشاهدات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المشاهدات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المشاهدات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - المشاهدات'\nprint(my_function())",
+          "expected_output": "SQL - المشاهدات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم المشاهدات؟",
+        "options": [
+          "تطبيق المشاهدات في SQL",
+          "تجاهل المشاهدات في SQL",
+          "إزالة المشاهدات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المشاهدات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المشاهدات"
+        }
+      ]
+    },
+    {
+      "id": "sql-39",
+      "title": "SQL: الإجراءات - الجزء 39",
+      "description": "تعلم الإجراءات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإجراءات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإجراءات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإجراءات في SQL\nprint('Hello from SQL - الإجراءات!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-39-1",
+          "title": "تمرين أساسي: الإجراءات",
+          "description": "قم بتطبيق ما تعلمته عن الإجراءات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإجراءات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإجراءات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإجراءات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-39-2",
+          "title": "تمرين متوسط: الإجراءات",
+          "description": "حل التمرين الثاني حول الإجراءات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإجراءات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإجراءات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإجراءات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-39-3",
+          "title": "تمرين متقدم: الإجراءات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإجراءات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإجراءات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الإجراءات'\nprint(my_function())",
+          "expected_output": "SQL - الإجراءات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الإجراءات؟",
+        "options": [
+          "تطبيق الإجراءات في SQL",
+          "تجاهل الإجراءات في SQL",
+          "إزالة الإجراءات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإجراءات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإجراءات"
+        }
+      ]
+    },
+    {
+      "id": "sql-40",
+      "title": "SQL: المحفزات - الجزء 40",
+      "description": "تعلم المحفزات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المحفزات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المحفزات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المحفزات في SQL\nprint('Hello from SQL - المحفزات!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-40-1",
+          "title": "تمرين أساسي: المحفزات",
+          "description": "قم بتطبيق ما تعلمته عن المحفزات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المحفزات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المحفزات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المحفزات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-40-2",
+          "title": "تمرين متوسط: المحفزات",
+          "description": "حل التمرين الثاني حول المحفزات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المحفزات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المحفزات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المحفزات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-40-3",
+          "title": "تمرين متقدم: المحفزات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المحفزات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المحفزات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - المحفزات'\nprint(my_function())",
+          "expected_output": "SQL - المحفزات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم المحفزات؟",
+        "options": [
+          "تطبيق المحفزات في SQL",
+          "تجاهل المحفزات في SQL",
+          "إزالة المحفزات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المحفزات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المحفزات"
+        }
+      ]
+    },
+    {
+      "id": "sql-41",
+      "title": "SQL: SELECT - الجزء 41",
+      "description": "تعلم SELECT في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SELECT في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SELECT. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SELECT في SQL\nprint('Hello from SQL - SELECT!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-41-1",
+          "title": "تمرين أساسي: SELECT",
+          "description": "قم بتطبيق ما تعلمته عن SELECT في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SELECT في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SELECT",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SELECT",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-41-2",
+          "title": "تمرين متوسط: SELECT",
+          "description": "حل التمرين الثاني حول SELECT في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SELECT في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SELECT",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SELECT",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-41-3",
+          "title": "تمرين متقدم: SELECT",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SELECT.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SELECT في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - SELECT'\nprint(my_function())",
+          "expected_output": "SQL - SELECT",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم SELECT؟",
+        "options": [
+          "تطبيق SELECT في SQL",
+          "تجاهل SELECT في SQL",
+          "إزالة SELECT من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SELECT هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SELECT"
+        }
+      ]
+    },
+    {
+      "id": "sql-42",
+      "title": "SQL: WHERE - الجزء 42",
+      "description": "تعلم WHERE في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس WHERE في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن WHERE. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ WHERE في SQL\nprint('Hello from SQL - WHERE!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-42-1",
+          "title": "تمرين أساسي: WHERE",
+          "description": "قم بتطبيق ما تعلمته عن WHERE في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن WHERE في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن WHERE",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن WHERE",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-42-2",
+          "title": "تمرين متوسط: WHERE",
+          "description": "حل التمرين الثاني حول WHERE في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول WHERE في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WHERE",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WHERE",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-42-3",
+          "title": "تمرين متقدم: WHERE",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ WHERE.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم WHERE في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - WHERE'\nprint(my_function())",
+          "expected_output": "SQL - WHERE",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم WHERE؟",
+        "options": [
+          "تطبيق WHERE في SQL",
+          "تجاهل WHERE في SQL",
+          "إزالة WHERE من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم WHERE هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن WHERE"
+        }
+      ]
+    },
+    {
+      "id": "sql-43",
+      "title": "SQL: JOIN - الجزء 43",
+      "description": "تعلم JOIN في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JOIN في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JOIN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JOIN في SQL\nprint('Hello from SQL - JOIN!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-43-1",
+          "title": "تمرين أساسي: JOIN",
+          "description": "قم بتطبيق ما تعلمته عن JOIN في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JOIN في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JOIN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JOIN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-43-2",
+          "title": "تمرين متوسط: JOIN",
+          "description": "حل التمرين الثاني حول JOIN في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JOIN في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JOIN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JOIN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-43-3",
+          "title": "تمرين متقدم: JOIN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JOIN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JOIN في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - JOIN'\nprint(my_function())",
+          "expected_output": "SQL - JOIN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم JOIN؟",
+        "options": [
+          "تطبيق JOIN في SQL",
+          "تجاهل JOIN في SQL",
+          "إزالة JOIN من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JOIN هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JOIN"
+        }
+      ]
+    },
+    {
+      "id": "sql-44",
+      "title": "SQL: GROUP BY - الجزء 44",
+      "description": "تعلم GROUP BY في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس GROUP BY في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن GROUP BY. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ GROUP BY في SQL\nprint('Hello from SQL - GROUP BY!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-44-1",
+          "title": "تمرين أساسي: GROUP BY",
+          "description": "قم بتطبيق ما تعلمته عن GROUP BY في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن GROUP BY في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن GROUP BY",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن GROUP BY",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-44-2",
+          "title": "تمرين متوسط: GROUP BY",
+          "description": "حل التمرين الثاني حول GROUP BY في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول GROUP BY في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GROUP BY",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GROUP BY",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-44-3",
+          "title": "تمرين متقدم: GROUP BY",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ GROUP BY.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم GROUP BY في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - GROUP BY'\nprint(my_function())",
+          "expected_output": "SQL - GROUP BY",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم GROUP BY؟",
+        "options": [
+          "تطبيق GROUP BY في SQL",
+          "تجاهل GROUP BY في SQL",
+          "إزالة GROUP BY من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم GROUP BY هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن GROUP BY"
+        }
+      ]
+    },
+    {
+      "id": "sql-45",
+      "title": "SQL: HAVING - الجزء 45",
+      "description": "تعلم HAVING في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HAVING في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HAVING. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HAVING في SQL\nprint('Hello from SQL - HAVING!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-45-1",
+          "title": "تمرين أساسي: HAVING",
+          "description": "قم بتطبيق ما تعلمته عن HAVING في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HAVING في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HAVING",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HAVING",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-45-2",
+          "title": "تمرين متوسط: HAVING",
+          "description": "حل التمرين الثاني حول HAVING في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HAVING في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HAVING",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HAVING",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-45-3",
+          "title": "تمرين متقدم: HAVING",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HAVING.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HAVING في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - HAVING'\nprint(my_function())",
+          "expected_output": "SQL - HAVING",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم HAVING؟",
+        "options": [
+          "تطبيق HAVING في SQL",
+          "تجاهل HAVING في SQL",
+          "إزالة HAVING من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HAVING هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HAVING"
+        }
+      ]
+    },
+    {
+      "id": "sql-46",
+      "title": "SQL: الاستعلامات - الجزء 46",
+      "description": "تعلم الاستعلامات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستعلامات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستعلامات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستعلامات في SQL\nprint('Hello from SQL - الاستعلامات!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-46-1",
+          "title": "تمرين أساسي: الاستعلامات",
+          "description": "قم بتطبيق ما تعلمته عن الاستعلامات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستعلامات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستعلامات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستعلامات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-46-2",
+          "title": "تمرين متوسط: الاستعلامات",
+          "description": "حل التمرين الثاني حول الاستعلامات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستعلامات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستعلامات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستعلامات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-46-3",
+          "title": "تمرين متقدم: الاستعلامات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستعلامات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستعلامات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الاستعلامات'\nprint(my_function())",
+          "expected_output": "SQL - الاستعلامات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الاستعلامات؟",
+        "options": [
+          "تطبيق الاستعلامات في SQL",
+          "تجاهل الاستعلامات في SQL",
+          "إزالة الاستعلامات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستعلامات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستعلامات"
+        }
+      ]
+    },
+    {
+      "id": "sql-47",
+      "title": "SQL: الفهارس - الجزء 47",
+      "description": "تعلم الفهارس في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الفهارس في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الفهارس. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الفهارس في SQL\nprint('Hello from SQL - الفهارس!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-47-1",
+          "title": "تمرين أساسي: الفهارس",
+          "description": "قم بتطبيق ما تعلمته عن الفهارس في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الفهارس في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الفهارس",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الفهارس",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-47-2",
+          "title": "تمرين متوسط: الفهارس",
+          "description": "حل التمرين الثاني حول الفهارس في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الفهارس في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الفهارس",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الفهارس",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-47-3",
+          "title": "تمرين متقدم: الفهارس",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الفهارس.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الفهارس في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الفهارس'\nprint(my_function())",
+          "expected_output": "SQL - الفهارس",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الفهارس؟",
+        "options": [
+          "تطبيق الفهارس في SQL",
+          "تجاهل الفهارس في SQL",
+          "إزالة الفهارس من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الفهارس هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الفهارس"
+        }
+      ]
+    },
+    {
+      "id": "sql-48",
+      "title": "SQL: المشاهدات - الجزء 48",
+      "description": "تعلم المشاهدات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المشاهدات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المشاهدات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المشاهدات في SQL\nprint('Hello from SQL - المشاهدات!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-48-1",
+          "title": "تمرين أساسي: المشاهدات",
+          "description": "قم بتطبيق ما تعلمته عن المشاهدات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المشاهدات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المشاهدات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المشاهدات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-48-2",
+          "title": "تمرين متوسط: المشاهدات",
+          "description": "حل التمرين الثاني حول المشاهدات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المشاهدات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المشاهدات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المشاهدات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-48-3",
+          "title": "تمرين متقدم: المشاهدات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المشاهدات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المشاهدات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - المشاهدات'\nprint(my_function())",
+          "expected_output": "SQL - المشاهدات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم المشاهدات؟",
+        "options": [
+          "تطبيق المشاهدات في SQL",
+          "تجاهل المشاهدات في SQL",
+          "إزالة المشاهدات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المشاهدات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المشاهدات"
+        }
+      ]
+    },
+    {
+      "id": "sql-49",
+      "title": "SQL: الإجراءات - الجزء 49",
+      "description": "تعلم الإجراءات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإجراءات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإجراءات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإجراءات في SQL\nprint('Hello from SQL - الإجراءات!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-49-1",
+          "title": "تمرين أساسي: الإجراءات",
+          "description": "قم بتطبيق ما تعلمته عن الإجراءات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإجراءات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإجراءات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإجراءات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-49-2",
+          "title": "تمرين متوسط: الإجراءات",
+          "description": "حل التمرين الثاني حول الإجراءات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإجراءات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإجراءات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإجراءات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-49-3",
+          "title": "تمرين متقدم: الإجراءات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإجراءات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإجراءات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الإجراءات'\nprint(my_function())",
+          "expected_output": "SQL - الإجراءات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الإجراءات؟",
+        "options": [
+          "تطبيق الإجراءات في SQL",
+          "تجاهل الإجراءات في SQL",
+          "إزالة الإجراءات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإجراءات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإجراءات"
+        }
+      ]
+    },
+    {
+      "id": "sql-50",
+      "title": "SQL: المحفزات - الجزء 50",
+      "description": "تعلم المحفزات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المحفزات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المحفزات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المحفزات في SQL\nprint('Hello from SQL - المحفزات!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-50-1",
+          "title": "تمرين أساسي: المحفزات",
+          "description": "قم بتطبيق ما تعلمته عن المحفزات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المحفزات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المحفزات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المحفزات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-50-2",
+          "title": "تمرين متوسط: المحفزات",
+          "description": "حل التمرين الثاني حول المحفزات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المحفزات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المحفزات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المحفزات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-50-3",
+          "title": "تمرين متقدم: المحفزات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المحفزات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المحفزات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - المحفزات'\nprint(my_function())",
+          "expected_output": "SQL - المحفزات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم المحفزات؟",
+        "options": [
+          "تطبيق المحفزات في SQL",
+          "تجاهل المحفزات في SQL",
+          "إزالة المحفزات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المحفزات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المحفزات"
+        }
+      ]
+    },
+    {
+      "id": "sql-51",
+      "title": "SQL: SELECT - الجزء 51",
+      "description": "تعلم SELECT في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس SELECT في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن SELECT. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ SELECT في SQL\nprint('Hello from SQL - SELECT!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-51-1",
+          "title": "تمرين أساسي: SELECT",
+          "description": "قم بتطبيق ما تعلمته عن SELECT في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن SELECT في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن SELECT",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن SELECT",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-51-2",
+          "title": "تمرين متوسط: SELECT",
+          "description": "حل التمرين الثاني حول SELECT في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول SELECT في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SELECT",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن SELECT",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-51-3",
+          "title": "تمرين متقدم: SELECT",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ SELECT.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم SELECT في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - SELECT'\nprint(my_function())",
+          "expected_output": "SQL - SELECT",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم SELECT؟",
+        "options": [
+          "تطبيق SELECT في SQL",
+          "تجاهل SELECT في SQL",
+          "إزالة SELECT من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم SELECT هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن SELECT"
+        }
+      ]
+    },
+    {
+      "id": "sql-52",
+      "title": "SQL: WHERE - الجزء 52",
+      "description": "تعلم WHERE في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس WHERE في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن WHERE. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ WHERE في SQL\nprint('Hello from SQL - WHERE!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-52-1",
+          "title": "تمرين أساسي: WHERE",
+          "description": "قم بتطبيق ما تعلمته عن WHERE في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن WHERE في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن WHERE",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن WHERE",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-52-2",
+          "title": "تمرين متوسط: WHERE",
+          "description": "حل التمرين الثاني حول WHERE في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول WHERE في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WHERE",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن WHERE",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-52-3",
+          "title": "تمرين متقدم: WHERE",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ WHERE.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم WHERE في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - WHERE'\nprint(my_function())",
+          "expected_output": "SQL - WHERE",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم WHERE؟",
+        "options": [
+          "تطبيق WHERE في SQL",
+          "تجاهل WHERE في SQL",
+          "إزالة WHERE من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم WHERE هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن WHERE"
+        }
+      ]
+    },
+    {
+      "id": "sql-53",
+      "title": "SQL: JOIN - الجزء 53",
+      "description": "تعلم JOIN في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JOIN في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JOIN. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JOIN في SQL\nprint('Hello from SQL - JOIN!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-53-1",
+          "title": "تمرين أساسي: JOIN",
+          "description": "قم بتطبيق ما تعلمته عن JOIN في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JOIN في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JOIN",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JOIN",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-53-2",
+          "title": "تمرين متوسط: JOIN",
+          "description": "حل التمرين الثاني حول JOIN في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JOIN في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JOIN",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JOIN",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-53-3",
+          "title": "تمرين متقدم: JOIN",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JOIN.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JOIN في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - JOIN'\nprint(my_function())",
+          "expected_output": "SQL - JOIN",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم JOIN؟",
+        "options": [
+          "تطبيق JOIN في SQL",
+          "تجاهل JOIN في SQL",
+          "إزالة JOIN من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JOIN هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JOIN"
+        }
+      ]
+    },
+    {
+      "id": "sql-54",
+      "title": "SQL: GROUP BY - الجزء 54",
+      "description": "تعلم GROUP BY في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس GROUP BY في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن GROUP BY. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ GROUP BY في SQL\nprint('Hello from SQL - GROUP BY!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-54-1",
+          "title": "تمرين أساسي: GROUP BY",
+          "description": "قم بتطبيق ما تعلمته عن GROUP BY في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن GROUP BY في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن GROUP BY",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن GROUP BY",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-54-2",
+          "title": "تمرين متوسط: GROUP BY",
+          "description": "حل التمرين الثاني حول GROUP BY في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول GROUP BY في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GROUP BY",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن GROUP BY",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-54-3",
+          "title": "تمرين متقدم: GROUP BY",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ GROUP BY.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم GROUP BY في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - GROUP BY'\nprint(my_function())",
+          "expected_output": "SQL - GROUP BY",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم GROUP BY؟",
+        "options": [
+          "تطبيق GROUP BY في SQL",
+          "تجاهل GROUP BY في SQL",
+          "إزالة GROUP BY من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم GROUP BY هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن GROUP BY"
+        }
+      ]
+    },
+    {
+      "id": "sql-55",
+      "title": "SQL: HAVING - الجزء 55",
+      "description": "تعلم HAVING في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس HAVING في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن HAVING. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ HAVING في SQL\nprint('Hello from SQL - HAVING!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-55-1",
+          "title": "تمرين أساسي: HAVING",
+          "description": "قم بتطبيق ما تعلمته عن HAVING في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن HAVING في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن HAVING",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن HAVING",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-55-2",
+          "title": "تمرين متوسط: HAVING",
+          "description": "حل التمرين الثاني حول HAVING في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول HAVING في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HAVING",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن HAVING",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-55-3",
+          "title": "تمرين متقدم: HAVING",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ HAVING.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم HAVING في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - HAVING'\nprint(my_function())",
+          "expected_output": "SQL - HAVING",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم HAVING؟",
+        "options": [
+          "تطبيق HAVING في SQL",
+          "تجاهل HAVING في SQL",
+          "إزالة HAVING من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم HAVING هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن HAVING"
+        }
+      ]
+    },
+    {
+      "id": "sql-56",
+      "title": "SQL: الاستعلامات - الجزء 56",
+      "description": "تعلم الاستعلامات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستعلامات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستعلامات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستعلامات في SQL\nprint('Hello from SQL - الاستعلامات!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-56-1",
+          "title": "تمرين أساسي: الاستعلامات",
+          "description": "قم بتطبيق ما تعلمته عن الاستعلامات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستعلامات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستعلامات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستعلامات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-56-2",
+          "title": "تمرين متوسط: الاستعلامات",
+          "description": "حل التمرين الثاني حول الاستعلامات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستعلامات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستعلامات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستعلامات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-56-3",
+          "title": "تمرين متقدم: الاستعلامات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستعلامات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستعلامات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الاستعلامات'\nprint(my_function())",
+          "expected_output": "SQL - الاستعلامات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الاستعلامات؟",
+        "options": [
+          "تطبيق الاستعلامات في SQL",
+          "تجاهل الاستعلامات في SQL",
+          "إزالة الاستعلامات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستعلامات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستعلامات"
+        }
+      ]
+    },
+    {
+      "id": "sql-57",
+      "title": "SQL: الفهارس - الجزء 57",
+      "description": "تعلم الفهارس في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الفهارس في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الفهارس. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الفهارس في SQL\nprint('Hello from SQL - الفهارس!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-57-1",
+          "title": "تمرين أساسي: الفهارس",
+          "description": "قم بتطبيق ما تعلمته عن الفهارس في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الفهارس في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الفهارس",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الفهارس",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-57-2",
+          "title": "تمرين متوسط: الفهارس",
+          "description": "حل التمرين الثاني حول الفهارس في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الفهارس في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الفهارس",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الفهارس",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-57-3",
+          "title": "تمرين متقدم: الفهارس",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الفهارس.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الفهارس في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الفهارس'\nprint(my_function())",
+          "expected_output": "SQL - الفهارس",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الفهارس؟",
+        "options": [
+          "تطبيق الفهارس في SQL",
+          "تجاهل الفهارس في SQL",
+          "إزالة الفهارس من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الفهارس هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الفهارس"
+        }
+      ]
+    },
+    {
+      "id": "sql-58",
+      "title": "SQL: المشاهدات - الجزء 58",
+      "description": "تعلم المشاهدات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المشاهدات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المشاهدات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المشاهدات في SQL\nprint('Hello from SQL - المشاهدات!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-58-1",
+          "title": "تمرين أساسي: المشاهدات",
+          "description": "قم بتطبيق ما تعلمته عن المشاهدات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المشاهدات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المشاهدات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المشاهدات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-58-2",
+          "title": "تمرين متوسط: المشاهدات",
+          "description": "حل التمرين الثاني حول المشاهدات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المشاهدات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المشاهدات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المشاهدات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-58-3",
+          "title": "تمرين متقدم: المشاهدات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المشاهدات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المشاهدات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - المشاهدات'\nprint(my_function())",
+          "expected_output": "SQL - المشاهدات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم المشاهدات؟",
+        "options": [
+          "تطبيق المشاهدات في SQL",
+          "تجاهل المشاهدات في SQL",
+          "إزالة المشاهدات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المشاهدات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المشاهدات"
+        }
+      ]
+    },
+    {
+      "id": "sql-59",
+      "title": "SQL: الإجراءات - الجزء 59",
+      "description": "تعلم الإجراءات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الإجراءات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الإجراءات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الإجراءات في SQL\nprint('Hello from SQL - الإجراءات!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-59-1",
+          "title": "تمرين أساسي: الإجراءات",
+          "description": "قم بتطبيق ما تعلمته عن الإجراءات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الإجراءات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الإجراءات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الإجراءات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-59-2",
+          "title": "تمرين متوسط: الإجراءات",
+          "description": "حل التمرين الثاني حول الإجراءات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الإجراءات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإجراءات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الإجراءات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-59-3",
+          "title": "تمرين متقدم: الإجراءات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الإجراءات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الإجراءات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - الإجراءات'\nprint(my_function())",
+          "expected_output": "SQL - الإجراءات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم الإجراءات؟",
+        "options": [
+          "تطبيق الإجراءات في SQL",
+          "تجاهل الإجراءات في SQL",
+          "إزالة الإجراءات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الإجراءات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الإجراءات"
+        }
+      ]
+    },
+    {
+      "id": "sql-60",
+      "title": "SQL: المحفزات - الجزء 60",
+      "description": "تعلم المحفزات في SQL بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المحفزات في SQL. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المحفزات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المحفزات في SQL\nprint('Hello from SQL - المحفزات!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-sql-60-1",
+          "title": "تمرين أساسي: المحفزات",
+          "description": "قم بتطبيق ما تعلمته عن المحفزات في SQL. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المحفزات في SQL. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المحفزات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المحفزات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-sql-60-2",
+          "title": "تمرين متوسط: المحفزات",
+          "description": "حل التمرين الثاني حول المحفزات في SQL. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المحفزات في SQL. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود SQL هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المحفزات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المحفزات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-sql-60-3",
+          "title": "تمرين متقدم: المحفزات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المحفزات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المحفزات في SQL.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'SQL - المحفزات'\nprint(my_function())",
+          "expected_output": "SQL - المحفزات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في SQL، أي من التالي يتعلق بمفهوم المحفزات؟",
+        "options": [
+          "تطبيق المحفزات في SQL",
+          "تجاهل المحفزات في SQL",
+          "إزالة المحفزات من SQL",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المحفزات هو أحد المفاهيم الأساسية في SQL وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المحفزات"
+        }
+      ]
+    }
+  ]
+}

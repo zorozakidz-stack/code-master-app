@@ -1,0 +1,30 @@
+
+{
+  "project_info": {
+    "project_number": "849795600490",
+    "project_id": "code-master-20add",
+    "storage_bucket": "code-master-20add.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849795600490:android:93c00d129bf7eb9ed77a13",
+        "android_client_info": {
+          "package_name": "com.example.code_master"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVD5Nus4pkaznevi6B3W_9LgqbVSnD91Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

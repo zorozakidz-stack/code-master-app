@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "java-1",
+      "title": "Java: المتغيرات - الجزء 1",
+      "description": "تعلم المتغيرات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Java\nprint('Hello from Java - المتغيرات!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-1-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-1-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-1-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - المتغيرات'\nprint(my_function())",
+          "expected_output": "Java - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Java",
+          "تجاهل المتغيرات في Java",
+          "إزالة المتغيرات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "java-2",
+      "title": "Java: الدوال - الجزء 2",
+      "description": "تعلم الدوال في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Java\nprint('Hello from Java - الدوال!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-2-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-2-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-2-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الدوال'\nprint(my_function())",
+          "expected_output": "Java - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Java",
+          "تجاهل الدوال في Java",
+          "إزالة الدوال من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "java-3",
+      "title": "Java: المصفوفات - الجزء 3",
+      "description": "تعلم المصفوفات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في Java\nprint('Hello from Java - المصفوفات!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-3-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-3-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-3-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - المصفوفات'\nprint(my_function())",
+          "expected_output": "Java - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في Java",
+          "تجاهل المصفوفات في Java",
+          "إزالة المصفوفات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "java-4",
+      "title": "Java: الكلاسات - الجزء 4",
+      "description": "تعلم الكلاسات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Java\nprint('Hello from Java - الكلاسات!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-4-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-4-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-4-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الكلاسات'\nprint(my_function())",
+          "expected_output": "Java - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Java",
+          "تجاهل الكلاسات في Java",
+          "إزالة الكلاسات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "java-5",
+      "title": "Java: الوراثة - الجزء 5",
+      "description": "تعلم الوراثة في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الوراثة في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الوراثة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الوراثة في Java\nprint('Hello from Java - الوراثة!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-5-1",
+          "title": "تمرين أساسي: الوراثة",
+          "description": "قم بتطبيق ما تعلمته عن الوراثة في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الوراثة في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الوراثة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الوراثة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-5-2",
+          "title": "تمرين متوسط: الوراثة",
+          "description": "حل التمرين الثاني حول الوراثة في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الوراثة في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوراثة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوراثة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-5-3",
+          "title": "تمرين متقدم: الوراثة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الوراثة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الوراثة في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الوراثة'\nprint(my_function())",
+          "expected_output": "Java - الوراثة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الوراثة؟",
+        "options": [
+          "تطبيق الوراثة في Java",
+          "تجاهل الوراثة في Java",
+          "إزالة الوراثة من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الوراثة هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الوراثة"
+        }
+      ]
+    },
+    {
+      "id": "java-6",
+      "title": "Java: الواجهات - الجزء 6",
+      "description": "تعلم الواجهات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الواجهات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الواجهات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الواجهات في Java\nprint('Hello from Java - الواجهات!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-6-1",
+          "title": "تمرين أساسي: الواجهات",
+          "description": "قم بتطبيق ما تعلمته عن الواجهات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الواجهات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الواجهات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الواجهات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-6-2",
+          "title": "تمرين متوسط: الواجهات",
+          "description": "حل التمرين الثاني حول الواجهات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الواجهات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الواجهات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الواجهات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-6-3",
+          "title": "تمرين متقدم: الواجهات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الواجهات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الواجهات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الواجهات'\nprint(my_function())",
+          "expected_output": "Java - الواجهات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الواجهات؟",
+        "options": [
+          "تطبيق الواجهات في Java",
+          "تجاهل الواجهات في Java",
+          "إزالة الواجهات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الواجهات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الواجهات"
+        }
+      ]
+    },
+    {
+      "id": "java-7",
+      "title": "Java: الاستثناءات - الجزء 7",
+      "description": "تعلم الاستثناءات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستثناءات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستثناءات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستثناءات في Java\nprint('Hello from Java - الاستثناءات!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-7-1",
+          "title": "تمرين أساسي: الاستثناءات",
+          "description": "قم بتطبيق ما تعلمته عن الاستثناءات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستثناءات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستثناءات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستثناءات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-7-2",
+          "title": "تمرين متوسط: الاستثناءات",
+          "description": "حل التمرين الثاني حول الاستثناءات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستثناءات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستثناءات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستثناءات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-7-3",
+          "title": "تمرين متقدم: الاستثناءات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستثناءات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستثناءات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الاستثناءات'\nprint(my_function())",
+          "expected_output": "Java - الاستثناءات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الاستثناءات؟",
+        "options": [
+          "تطبيق الاستثناءات في Java",
+          "تجاهل الاستثناءات في Java",
+          "إزالة الاستثناءات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستثناءات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستثناءات"
+        }
+      ]
+    },
+    {
+      "id": "java-8",
+      "title": "Java: Collections - الجزء 8",
+      "description": "تعلم Collections في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Collections في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Collections. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Collections في Java\nprint('Hello from Java - Collections!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-8-1",
+          "title": "تمرين أساسي: Collections",
+          "description": "قم بتطبيق ما تعلمته عن Collections في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Collections في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Collections",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Collections",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-8-2",
+          "title": "تمرين متوسط: Collections",
+          "description": "حل التمرين الثاني حول Collections في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Collections في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Collections",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Collections",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-8-3",
+          "title": "تمرين متقدم: Collections",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Collections.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Collections في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - Collections'\nprint(my_function())",
+          "expected_output": "Java - Collections",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم Collections؟",
+        "options": [
+          "تطبيق Collections في Java",
+          "تجاهل Collections في Java",
+          "إزالة Collections من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Collections هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Collections"
+        }
+      ]
+    },
+    {
+      "id": "java-9",
+      "title": "Java: Streams - الجزء 9",
+      "description": "تعلم Streams في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Streams في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Streams. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Streams في Java\nprint('Hello from Java - Streams!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-9-1",
+          "title": "تمرين أساسي: Streams",
+          "description": "قم بتطبيق ما تعلمته عن Streams في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Streams في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Streams",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Streams",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-9-2",
+          "title": "تمرين متوسط: Streams",
+          "description": "حل التمرين الثاني حول Streams في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Streams في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Streams",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Streams",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-9-3",
+          "title": "تمرين متقدم: Streams",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Streams.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Streams في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - Streams'\nprint(my_function())",
+          "expected_output": "Java - Streams",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم Streams؟",
+        "options": [
+          "تطبيق Streams في Java",
+          "تجاهل Streams في Java",
+          "إزالة Streams من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Streams هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Streams"
+        }
+      ]
+    },
+    {
+      "id": "java-10",
+      "title": "Java: JDBC - الجزء 10",
+      "description": "تعلم JDBC في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JDBC في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JDBC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JDBC في Java\nprint('Hello from Java - JDBC!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-10-1",
+          "title": "تمرين أساسي: JDBC",
+          "description": "قم بتطبيق ما تعلمته عن JDBC في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JDBC في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JDBC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JDBC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-10-2",
+          "title": "تمرين متوسط: JDBC",
+          "description": "حل التمرين الثاني حول JDBC في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JDBC في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JDBC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JDBC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-10-3",
+          "title": "تمرين متقدم: JDBC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JDBC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JDBC في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - JDBC'\nprint(my_function())",
+          "expected_output": "Java - JDBC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم JDBC؟",
+        "options": [
+          "تطبيق JDBC في Java",
+          "تجاهل JDBC في Java",
+          "إزالة JDBC من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JDBC هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JDBC"
+        }
+      ]
+    },
+    {
+      "id": "java-11",
+      "title": "Java: المتغيرات - الجزء 11",
+      "description": "تعلم المتغيرات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Java\nprint('Hello from Java - المتغيرات!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-11-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-11-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-11-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - المتغيرات'\nprint(my_function())",
+          "expected_output": "Java - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Java",
+          "تجاهل المتغيرات في Java",
+          "إزالة المتغيرات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "java-12",
+      "title": "Java: الدوال - الجزء 12",
+      "description": "تعلم الدوال في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Java\nprint('Hello from Java - الدوال!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-12-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-12-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-12-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الدوال'\nprint(my_function())",
+          "expected_output": "Java - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Java",
+          "تجاهل الدوال في Java",
+          "إزالة الدوال من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "java-13",
+      "title": "Java: المصفوفات - الجزء 13",
+      "description": "تعلم المصفوفات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في Java\nprint('Hello from Java - المصفوفات!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-13-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-13-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-13-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - المصفوفات'\nprint(my_function())",
+          "expected_output": "Java - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في Java",
+          "تجاهل المصفوفات في Java",
+          "إزالة المصفوفات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "java-14",
+      "title": "Java: الكلاسات - الجزء 14",
+      "description": "تعلم الكلاسات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Java\nprint('Hello from Java - الكلاسات!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-14-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-14-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-14-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الكلاسات'\nprint(my_function())",
+          "expected_output": "Java - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Java",
+          "تجاهل الكلاسات في Java",
+          "إزالة الكلاسات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "java-15",
+      "title": "Java: الوراثة - الجزء 15",
+      "description": "تعلم الوراثة في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الوراثة في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الوراثة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الوراثة في Java\nprint('Hello from Java - الوراثة!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-15-1",
+          "title": "تمرين أساسي: الوراثة",
+          "description": "قم بتطبيق ما تعلمته عن الوراثة في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الوراثة في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الوراثة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الوراثة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-15-2",
+          "title": "تمرين متوسط: الوراثة",
+          "description": "حل التمرين الثاني حول الوراثة في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الوراثة في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوراثة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوراثة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-15-3",
+          "title": "تمرين متقدم: الوراثة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الوراثة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الوراثة في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الوراثة'\nprint(my_function())",
+          "expected_output": "Java - الوراثة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الوراثة؟",
+        "options": [
+          "تطبيق الوراثة في Java",
+          "تجاهل الوراثة في Java",
+          "إزالة الوراثة من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الوراثة هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الوراثة"
+        }
+      ]
+    },
+    {
+      "id": "java-16",
+      "title": "Java: الواجهات - الجزء 16",
+      "description": "تعلم الواجهات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الواجهات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الواجهات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الواجهات في Java\nprint('Hello from Java - الواجهات!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-16-1",
+          "title": "تمرين أساسي: الواجهات",
+          "description": "قم بتطبيق ما تعلمته عن الواجهات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الواجهات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الواجهات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الواجهات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-16-2",
+          "title": "تمرين متوسط: الواجهات",
+          "description": "حل التمرين الثاني حول الواجهات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الواجهات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الواجهات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الواجهات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-16-3",
+          "title": "تمرين متقدم: الواجهات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الواجهات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الواجهات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الواجهات'\nprint(my_function())",
+          "expected_output": "Java - الواجهات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الواجهات؟",
+        "options": [
+          "تطبيق الواجهات في Java",
+          "تجاهل الواجهات في Java",
+          "إزالة الواجهات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الواجهات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الواجهات"
+        }
+      ]
+    },
+    {
+      "id": "java-17",
+      "title": "Java: الاستثناءات - الجزء 17",
+      "description": "تعلم الاستثناءات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستثناءات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستثناءات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستثناءات في Java\nprint('Hello from Java - الاستثناءات!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-17-1",
+          "title": "تمرين أساسي: الاستثناءات",
+          "description": "قم بتطبيق ما تعلمته عن الاستثناءات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستثناءات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستثناءات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستثناءات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-17-2",
+          "title": "تمرين متوسط: الاستثناءات",
+          "description": "حل التمرين الثاني حول الاستثناءات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستثناءات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستثناءات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستثناءات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-17-3",
+          "title": "تمرين متقدم: الاستثناءات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستثناءات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستثناءات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الاستثناءات'\nprint(my_function())",
+          "expected_output": "Java - الاستثناءات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الاستثناءات؟",
+        "options": [
+          "تطبيق الاستثناءات في Java",
+          "تجاهل الاستثناءات في Java",
+          "إزالة الاستثناءات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستثناءات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستثناءات"
+        }
+      ]
+    },
+    {
+      "id": "java-18",
+      "title": "Java: Collections - الجزء 18",
+      "description": "تعلم Collections في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Collections في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Collections. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Collections في Java\nprint('Hello from Java - Collections!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-18-1",
+          "title": "تمرين أساسي: Collections",
+          "description": "قم بتطبيق ما تعلمته عن Collections في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Collections في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Collections",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Collections",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-18-2",
+          "title": "تمرين متوسط: Collections",
+          "description": "حل التمرين الثاني حول Collections في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Collections في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Collections",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Collections",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-18-3",
+          "title": "تمرين متقدم: Collections",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Collections.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Collections في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - Collections'\nprint(my_function())",
+          "expected_output": "Java - Collections",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم Collections؟",
+        "options": [
+          "تطبيق Collections في Java",
+          "تجاهل Collections في Java",
+          "إزالة Collections من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Collections هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Collections"
+        }
+      ]
+    },
+    {
+      "id": "java-19",
+      "title": "Java: Streams - الجزء 19",
+      "description": "تعلم Streams في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Streams في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Streams. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Streams في Java\nprint('Hello from Java - Streams!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-19-1",
+          "title": "تمرين أساسي: Streams",
+          "description": "قم بتطبيق ما تعلمته عن Streams في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Streams في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Streams",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Streams",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-19-2",
+          "title": "تمرين متوسط: Streams",
+          "description": "حل التمرين الثاني حول Streams في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Streams في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Streams",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Streams",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-19-3",
+          "title": "تمرين متقدم: Streams",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Streams.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Streams في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - Streams'\nprint(my_function())",
+          "expected_output": "Java - Streams",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم Streams؟",
+        "options": [
+          "تطبيق Streams في Java",
+          "تجاهل Streams في Java",
+          "إزالة Streams من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Streams هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Streams"
+        }
+      ]
+    },
+    {
+      "id": "java-20",
+      "title": "Java: JDBC - الجزء 20",
+      "description": "تعلم JDBC في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JDBC في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JDBC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JDBC في Java\nprint('Hello from Java - JDBC!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-20-1",
+          "title": "تمرين أساسي: JDBC",
+          "description": "قم بتطبيق ما تعلمته عن JDBC في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JDBC في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JDBC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JDBC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-20-2",
+          "title": "تمرين متوسط: JDBC",
+          "description": "حل التمرين الثاني حول JDBC في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JDBC في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JDBC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JDBC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-20-3",
+          "title": "تمرين متقدم: JDBC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JDBC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JDBC في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - JDBC'\nprint(my_function())",
+          "expected_output": "Java - JDBC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم JDBC؟",
+        "options": [
+          "تطبيق JDBC في Java",
+          "تجاهل JDBC في Java",
+          "إزالة JDBC من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JDBC هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JDBC"
+        }
+      ]
+    },
+    {
+      "id": "java-21",
+      "title": "Java: المتغيرات - الجزء 21",
+      "description": "تعلم المتغيرات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Java\nprint('Hello from Java - المتغيرات!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-21-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-21-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-21-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - المتغيرات'\nprint(my_function())",
+          "expected_output": "Java - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Java",
+          "تجاهل المتغيرات في Java",
+          "إزالة المتغيرات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "java-22",
+      "title": "Java: الدوال - الجزء 22",
+      "description": "تعلم الدوال في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Java\nprint('Hello from Java - الدوال!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-22-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-22-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-22-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الدوال'\nprint(my_function())",
+          "expected_output": "Java - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Java",
+          "تجاهل الدوال في Java",
+          "إزالة الدوال من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "java-23",
+      "title": "Java: المصفوفات - الجزء 23",
+      "description": "تعلم المصفوفات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في Java\nprint('Hello from Java - المصفوفات!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-23-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-23-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-23-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - المصفوفات'\nprint(my_function())",
+          "expected_output": "Java - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في Java",
+          "تجاهل المصفوفات في Java",
+          "إزالة المصفوفات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "java-24",
+      "title": "Java: الكلاسات - الجزء 24",
+      "description": "تعلم الكلاسات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Java\nprint('Hello from Java - الكلاسات!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-24-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-24-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-24-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الكلاسات'\nprint(my_function())",
+          "expected_output": "Java - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Java",
+          "تجاهل الكلاسات في Java",
+          "إزالة الكلاسات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "java-25",
+      "title": "Java: الوراثة - الجزء 25",
+      "description": "تعلم الوراثة في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الوراثة في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الوراثة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الوراثة في Java\nprint('Hello from Java - الوراثة!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-25-1",
+          "title": "تمرين أساسي: الوراثة",
+          "description": "قم بتطبيق ما تعلمته عن الوراثة في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الوراثة في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الوراثة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الوراثة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-25-2",
+          "title": "تمرين متوسط: الوراثة",
+          "description": "حل التمرين الثاني حول الوراثة في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الوراثة في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوراثة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوراثة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-25-3",
+          "title": "تمرين متقدم: الوراثة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الوراثة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الوراثة في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الوراثة'\nprint(my_function())",
+          "expected_output": "Java - الوراثة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الوراثة؟",
+        "options": [
+          "تطبيق الوراثة في Java",
+          "تجاهل الوراثة في Java",
+          "إزالة الوراثة من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الوراثة هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الوراثة"
+        }
+      ]
+    },
+    {
+      "id": "java-26",
+      "title": "Java: الواجهات - الجزء 26",
+      "description": "تعلم الواجهات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الواجهات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الواجهات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الواجهات في Java\nprint('Hello from Java - الواجهات!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-26-1",
+          "title": "تمرين أساسي: الواجهات",
+          "description": "قم بتطبيق ما تعلمته عن الواجهات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الواجهات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الواجهات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الواجهات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-26-2",
+          "title": "تمرين متوسط: الواجهات",
+          "description": "حل التمرين الثاني حول الواجهات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الواجهات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الواجهات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الواجهات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-26-3",
+          "title": "تمرين متقدم: الواجهات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الواجهات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الواجهات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الواجهات'\nprint(my_function())",
+          "expected_output": "Java - الواجهات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الواجهات؟",
+        "options": [
+          "تطبيق الواجهات في Java",
+          "تجاهل الواجهات في Java",
+          "إزالة الواجهات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الواجهات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الواجهات"
+        }
+      ]
+    },
+    {
+      "id": "java-27",
+      "title": "Java: الاستثناءات - الجزء 27",
+      "description": "تعلم الاستثناءات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستثناءات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستثناءات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستثناءات في Java\nprint('Hello from Java - الاستثناءات!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-27-1",
+          "title": "تمرين أساسي: الاستثناءات",
+          "description": "قم بتطبيق ما تعلمته عن الاستثناءات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستثناءات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستثناءات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستثناءات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-27-2",
+          "title": "تمرين متوسط: الاستثناءات",
+          "description": "حل التمرين الثاني حول الاستثناءات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستثناءات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستثناءات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستثناءات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-27-3",
+          "title": "تمرين متقدم: الاستثناءات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستثناءات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستثناءات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الاستثناءات'\nprint(my_function())",
+          "expected_output": "Java - الاستثناءات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الاستثناءات؟",
+        "options": [
+          "تطبيق الاستثناءات في Java",
+          "تجاهل الاستثناءات في Java",
+          "إزالة الاستثناءات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستثناءات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستثناءات"
+        }
+      ]
+    },
+    {
+      "id": "java-28",
+      "title": "Java: Collections - الجزء 28",
+      "description": "تعلم Collections في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Collections في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Collections. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Collections في Java\nprint('Hello from Java - Collections!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-28-1",
+          "title": "تمرين أساسي: Collections",
+          "description": "قم بتطبيق ما تعلمته عن Collections في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Collections في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Collections",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Collections",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-28-2",
+          "title": "تمرين متوسط: Collections",
+          "description": "حل التمرين الثاني حول Collections في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Collections في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Collections",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Collections",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-28-3",
+          "title": "تمرين متقدم: Collections",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Collections.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Collections في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - Collections'\nprint(my_function())",
+          "expected_output": "Java - Collections",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم Collections؟",
+        "options": [
+          "تطبيق Collections في Java",
+          "تجاهل Collections في Java",
+          "إزالة Collections من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Collections هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Collections"
+        }
+      ]
+    },
+    {
+      "id": "java-29",
+      "title": "Java: Streams - الجزء 29",
+      "description": "تعلم Streams في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Streams في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Streams. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Streams في Java\nprint('Hello from Java - Streams!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-29-1",
+          "title": "تمرين أساسي: Streams",
+          "description": "قم بتطبيق ما تعلمته عن Streams في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Streams في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Streams",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Streams",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-29-2",
+          "title": "تمرين متوسط: Streams",
+          "description": "حل التمرين الثاني حول Streams في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Streams في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Streams",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Streams",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-29-3",
+          "title": "تمرين متقدم: Streams",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Streams.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Streams في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - Streams'\nprint(my_function())",
+          "expected_output": "Java - Streams",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم Streams؟",
+        "options": [
+          "تطبيق Streams في Java",
+          "تجاهل Streams في Java",
+          "إزالة Streams من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Streams هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Streams"
+        }
+      ]
+    },
+    {
+      "id": "java-30",
+      "title": "Java: JDBC - الجزء 30",
+      "description": "تعلم JDBC في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JDBC في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JDBC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JDBC في Java\nprint('Hello from Java - JDBC!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-30-1",
+          "title": "تمرين أساسي: JDBC",
+          "description": "قم بتطبيق ما تعلمته عن JDBC في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JDBC في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JDBC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JDBC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-30-2",
+          "title": "تمرين متوسط: JDBC",
+          "description": "حل التمرين الثاني حول JDBC في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JDBC في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JDBC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JDBC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-30-3",
+          "title": "تمرين متقدم: JDBC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JDBC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JDBC في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - JDBC'\nprint(my_function())",
+          "expected_output": "Java - JDBC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم JDBC؟",
+        "options": [
+          "تطبيق JDBC في Java",
+          "تجاهل JDBC في Java",
+          "إزالة JDBC من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JDBC هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JDBC"
+        }
+      ]
+    },
+    {
+      "id": "java-31",
+      "title": "Java: المتغيرات - الجزء 31",
+      "description": "تعلم المتغيرات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Java\nprint('Hello from Java - المتغيرات!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-31-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-31-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-31-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - المتغيرات'\nprint(my_function())",
+          "expected_output": "Java - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Java",
+          "تجاهل المتغيرات في Java",
+          "إزالة المتغيرات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "java-32",
+      "title": "Java: الدوال - الجزء 32",
+      "description": "تعلم الدوال في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Java\nprint('Hello from Java - الدوال!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-32-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-32-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-32-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الدوال'\nprint(my_function())",
+          "expected_output": "Java - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Java",
+          "تجاهل الدوال في Java",
+          "إزالة الدوال من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "java-33",
+      "title": "Java: المصفوفات - الجزء 33",
+      "description": "تعلم المصفوفات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في Java\nprint('Hello from Java - المصفوفات!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-33-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-33-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-33-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - المصفوفات'\nprint(my_function())",
+          "expected_output": "Java - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في Java",
+          "تجاهل المصفوفات في Java",
+          "إزالة المصفوفات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "java-34",
+      "title": "Java: الكلاسات - الجزء 34",
+      "description": "تعلم الكلاسات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Java\nprint('Hello from Java - الكلاسات!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-34-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-34-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-34-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الكلاسات'\nprint(my_function())",
+          "expected_output": "Java - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Java",
+          "تجاهل الكلاسات في Java",
+          "إزالة الكلاسات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "java-35",
+      "title": "Java: الوراثة - الجزء 35",
+      "description": "تعلم الوراثة في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الوراثة في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الوراثة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الوراثة في Java\nprint('Hello from Java - الوراثة!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-35-1",
+          "title": "تمرين أساسي: الوراثة",
+          "description": "قم بتطبيق ما تعلمته عن الوراثة في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الوراثة في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الوراثة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الوراثة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-35-2",
+          "title": "تمرين متوسط: الوراثة",
+          "description": "حل التمرين الثاني حول الوراثة في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الوراثة في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوراثة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوراثة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-35-3",
+          "title": "تمرين متقدم: الوراثة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الوراثة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الوراثة في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الوراثة'\nprint(my_function())",
+          "expected_output": "Java - الوراثة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الوراثة؟",
+        "options": [
+          "تطبيق الوراثة في Java",
+          "تجاهل الوراثة في Java",
+          "إزالة الوراثة من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الوراثة هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الوراثة"
+        }
+      ]
+    },
+    {
+      "id": "java-36",
+      "title": "Java: الواجهات - الجزء 36",
+      "description": "تعلم الواجهات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الواجهات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الواجهات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الواجهات في Java\nprint('Hello from Java - الواجهات!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-36-1",
+          "title": "تمرين أساسي: الواجهات",
+          "description": "قم بتطبيق ما تعلمته عن الواجهات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الواجهات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الواجهات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الواجهات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-36-2",
+          "title": "تمرين متوسط: الواجهات",
+          "description": "حل التمرين الثاني حول الواجهات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الواجهات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الواجهات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الواجهات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-36-3",
+          "title": "تمرين متقدم: الواجهات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الواجهات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الواجهات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الواجهات'\nprint(my_function())",
+          "expected_output": "Java - الواجهات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الواجهات؟",
+        "options": [
+          "تطبيق الواجهات في Java",
+          "تجاهل الواجهات في Java",
+          "إزالة الواجهات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الواجهات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الواجهات"
+        }
+      ]
+    },
+    {
+      "id": "java-37",
+      "title": "Java: الاستثناءات - الجزء 37",
+      "description": "تعلم الاستثناءات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستثناءات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستثناءات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستثناءات في Java\nprint('Hello from Java - الاستثناءات!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-37-1",
+          "title": "تمرين أساسي: الاستثناءات",
+          "description": "قم بتطبيق ما تعلمته عن الاستثناءات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستثناءات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستثناءات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستثناءات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-37-2",
+          "title": "تمرين متوسط: الاستثناءات",
+          "description": "حل التمرين الثاني حول الاستثناءات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستثناءات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستثناءات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستثناءات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-37-3",
+          "title": "تمرين متقدم: الاستثناءات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستثناءات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستثناءات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الاستثناءات'\nprint(my_function())",
+          "expected_output": "Java - الاستثناءات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الاستثناءات؟",
+        "options": [
+          "تطبيق الاستثناءات في Java",
+          "تجاهل الاستثناءات في Java",
+          "إزالة الاستثناءات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستثناءات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستثناءات"
+        }
+      ]
+    },
+    {
+      "id": "java-38",
+      "title": "Java: Collections - الجزء 38",
+      "description": "تعلم Collections في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Collections في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Collections. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Collections في Java\nprint('Hello from Java - Collections!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-38-1",
+          "title": "تمرين أساسي: Collections",
+          "description": "قم بتطبيق ما تعلمته عن Collections في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Collections في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Collections",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Collections",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-38-2",
+          "title": "تمرين متوسط: Collections",
+          "description": "حل التمرين الثاني حول Collections في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Collections في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Collections",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Collections",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-38-3",
+          "title": "تمرين متقدم: Collections",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Collections.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Collections في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - Collections'\nprint(my_function())",
+          "expected_output": "Java - Collections",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم Collections؟",
+        "options": [
+          "تطبيق Collections في Java",
+          "تجاهل Collections في Java",
+          "إزالة Collections من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Collections هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Collections"
+        }
+      ]
+    },
+    {
+      "id": "java-39",
+      "title": "Java: Streams - الجزء 39",
+      "description": "تعلم Streams في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Streams في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Streams. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Streams في Java\nprint('Hello from Java - Streams!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-39-1",
+          "title": "تمرين أساسي: Streams",
+          "description": "قم بتطبيق ما تعلمته عن Streams في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Streams في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Streams",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Streams",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-39-2",
+          "title": "تمرين متوسط: Streams",
+          "description": "حل التمرين الثاني حول Streams في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Streams في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Streams",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Streams",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-39-3",
+          "title": "تمرين متقدم: Streams",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Streams.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Streams في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - Streams'\nprint(my_function())",
+          "expected_output": "Java - Streams",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم Streams؟",
+        "options": [
+          "تطبيق Streams في Java",
+          "تجاهل Streams في Java",
+          "إزالة Streams من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Streams هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Streams"
+        }
+      ]
+    },
+    {
+      "id": "java-40",
+      "title": "Java: JDBC - الجزء 40",
+      "description": "تعلم JDBC في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JDBC في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JDBC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JDBC في Java\nprint('Hello from Java - JDBC!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-40-1",
+          "title": "تمرين أساسي: JDBC",
+          "description": "قم بتطبيق ما تعلمته عن JDBC في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JDBC في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JDBC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JDBC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-40-2",
+          "title": "تمرين متوسط: JDBC",
+          "description": "حل التمرين الثاني حول JDBC في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JDBC في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JDBC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JDBC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-40-3",
+          "title": "تمرين متقدم: JDBC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JDBC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JDBC في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - JDBC'\nprint(my_function())",
+          "expected_output": "Java - JDBC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم JDBC؟",
+        "options": [
+          "تطبيق JDBC في Java",
+          "تجاهل JDBC في Java",
+          "إزالة JDBC من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JDBC هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JDBC"
+        }
+      ]
+    },
+    {
+      "id": "java-41",
+      "title": "Java: المتغيرات - الجزء 41",
+      "description": "تعلم المتغيرات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Java\nprint('Hello from Java - المتغيرات!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-41-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-41-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-41-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - المتغيرات'\nprint(my_function())",
+          "expected_output": "Java - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Java",
+          "تجاهل المتغيرات في Java",
+          "إزالة المتغيرات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "java-42",
+      "title": "Java: الدوال - الجزء 42",
+      "description": "تعلم الدوال في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Java\nprint('Hello from Java - الدوال!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-42-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-42-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-42-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الدوال'\nprint(my_function())",
+          "expected_output": "Java - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Java",
+          "تجاهل الدوال في Java",
+          "إزالة الدوال من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "java-43",
+      "title": "Java: المصفوفات - الجزء 43",
+      "description": "تعلم المصفوفات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في Java\nprint('Hello from Java - المصفوفات!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-43-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-43-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-43-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - المصفوفات'\nprint(my_function())",
+          "expected_output": "Java - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في Java",
+          "تجاهل المصفوفات في Java",
+          "إزالة المصفوفات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "java-44",
+      "title": "Java: الكلاسات - الجزء 44",
+      "description": "تعلم الكلاسات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Java\nprint('Hello from Java - الكلاسات!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-44-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-44-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-44-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الكلاسات'\nprint(my_function())",
+          "expected_output": "Java - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Java",
+          "تجاهل الكلاسات في Java",
+          "إزالة الكلاسات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "java-45",
+      "title": "Java: الوراثة - الجزء 45",
+      "description": "تعلم الوراثة في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الوراثة في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الوراثة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الوراثة في Java\nprint('Hello from Java - الوراثة!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-45-1",
+          "title": "تمرين أساسي: الوراثة",
+          "description": "قم بتطبيق ما تعلمته عن الوراثة في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الوراثة في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الوراثة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الوراثة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-45-2",
+          "title": "تمرين متوسط: الوراثة",
+          "description": "حل التمرين الثاني حول الوراثة في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الوراثة في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوراثة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوراثة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-45-3",
+          "title": "تمرين متقدم: الوراثة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الوراثة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الوراثة في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الوراثة'\nprint(my_function())",
+          "expected_output": "Java - الوراثة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الوراثة؟",
+        "options": [
+          "تطبيق الوراثة في Java",
+          "تجاهل الوراثة في Java",
+          "إزالة الوراثة من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الوراثة هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الوراثة"
+        }
+      ]
+    },
+    {
+      "id": "java-46",
+      "title": "Java: الواجهات - الجزء 46",
+      "description": "تعلم الواجهات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الواجهات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الواجهات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الواجهات في Java\nprint('Hello from Java - الواجهات!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-46-1",
+          "title": "تمرين أساسي: الواجهات",
+          "description": "قم بتطبيق ما تعلمته عن الواجهات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الواجهات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الواجهات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الواجهات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-46-2",
+          "title": "تمرين متوسط: الواجهات",
+          "description": "حل التمرين الثاني حول الواجهات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الواجهات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الواجهات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الواجهات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-46-3",
+          "title": "تمرين متقدم: الواجهات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الواجهات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الواجهات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الواجهات'\nprint(my_function())",
+          "expected_output": "Java - الواجهات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الواجهات؟",
+        "options": [
+          "تطبيق الواجهات في Java",
+          "تجاهل الواجهات في Java",
+          "إزالة الواجهات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الواجهات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الواجهات"
+        }
+      ]
+    },
+    {
+      "id": "java-47",
+      "title": "Java: الاستثناءات - الجزء 47",
+      "description": "تعلم الاستثناءات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستثناءات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستثناءات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستثناءات في Java\nprint('Hello from Java - الاستثناءات!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-47-1",
+          "title": "تمرين أساسي: الاستثناءات",
+          "description": "قم بتطبيق ما تعلمته عن الاستثناءات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستثناءات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستثناءات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستثناءات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-47-2",
+          "title": "تمرين متوسط: الاستثناءات",
+          "description": "حل التمرين الثاني حول الاستثناءات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستثناءات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستثناءات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستثناءات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-47-3",
+          "title": "تمرين متقدم: الاستثناءات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستثناءات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستثناءات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الاستثناءات'\nprint(my_function())",
+          "expected_output": "Java - الاستثناءات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الاستثناءات؟",
+        "options": [
+          "تطبيق الاستثناءات في Java",
+          "تجاهل الاستثناءات في Java",
+          "إزالة الاستثناءات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستثناءات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستثناءات"
+        }
+      ]
+    },
+    {
+      "id": "java-48",
+      "title": "Java: Collections - الجزء 48",
+      "description": "تعلم Collections في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Collections في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Collections. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Collections في Java\nprint('Hello from Java - Collections!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-48-1",
+          "title": "تمرين أساسي: Collections",
+          "description": "قم بتطبيق ما تعلمته عن Collections في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Collections في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Collections",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Collections",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-48-2",
+          "title": "تمرين متوسط: Collections",
+          "description": "حل التمرين الثاني حول Collections في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Collections في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Collections",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Collections",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-48-3",
+          "title": "تمرين متقدم: Collections",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Collections.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Collections في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - Collections'\nprint(my_function())",
+          "expected_output": "Java - Collections",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم Collections؟",
+        "options": [
+          "تطبيق Collections في Java",
+          "تجاهل Collections في Java",
+          "إزالة Collections من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Collections هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Collections"
+        }
+      ]
+    },
+    {
+      "id": "java-49",
+      "title": "Java: Streams - الجزء 49",
+      "description": "تعلم Streams في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Streams في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Streams. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Streams في Java\nprint('Hello from Java - Streams!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-49-1",
+          "title": "تمرين أساسي: Streams",
+          "description": "قم بتطبيق ما تعلمته عن Streams في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Streams في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Streams",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Streams",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-49-2",
+          "title": "تمرين متوسط: Streams",
+          "description": "حل التمرين الثاني حول Streams في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Streams في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Streams",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Streams",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-49-3",
+          "title": "تمرين متقدم: Streams",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Streams.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Streams في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - Streams'\nprint(my_function())",
+          "expected_output": "Java - Streams",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم Streams؟",
+        "options": [
+          "تطبيق Streams في Java",
+          "تجاهل Streams في Java",
+          "إزالة Streams من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Streams هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Streams"
+        }
+      ]
+    },
+    {
+      "id": "java-50",
+      "title": "Java: JDBC - الجزء 50",
+      "description": "تعلم JDBC في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JDBC في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JDBC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JDBC في Java\nprint('Hello from Java - JDBC!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-50-1",
+          "title": "تمرين أساسي: JDBC",
+          "description": "قم بتطبيق ما تعلمته عن JDBC في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JDBC في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JDBC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JDBC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-50-2",
+          "title": "تمرين متوسط: JDBC",
+          "description": "حل التمرين الثاني حول JDBC في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JDBC في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JDBC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JDBC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-50-3",
+          "title": "تمرين متقدم: JDBC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JDBC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JDBC في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - JDBC'\nprint(my_function())",
+          "expected_output": "Java - JDBC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم JDBC؟",
+        "options": [
+          "تطبيق JDBC في Java",
+          "تجاهل JDBC في Java",
+          "إزالة JDBC من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JDBC هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JDBC"
+        }
+      ]
+    },
+    {
+      "id": "java-51",
+      "title": "Java: المتغيرات - الجزء 51",
+      "description": "تعلم المتغيرات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المتغيرات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المتغيرات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المتغيرات في Java\nprint('Hello from Java - المتغيرات!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-51-1",
+          "title": "تمرين أساسي: المتغيرات",
+          "description": "قم بتطبيق ما تعلمته عن المتغيرات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المتغيرات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المتغيرات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-51-2",
+          "title": "تمرين متوسط: المتغيرات",
+          "description": "حل التمرين الثاني حول المتغيرات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المتغيرات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المتغيرات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-51-3",
+          "title": "تمرين متقدم: المتغيرات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المتغيرات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المتغيرات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - المتغيرات'\nprint(my_function())",
+          "expected_output": "Java - المتغيرات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم المتغيرات؟",
+        "options": [
+          "تطبيق المتغيرات في Java",
+          "تجاهل المتغيرات في Java",
+          "إزالة المتغيرات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المتغيرات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المتغيرات"
+        }
+      ]
+    },
+    {
+      "id": "java-52",
+      "title": "Java: الدوال - الجزء 52",
+      "description": "تعلم الدوال في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الدوال في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الدوال. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الدوال في Java\nprint('Hello from Java - الدوال!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-52-1",
+          "title": "تمرين أساسي: الدوال",
+          "description": "قم بتطبيق ما تعلمته عن الدوال في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الدوال في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الدوال",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-52-2",
+          "title": "تمرين متوسط: الدوال",
+          "description": "حل التمرين الثاني حول الدوال في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الدوال في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الدوال",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-52-3",
+          "title": "تمرين متقدم: الدوال",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الدوال.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الدوال في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الدوال'\nprint(my_function())",
+          "expected_output": "Java - الدوال",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الدوال؟",
+        "options": [
+          "تطبيق الدوال في Java",
+          "تجاهل الدوال في Java",
+          "إزالة الدوال من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الدوال هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الدوال"
+        }
+      ]
+    },
+    {
+      "id": "java-53",
+      "title": "Java: المصفوفات - الجزء 53",
+      "description": "تعلم المصفوفات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المصفوفات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المصفوفات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المصفوفات في Java\nprint('Hello from Java - المصفوفات!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-53-1",
+          "title": "تمرين أساسي: المصفوفات",
+          "description": "قم بتطبيق ما تعلمته عن المصفوفات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المصفوفات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المصفوفات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-53-2",
+          "title": "تمرين متوسط: المصفوفات",
+          "description": "حل التمرين الثاني حول المصفوفات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المصفوفات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المصفوفات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-53-3",
+          "title": "تمرين متقدم: المصفوفات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المصفوفات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المصفوفات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - المصفوفات'\nprint(my_function())",
+          "expected_output": "Java - المصفوفات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم المصفوفات؟",
+        "options": [
+          "تطبيق المصفوفات في Java",
+          "تجاهل المصفوفات في Java",
+          "إزالة المصفوفات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المصفوفات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المصفوفات"
+        }
+      ]
+    },
+    {
+      "id": "java-54",
+      "title": "Java: الكلاسات - الجزء 54",
+      "description": "تعلم الكلاسات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الكلاسات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الكلاسات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الكلاسات في Java\nprint('Hello from Java - الكلاسات!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-54-1",
+          "title": "تمرين أساسي: الكلاسات",
+          "description": "قم بتطبيق ما تعلمته عن الكلاسات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الكلاسات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الكلاسات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-54-2",
+          "title": "تمرين متوسط: الكلاسات",
+          "description": "حل التمرين الثاني حول الكلاسات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الكلاسات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الكلاسات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-54-3",
+          "title": "تمرين متقدم: الكلاسات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الكلاسات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الكلاسات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الكلاسات'\nprint(my_function())",
+          "expected_output": "Java - الكلاسات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الكلاسات؟",
+        "options": [
+          "تطبيق الكلاسات في Java",
+          "تجاهل الكلاسات في Java",
+          "إزالة الكلاسات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الكلاسات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الكلاسات"
+        }
+      ]
+    },
+    {
+      "id": "java-55",
+      "title": "Java: الوراثة - الجزء 55",
+      "description": "تعلم الوراثة في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الوراثة في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الوراثة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الوراثة في Java\nprint('Hello from Java - الوراثة!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-55-1",
+          "title": "تمرين أساسي: الوراثة",
+          "description": "قم بتطبيق ما تعلمته عن الوراثة في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الوراثة في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الوراثة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الوراثة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-55-2",
+          "title": "تمرين متوسط: الوراثة",
+          "description": "حل التمرين الثاني حول الوراثة في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الوراثة في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوراثة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الوراثة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-55-3",
+          "title": "تمرين متقدم: الوراثة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الوراثة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الوراثة في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الوراثة'\nprint(my_function())",
+          "expected_output": "Java - الوراثة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الوراثة؟",
+        "options": [
+          "تطبيق الوراثة في Java",
+          "تجاهل الوراثة في Java",
+          "إزالة الوراثة من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الوراثة هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الوراثة"
+        }
+      ]
+    },
+    {
+      "id": "java-56",
+      "title": "Java: الواجهات - الجزء 56",
+      "description": "تعلم الواجهات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الواجهات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الواجهات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الواجهات في Java\nprint('Hello from Java - الواجهات!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-56-1",
+          "title": "تمرين أساسي: الواجهات",
+          "description": "قم بتطبيق ما تعلمته عن الواجهات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الواجهات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الواجهات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الواجهات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-56-2",
+          "title": "تمرين متوسط: الواجهات",
+          "description": "حل التمرين الثاني حول الواجهات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الواجهات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الواجهات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الواجهات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-56-3",
+          "title": "تمرين متقدم: الواجهات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الواجهات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الواجهات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الواجهات'\nprint(my_function())",
+          "expected_output": "Java - الواجهات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الواجهات؟",
+        "options": [
+          "تطبيق الواجهات في Java",
+          "تجاهل الواجهات في Java",
+          "إزالة الواجهات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الواجهات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الواجهات"
+        }
+      ]
+    },
+    {
+      "id": "java-57",
+      "title": "Java: الاستثناءات - الجزء 57",
+      "description": "تعلم الاستثناءات في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الاستثناءات في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الاستثناءات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الاستثناءات في Java\nprint('Hello from Java - الاستثناءات!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-57-1",
+          "title": "تمرين أساسي: الاستثناءات",
+          "description": "قم بتطبيق ما تعلمته عن الاستثناءات في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الاستثناءات في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الاستثناءات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الاستثناءات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-57-2",
+          "title": "تمرين متوسط: الاستثناءات",
+          "description": "حل التمرين الثاني حول الاستثناءات في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الاستثناءات في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستثناءات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الاستثناءات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-57-3",
+          "title": "تمرين متقدم: الاستثناءات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الاستثناءات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الاستثناءات في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - الاستثناءات'\nprint(my_function())",
+          "expected_output": "Java - الاستثناءات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم الاستثناءات؟",
+        "options": [
+          "تطبيق الاستثناءات في Java",
+          "تجاهل الاستثناءات في Java",
+          "إزالة الاستثناءات من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الاستثناءات هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الاستثناءات"
+        }
+      ]
+    },
+    {
+      "id": "java-58",
+      "title": "Java: Collections - الجزء 58",
+      "description": "تعلم Collections في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Collections في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Collections. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Collections في Java\nprint('Hello from Java - Collections!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-58-1",
+          "title": "تمرين أساسي: Collections",
+          "description": "قم بتطبيق ما تعلمته عن Collections في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Collections في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Collections",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Collections",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-58-2",
+          "title": "تمرين متوسط: Collections",
+          "description": "حل التمرين الثاني حول Collections في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Collections في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Collections",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Collections",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-58-3",
+          "title": "تمرين متقدم: Collections",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Collections.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Collections في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - Collections'\nprint(my_function())",
+          "expected_output": "Java - Collections",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم Collections؟",
+        "options": [
+          "تطبيق Collections في Java",
+          "تجاهل Collections في Java",
+          "إزالة Collections من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Collections هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Collections"
+        }
+      ]
+    },
+    {
+      "id": "java-59",
+      "title": "Java: Streams - الجزء 59",
+      "description": "تعلم Streams في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Streams في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Streams. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Streams في Java\nprint('Hello from Java - Streams!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-59-1",
+          "title": "تمرين أساسي: Streams",
+          "description": "قم بتطبيق ما تعلمته عن Streams في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Streams في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Streams",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Streams",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-59-2",
+          "title": "تمرين متوسط: Streams",
+          "description": "حل التمرين الثاني حول Streams في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Streams في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Streams",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Streams",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-59-3",
+          "title": "تمرين متقدم: Streams",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Streams.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Streams في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - Streams'\nprint(my_function())",
+          "expected_output": "Java - Streams",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم Streams؟",
+        "options": [
+          "تطبيق Streams في Java",
+          "تجاهل Streams في Java",
+          "إزالة Streams من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Streams هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Streams"
+        }
+      ]
+    },
+    {
+      "id": "java-60",
+      "title": "Java: JDBC - الجزء 60",
+      "description": "تعلم JDBC في Java بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس JDBC في Java. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن JDBC. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ JDBC في Java\nprint('Hello from Java - JDBC!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-java-60-1",
+          "title": "تمرين أساسي: JDBC",
+          "description": "قم بتطبيق ما تعلمته عن JDBC في Java. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن JDBC في Java. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن JDBC",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن JDBC",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-java-60-2",
+          "title": "تمرين متوسط: JDBC",
+          "description": "حل التمرين الثاني حول JDBC في Java. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول JDBC في Java. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Java هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JDBC",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن JDBC",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-java-60-3",
+          "title": "تمرين متقدم: JDBC",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ JDBC.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم JDBC في Java.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Java - JDBC'\nprint(my_function())",
+          "expected_output": "Java - JDBC",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Java، أي من التالي يتعلق بمفهوم JDBC؟",
+        "options": [
+          "تطبيق JDBC في Java",
+          "تجاهل JDBC في Java",
+          "إزالة JDBC من Java",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم JDBC هو أحد المفاهيم الأساسية في Java وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن JDBC"
+        }
+      ]
+    }
+  ]
+}

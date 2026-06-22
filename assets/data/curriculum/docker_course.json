@@ -1,0 +1,4084 @@
+{
+  "lessons": [
+    {
+      "id": "docker-1",
+      "title": "Docker: الحاويات - الجزء 1",
+      "description": "تعلم الحاويات في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحاويات في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحاويات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحاويات في Docker\nprint('Hello from Docker - الحاويات!')",
+      "order_number": 1,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-1-1",
+          "title": "تمرين أساسي: الحاويات",
+          "description": "قم بتطبيق ما تعلمته عن الحاويات في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحاويات في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحاويات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحاويات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-1-2",
+          "title": "تمرين متوسط: الحاويات",
+          "description": "حل التمرين الثاني حول الحاويات في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحاويات في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحاويات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحاويات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-1-3",
+          "title": "تمرين متقدم: الحاويات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحاويات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحاويات في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الحاويات'\nprint(my_function())",
+          "expected_output": "Docker - الحاويات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الحاويات؟",
+        "options": [
+          "تطبيق الحاويات في Docker",
+          "تجاهل الحاويات في Docker",
+          "إزالة الحاويات من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحاويات هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحاويات"
+        }
+      ]
+    },
+    {
+      "id": "docker-2",
+      "title": "Docker: الصور - الجزء 2",
+      "description": "تعلم الصور في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الصور في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الصور. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الصور في Docker\nprint('Hello from Docker - الصور!')",
+      "order_number": 2,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-2-1",
+          "title": "تمرين أساسي: الصور",
+          "description": "قم بتطبيق ما تعلمته عن الصور في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الصور في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الصور",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الصور",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-2-2",
+          "title": "تمرين متوسط: الصور",
+          "description": "حل التمرين الثاني حول الصور في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الصور في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الصور",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الصور",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-2-3",
+          "title": "تمرين متقدم: الصور",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الصور.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الصور في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الصور'\nprint(my_function())",
+          "expected_output": "Docker - الصور",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الصور؟",
+        "options": [
+          "تطبيق الصور في Docker",
+          "تجاهل الصور في Docker",
+          "إزالة الصور من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الصور هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الصور"
+        }
+      ]
+    },
+    {
+      "id": "docker-3",
+      "title": "Docker: Dockerfile - الجزء 3",
+      "description": "تعلم Dockerfile في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Dockerfile في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Dockerfile. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Dockerfile في Docker\nprint('Hello from Docker - Dockerfile!')",
+      "order_number": 3,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-3-1",
+          "title": "تمرين أساسي: Dockerfile",
+          "description": "قم بتطبيق ما تعلمته عن Dockerfile في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Dockerfile في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Dockerfile",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Dockerfile",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-3-2",
+          "title": "تمرين متوسط: Dockerfile",
+          "description": "حل التمرين الثاني حول Dockerfile في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Dockerfile في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Dockerfile",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Dockerfile",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-3-3",
+          "title": "تمرين متقدم: Dockerfile",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Dockerfile.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Dockerfile في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - Dockerfile'\nprint(my_function())",
+          "expected_output": "Docker - Dockerfile",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم Dockerfile؟",
+        "options": [
+          "تطبيق Dockerfile في Docker",
+          "تجاهل Dockerfile في Docker",
+          "إزالة Dockerfile من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Dockerfile هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Dockerfile"
+        }
+      ]
+    },
+    {
+      "id": "docker-4",
+      "title": "Docker: الحجم - الجزء 4",
+      "description": "تعلم الحجم في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحجم في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحجم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحجم في Docker\nprint('Hello from Docker - الحجم!')",
+      "order_number": 4,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-4-1",
+          "title": "تمرين أساسي: الحجم",
+          "description": "قم بتطبيق ما تعلمته عن الحجم في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحجم في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحجم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحجم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-4-2",
+          "title": "تمرين متوسط: الحجم",
+          "description": "حل التمرين الثاني حول الحجم في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحجم في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحجم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحجم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-4-3",
+          "title": "تمرين متقدم: الحجم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحجم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحجم في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الحجم'\nprint(my_function())",
+          "expected_output": "Docker - الحجم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الحجم؟",
+        "options": [
+          "تطبيق الحجم في Docker",
+          "تجاهل الحجم في Docker",
+          "إزالة الحجم من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحجم هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحجم"
+        }
+      ]
+    },
+    {
+      "id": "docker-5",
+      "title": "Docker: الشبكات - الجزء 5",
+      "description": "تعلم الشبكات في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الشبكات في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الشبكات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الشبكات في Docker\nprint('Hello from Docker - الشبكات!')",
+      "order_number": 5,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-5-1",
+          "title": "تمرين أساسي: الشبكات",
+          "description": "قم بتطبيق ما تعلمته عن الشبكات في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الشبكات في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-5-2",
+          "title": "تمرين متوسط: الشبكات",
+          "description": "حل التمرين الثاني حول الشبكات في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الشبكات في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-5-3",
+          "title": "تمرين متقدم: الشبكات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الشبكات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الشبكات في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الشبكات'\nprint(my_function())",
+          "expected_output": "Docker - الشبكات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الشبكات؟",
+        "options": [
+          "تطبيق الشبكات في Docker",
+          "تجاهل الشبكات في Docker",
+          "إزالة الشبكات من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الشبكات هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الشبكات"
+        }
+      ]
+    },
+    {
+      "id": "docker-6",
+      "title": "Docker: التأليف - الجزء 6",
+      "description": "تعلم التأليف في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التأليف في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التأليف. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التأليف في Docker\nprint('Hello from Docker - التأليف!')",
+      "order_number": 6,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-6-1",
+          "title": "تمرين أساسي: التأليف",
+          "description": "قم بتطبيق ما تعلمته عن التأليف في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التأليف في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التأليف",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التأليف",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-6-2",
+          "title": "تمرين متوسط: التأليف",
+          "description": "حل التمرين الثاني حول التأليف في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التأليف في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التأليف",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التأليف",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-6-3",
+          "title": "تمرين متقدم: التأليف",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التأليف.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التأليف في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - التأليف'\nprint(my_function())",
+          "expected_output": "Docker - التأليف",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم التأليف؟",
+        "options": [
+          "تطبيق التأليف في Docker",
+          "تجاهل التأليف في Docker",
+          "إزالة التأليف من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التأليف هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التأليف"
+        }
+      ]
+    },
+    {
+      "id": "docker-7",
+      "title": "Docker: السجل - الجزء 7",
+      "description": "تعلم السجل في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس السجل في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن السجل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ السجل في Docker\nprint('Hello from Docker - السجل!')",
+      "order_number": 7,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-7-1",
+          "title": "تمرين أساسي: السجل",
+          "description": "قم بتطبيق ما تعلمته عن السجل في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن السجل في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن السجل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن السجل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-7-2",
+          "title": "تمرين متوسط: السجل",
+          "description": "حل التمرين الثاني حول السجل في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول السجل في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السجل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السجل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-7-3",
+          "title": "تمرين متقدم: السجل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ السجل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم السجل في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - السجل'\nprint(my_function())",
+          "expected_output": "Docker - السجل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم السجل؟",
+        "options": [
+          "تطبيق السجل في Docker",
+          "تجاهل السجل في Docker",
+          "إزالة السجل من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم السجل هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن السجل"
+        }
+      ]
+    },
+    {
+      "id": "docker-8",
+      "title": "Docker: Swarm - الجزء 8",
+      "description": "تعلم Swarm في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Swarm في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Swarm. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Swarm في Docker\nprint('Hello from Docker - Swarm!')",
+      "order_number": 8,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-8-1",
+          "title": "تمرين أساسي: Swarm",
+          "description": "قم بتطبيق ما تعلمته عن Swarm في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Swarm في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Swarm",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Swarm",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-8-2",
+          "title": "تمرين متوسط: Swarm",
+          "description": "حل التمرين الثاني حول Swarm في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Swarm في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Swarm",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Swarm",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-8-3",
+          "title": "تمرين متقدم: Swarm",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Swarm.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Swarm في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - Swarm'\nprint(my_function())",
+          "expected_output": "Docker - Swarm",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم Swarm؟",
+        "options": [
+          "تطبيق Swarm في Docker",
+          "تجاهل Swarm في Docker",
+          "إزالة Swarm من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Swarm هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Swarm"
+        }
+      ]
+    },
+    {
+      "id": "docker-9",
+      "title": "Docker: الأمان - الجزء 9",
+      "description": "تعلم الأمان في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في Docker\nprint('Hello from Docker - الأمان!')",
+      "order_number": 9,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-9-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-9-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-9-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الأمان'\nprint(my_function())",
+          "expected_output": "Docker - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في Docker",
+          "تجاهل الأمان في Docker",
+          "إزالة الأمان من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "docker-10",
+      "title": "Docker: المراقبة - الجزء 10",
+      "description": "تعلم المراقبة في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في Docker\nprint('Hello from Docker - المراقبة!')",
+      "order_number": 10,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-10-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-10-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-10-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - المراقبة'\nprint(my_function())",
+          "expected_output": "Docker - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في Docker",
+          "تجاهل المراقبة في Docker",
+          "إزالة المراقبة من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    },
+    {
+      "id": "docker-11",
+      "title": "Docker: الحاويات - الجزء 11",
+      "description": "تعلم الحاويات في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحاويات في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحاويات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحاويات في Docker\nprint('Hello from Docker - الحاويات!')",
+      "order_number": 11,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-11-1",
+          "title": "تمرين أساسي: الحاويات",
+          "description": "قم بتطبيق ما تعلمته عن الحاويات في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحاويات في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحاويات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحاويات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-11-2",
+          "title": "تمرين متوسط: الحاويات",
+          "description": "حل التمرين الثاني حول الحاويات في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحاويات في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحاويات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحاويات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-11-3",
+          "title": "تمرين متقدم: الحاويات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحاويات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحاويات في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الحاويات'\nprint(my_function())",
+          "expected_output": "Docker - الحاويات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الحاويات؟",
+        "options": [
+          "تطبيق الحاويات في Docker",
+          "تجاهل الحاويات في Docker",
+          "إزالة الحاويات من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحاويات هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحاويات"
+        }
+      ]
+    },
+    {
+      "id": "docker-12",
+      "title": "Docker: الصور - الجزء 12",
+      "description": "تعلم الصور في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الصور في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الصور. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الصور في Docker\nprint('Hello from Docker - الصور!')",
+      "order_number": 12,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-12-1",
+          "title": "تمرين أساسي: الصور",
+          "description": "قم بتطبيق ما تعلمته عن الصور في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الصور في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الصور",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الصور",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-12-2",
+          "title": "تمرين متوسط: الصور",
+          "description": "حل التمرين الثاني حول الصور في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الصور في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الصور",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الصور",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-12-3",
+          "title": "تمرين متقدم: الصور",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الصور.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الصور في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الصور'\nprint(my_function())",
+          "expected_output": "Docker - الصور",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الصور؟",
+        "options": [
+          "تطبيق الصور في Docker",
+          "تجاهل الصور في Docker",
+          "إزالة الصور من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الصور هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الصور"
+        }
+      ]
+    },
+    {
+      "id": "docker-13",
+      "title": "Docker: Dockerfile - الجزء 13",
+      "description": "تعلم Dockerfile في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Dockerfile في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Dockerfile. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Dockerfile في Docker\nprint('Hello from Docker - Dockerfile!')",
+      "order_number": 13,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-13-1",
+          "title": "تمرين أساسي: Dockerfile",
+          "description": "قم بتطبيق ما تعلمته عن Dockerfile في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Dockerfile في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Dockerfile",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Dockerfile",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-13-2",
+          "title": "تمرين متوسط: Dockerfile",
+          "description": "حل التمرين الثاني حول Dockerfile في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Dockerfile في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Dockerfile",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Dockerfile",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-13-3",
+          "title": "تمرين متقدم: Dockerfile",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Dockerfile.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Dockerfile في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - Dockerfile'\nprint(my_function())",
+          "expected_output": "Docker - Dockerfile",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم Dockerfile؟",
+        "options": [
+          "تطبيق Dockerfile في Docker",
+          "تجاهل Dockerfile في Docker",
+          "إزالة Dockerfile من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Dockerfile هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Dockerfile"
+        }
+      ]
+    },
+    {
+      "id": "docker-14",
+      "title": "Docker: الحجم - الجزء 14",
+      "description": "تعلم الحجم في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحجم في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحجم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحجم في Docker\nprint('Hello from Docker - الحجم!')",
+      "order_number": 14,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-14-1",
+          "title": "تمرين أساسي: الحجم",
+          "description": "قم بتطبيق ما تعلمته عن الحجم في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحجم في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحجم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحجم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-14-2",
+          "title": "تمرين متوسط: الحجم",
+          "description": "حل التمرين الثاني حول الحجم في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحجم في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحجم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحجم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-14-3",
+          "title": "تمرين متقدم: الحجم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحجم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحجم في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الحجم'\nprint(my_function())",
+          "expected_output": "Docker - الحجم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الحجم؟",
+        "options": [
+          "تطبيق الحجم في Docker",
+          "تجاهل الحجم في Docker",
+          "إزالة الحجم من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحجم هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحجم"
+        }
+      ]
+    },
+    {
+      "id": "docker-15",
+      "title": "Docker: الشبكات - الجزء 15",
+      "description": "تعلم الشبكات في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الشبكات في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الشبكات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الشبكات في Docker\nprint('Hello from Docker - الشبكات!')",
+      "order_number": 15,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-15-1",
+          "title": "تمرين أساسي: الشبكات",
+          "description": "قم بتطبيق ما تعلمته عن الشبكات في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الشبكات في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-15-2",
+          "title": "تمرين متوسط: الشبكات",
+          "description": "حل التمرين الثاني حول الشبكات في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الشبكات في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-15-3",
+          "title": "تمرين متقدم: الشبكات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الشبكات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الشبكات في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الشبكات'\nprint(my_function())",
+          "expected_output": "Docker - الشبكات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الشبكات؟",
+        "options": [
+          "تطبيق الشبكات في Docker",
+          "تجاهل الشبكات في Docker",
+          "إزالة الشبكات من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الشبكات هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الشبكات"
+        }
+      ]
+    },
+    {
+      "id": "docker-16",
+      "title": "Docker: التأليف - الجزء 16",
+      "description": "تعلم التأليف في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التأليف في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التأليف. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التأليف في Docker\nprint('Hello from Docker - التأليف!')",
+      "order_number": 16,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-16-1",
+          "title": "تمرين أساسي: التأليف",
+          "description": "قم بتطبيق ما تعلمته عن التأليف في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التأليف في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التأليف",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التأليف",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-16-2",
+          "title": "تمرين متوسط: التأليف",
+          "description": "حل التمرين الثاني حول التأليف في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التأليف في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التأليف",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التأليف",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-16-3",
+          "title": "تمرين متقدم: التأليف",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التأليف.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التأليف في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - التأليف'\nprint(my_function())",
+          "expected_output": "Docker - التأليف",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم التأليف؟",
+        "options": [
+          "تطبيق التأليف في Docker",
+          "تجاهل التأليف في Docker",
+          "إزالة التأليف من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التأليف هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التأليف"
+        }
+      ]
+    },
+    {
+      "id": "docker-17",
+      "title": "Docker: السجل - الجزء 17",
+      "description": "تعلم السجل في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس السجل في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن السجل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ السجل في Docker\nprint('Hello from Docker - السجل!')",
+      "order_number": 17,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-17-1",
+          "title": "تمرين أساسي: السجل",
+          "description": "قم بتطبيق ما تعلمته عن السجل في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن السجل في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن السجل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن السجل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-17-2",
+          "title": "تمرين متوسط: السجل",
+          "description": "حل التمرين الثاني حول السجل في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول السجل في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السجل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السجل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-17-3",
+          "title": "تمرين متقدم: السجل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ السجل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم السجل في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - السجل'\nprint(my_function())",
+          "expected_output": "Docker - السجل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم السجل؟",
+        "options": [
+          "تطبيق السجل في Docker",
+          "تجاهل السجل في Docker",
+          "إزالة السجل من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم السجل هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن السجل"
+        }
+      ]
+    },
+    {
+      "id": "docker-18",
+      "title": "Docker: Swarm - الجزء 18",
+      "description": "تعلم Swarm في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Swarm في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Swarm. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Swarm في Docker\nprint('Hello from Docker - Swarm!')",
+      "order_number": 18,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-18-1",
+          "title": "تمرين أساسي: Swarm",
+          "description": "قم بتطبيق ما تعلمته عن Swarm في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Swarm في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Swarm",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Swarm",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-18-2",
+          "title": "تمرين متوسط: Swarm",
+          "description": "حل التمرين الثاني حول Swarm في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Swarm في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Swarm",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Swarm",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-18-3",
+          "title": "تمرين متقدم: Swarm",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Swarm.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Swarm في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - Swarm'\nprint(my_function())",
+          "expected_output": "Docker - Swarm",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم Swarm؟",
+        "options": [
+          "تطبيق Swarm في Docker",
+          "تجاهل Swarm في Docker",
+          "إزالة Swarm من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Swarm هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Swarm"
+        }
+      ]
+    },
+    {
+      "id": "docker-19",
+      "title": "Docker: الأمان - الجزء 19",
+      "description": "تعلم الأمان في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في Docker\nprint('Hello from Docker - الأمان!')",
+      "order_number": 19,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-19-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-19-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-19-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الأمان'\nprint(my_function())",
+          "expected_output": "Docker - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في Docker",
+          "تجاهل الأمان في Docker",
+          "إزالة الأمان من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "docker-20",
+      "title": "Docker: المراقبة - الجزء 20",
+      "description": "تعلم المراقبة في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في Docker\nprint('Hello from Docker - المراقبة!')",
+      "order_number": 20,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-20-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-20-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-20-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - المراقبة'\nprint(my_function())",
+          "expected_output": "Docker - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في Docker",
+          "تجاهل المراقبة في Docker",
+          "إزالة المراقبة من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    },
+    {
+      "id": "docker-21",
+      "title": "Docker: الحاويات - الجزء 21",
+      "description": "تعلم الحاويات في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحاويات في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحاويات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحاويات في Docker\nprint('Hello from Docker - الحاويات!')",
+      "order_number": 21,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-21-1",
+          "title": "تمرين أساسي: الحاويات",
+          "description": "قم بتطبيق ما تعلمته عن الحاويات في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحاويات في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحاويات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحاويات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-21-2",
+          "title": "تمرين متوسط: الحاويات",
+          "description": "حل التمرين الثاني حول الحاويات في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحاويات في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحاويات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحاويات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-21-3",
+          "title": "تمرين متقدم: الحاويات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحاويات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحاويات في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الحاويات'\nprint(my_function())",
+          "expected_output": "Docker - الحاويات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الحاويات؟",
+        "options": [
+          "تطبيق الحاويات في Docker",
+          "تجاهل الحاويات في Docker",
+          "إزالة الحاويات من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحاويات هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحاويات"
+        }
+      ]
+    },
+    {
+      "id": "docker-22",
+      "title": "Docker: الصور - الجزء 22",
+      "description": "تعلم الصور في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الصور في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الصور. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الصور في Docker\nprint('Hello from Docker - الصور!')",
+      "order_number": 22,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-22-1",
+          "title": "تمرين أساسي: الصور",
+          "description": "قم بتطبيق ما تعلمته عن الصور في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الصور في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الصور",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الصور",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-22-2",
+          "title": "تمرين متوسط: الصور",
+          "description": "حل التمرين الثاني حول الصور في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الصور في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الصور",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الصور",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-22-3",
+          "title": "تمرين متقدم: الصور",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الصور.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الصور في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الصور'\nprint(my_function())",
+          "expected_output": "Docker - الصور",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الصور؟",
+        "options": [
+          "تطبيق الصور في Docker",
+          "تجاهل الصور في Docker",
+          "إزالة الصور من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الصور هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الصور"
+        }
+      ]
+    },
+    {
+      "id": "docker-23",
+      "title": "Docker: Dockerfile - الجزء 23",
+      "description": "تعلم Dockerfile في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Dockerfile في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Dockerfile. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Dockerfile في Docker\nprint('Hello from Docker - Dockerfile!')",
+      "order_number": 23,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-23-1",
+          "title": "تمرين أساسي: Dockerfile",
+          "description": "قم بتطبيق ما تعلمته عن Dockerfile في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Dockerfile في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Dockerfile",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Dockerfile",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-23-2",
+          "title": "تمرين متوسط: Dockerfile",
+          "description": "حل التمرين الثاني حول Dockerfile في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Dockerfile في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Dockerfile",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Dockerfile",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-23-3",
+          "title": "تمرين متقدم: Dockerfile",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Dockerfile.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Dockerfile في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - Dockerfile'\nprint(my_function())",
+          "expected_output": "Docker - Dockerfile",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم Dockerfile؟",
+        "options": [
+          "تطبيق Dockerfile في Docker",
+          "تجاهل Dockerfile في Docker",
+          "إزالة Dockerfile من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Dockerfile هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Dockerfile"
+        }
+      ]
+    },
+    {
+      "id": "docker-24",
+      "title": "Docker: الحجم - الجزء 24",
+      "description": "تعلم الحجم في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحجم في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحجم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحجم في Docker\nprint('Hello from Docker - الحجم!')",
+      "order_number": 24,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-24-1",
+          "title": "تمرين أساسي: الحجم",
+          "description": "قم بتطبيق ما تعلمته عن الحجم في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحجم في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحجم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحجم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-24-2",
+          "title": "تمرين متوسط: الحجم",
+          "description": "حل التمرين الثاني حول الحجم في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحجم في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحجم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحجم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-24-3",
+          "title": "تمرين متقدم: الحجم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحجم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحجم في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الحجم'\nprint(my_function())",
+          "expected_output": "Docker - الحجم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الحجم؟",
+        "options": [
+          "تطبيق الحجم في Docker",
+          "تجاهل الحجم في Docker",
+          "إزالة الحجم من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحجم هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحجم"
+        }
+      ]
+    },
+    {
+      "id": "docker-25",
+      "title": "Docker: الشبكات - الجزء 25",
+      "description": "تعلم الشبكات في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الشبكات في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الشبكات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الشبكات في Docker\nprint('Hello from Docker - الشبكات!')",
+      "order_number": 25,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-25-1",
+          "title": "تمرين أساسي: الشبكات",
+          "description": "قم بتطبيق ما تعلمته عن الشبكات في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الشبكات في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-25-2",
+          "title": "تمرين متوسط: الشبكات",
+          "description": "حل التمرين الثاني حول الشبكات في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الشبكات في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-25-3",
+          "title": "تمرين متقدم: الشبكات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الشبكات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الشبكات في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الشبكات'\nprint(my_function())",
+          "expected_output": "Docker - الشبكات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الشبكات؟",
+        "options": [
+          "تطبيق الشبكات في Docker",
+          "تجاهل الشبكات في Docker",
+          "إزالة الشبكات من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الشبكات هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الشبكات"
+        }
+      ]
+    },
+    {
+      "id": "docker-26",
+      "title": "Docker: التأليف - الجزء 26",
+      "description": "تعلم التأليف في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التأليف في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التأليف. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التأليف في Docker\nprint('Hello from Docker - التأليف!')",
+      "order_number": 26,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-26-1",
+          "title": "تمرين أساسي: التأليف",
+          "description": "قم بتطبيق ما تعلمته عن التأليف في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التأليف في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التأليف",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التأليف",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-26-2",
+          "title": "تمرين متوسط: التأليف",
+          "description": "حل التمرين الثاني حول التأليف في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التأليف في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التأليف",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التأليف",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-26-3",
+          "title": "تمرين متقدم: التأليف",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التأليف.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التأليف في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - التأليف'\nprint(my_function())",
+          "expected_output": "Docker - التأليف",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم التأليف؟",
+        "options": [
+          "تطبيق التأليف في Docker",
+          "تجاهل التأليف في Docker",
+          "إزالة التأليف من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التأليف هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التأليف"
+        }
+      ]
+    },
+    {
+      "id": "docker-27",
+      "title": "Docker: السجل - الجزء 27",
+      "description": "تعلم السجل في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس السجل في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن السجل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ السجل في Docker\nprint('Hello from Docker - السجل!')",
+      "order_number": 27,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-27-1",
+          "title": "تمرين أساسي: السجل",
+          "description": "قم بتطبيق ما تعلمته عن السجل في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن السجل في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن السجل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن السجل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-27-2",
+          "title": "تمرين متوسط: السجل",
+          "description": "حل التمرين الثاني حول السجل في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول السجل في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السجل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السجل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-27-3",
+          "title": "تمرين متقدم: السجل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ السجل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم السجل في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - السجل'\nprint(my_function())",
+          "expected_output": "Docker - السجل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم السجل؟",
+        "options": [
+          "تطبيق السجل في Docker",
+          "تجاهل السجل في Docker",
+          "إزالة السجل من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم السجل هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن السجل"
+        }
+      ]
+    },
+    {
+      "id": "docker-28",
+      "title": "Docker: Swarm - الجزء 28",
+      "description": "تعلم Swarm في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Swarm في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Swarm. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Swarm في Docker\nprint('Hello from Docker - Swarm!')",
+      "order_number": 28,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-28-1",
+          "title": "تمرين أساسي: Swarm",
+          "description": "قم بتطبيق ما تعلمته عن Swarm في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Swarm في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Swarm",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Swarm",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-28-2",
+          "title": "تمرين متوسط: Swarm",
+          "description": "حل التمرين الثاني حول Swarm في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Swarm في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Swarm",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Swarm",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-28-3",
+          "title": "تمرين متقدم: Swarm",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Swarm.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Swarm في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - Swarm'\nprint(my_function())",
+          "expected_output": "Docker - Swarm",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم Swarm؟",
+        "options": [
+          "تطبيق Swarm في Docker",
+          "تجاهل Swarm في Docker",
+          "إزالة Swarm من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Swarm هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Swarm"
+        }
+      ]
+    },
+    {
+      "id": "docker-29",
+      "title": "Docker: الأمان - الجزء 29",
+      "description": "تعلم الأمان في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في Docker\nprint('Hello from Docker - الأمان!')",
+      "order_number": 29,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-29-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-29-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-29-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الأمان'\nprint(my_function())",
+          "expected_output": "Docker - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في Docker",
+          "تجاهل الأمان في Docker",
+          "إزالة الأمان من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "docker-30",
+      "title": "Docker: المراقبة - الجزء 30",
+      "description": "تعلم المراقبة في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في Docker\nprint('Hello from Docker - المراقبة!')",
+      "order_number": 30,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-30-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-30-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-30-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - المراقبة'\nprint(my_function())",
+          "expected_output": "Docker - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في Docker",
+          "تجاهل المراقبة في Docker",
+          "إزالة المراقبة من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    },
+    {
+      "id": "docker-31",
+      "title": "Docker: الحاويات - الجزء 31",
+      "description": "تعلم الحاويات في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحاويات في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحاويات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحاويات في Docker\nprint('Hello from Docker - الحاويات!')",
+      "order_number": 31,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-31-1",
+          "title": "تمرين أساسي: الحاويات",
+          "description": "قم بتطبيق ما تعلمته عن الحاويات في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحاويات في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحاويات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحاويات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-31-2",
+          "title": "تمرين متوسط: الحاويات",
+          "description": "حل التمرين الثاني حول الحاويات في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحاويات في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحاويات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحاويات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-31-3",
+          "title": "تمرين متقدم: الحاويات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحاويات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحاويات في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الحاويات'\nprint(my_function())",
+          "expected_output": "Docker - الحاويات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الحاويات؟",
+        "options": [
+          "تطبيق الحاويات في Docker",
+          "تجاهل الحاويات في Docker",
+          "إزالة الحاويات من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحاويات هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحاويات"
+        }
+      ]
+    },
+    {
+      "id": "docker-32",
+      "title": "Docker: الصور - الجزء 32",
+      "description": "تعلم الصور في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الصور في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الصور. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الصور في Docker\nprint('Hello from Docker - الصور!')",
+      "order_number": 32,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-32-1",
+          "title": "تمرين أساسي: الصور",
+          "description": "قم بتطبيق ما تعلمته عن الصور في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الصور في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الصور",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الصور",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-32-2",
+          "title": "تمرين متوسط: الصور",
+          "description": "حل التمرين الثاني حول الصور في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الصور في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الصور",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الصور",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-32-3",
+          "title": "تمرين متقدم: الصور",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الصور.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الصور في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الصور'\nprint(my_function())",
+          "expected_output": "Docker - الصور",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الصور؟",
+        "options": [
+          "تطبيق الصور في Docker",
+          "تجاهل الصور في Docker",
+          "إزالة الصور من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الصور هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الصور"
+        }
+      ]
+    },
+    {
+      "id": "docker-33",
+      "title": "Docker: Dockerfile - الجزء 33",
+      "description": "تعلم Dockerfile في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Dockerfile في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Dockerfile. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Dockerfile في Docker\nprint('Hello from Docker - Dockerfile!')",
+      "order_number": 33,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-33-1",
+          "title": "تمرين أساسي: Dockerfile",
+          "description": "قم بتطبيق ما تعلمته عن Dockerfile في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Dockerfile في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Dockerfile",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Dockerfile",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-33-2",
+          "title": "تمرين متوسط: Dockerfile",
+          "description": "حل التمرين الثاني حول Dockerfile في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Dockerfile في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Dockerfile",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Dockerfile",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-33-3",
+          "title": "تمرين متقدم: Dockerfile",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Dockerfile.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Dockerfile في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - Dockerfile'\nprint(my_function())",
+          "expected_output": "Docker - Dockerfile",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم Dockerfile؟",
+        "options": [
+          "تطبيق Dockerfile في Docker",
+          "تجاهل Dockerfile في Docker",
+          "إزالة Dockerfile من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Dockerfile هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Dockerfile"
+        }
+      ]
+    },
+    {
+      "id": "docker-34",
+      "title": "Docker: الحجم - الجزء 34",
+      "description": "تعلم الحجم في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحجم في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحجم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحجم في Docker\nprint('Hello from Docker - الحجم!')",
+      "order_number": 34,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-34-1",
+          "title": "تمرين أساسي: الحجم",
+          "description": "قم بتطبيق ما تعلمته عن الحجم في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحجم في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحجم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحجم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-34-2",
+          "title": "تمرين متوسط: الحجم",
+          "description": "حل التمرين الثاني حول الحجم في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحجم في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحجم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحجم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-34-3",
+          "title": "تمرين متقدم: الحجم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحجم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحجم في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الحجم'\nprint(my_function())",
+          "expected_output": "Docker - الحجم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الحجم؟",
+        "options": [
+          "تطبيق الحجم في Docker",
+          "تجاهل الحجم في Docker",
+          "إزالة الحجم من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحجم هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحجم"
+        }
+      ]
+    },
+    {
+      "id": "docker-35",
+      "title": "Docker: الشبكات - الجزء 35",
+      "description": "تعلم الشبكات في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الشبكات في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الشبكات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الشبكات في Docker\nprint('Hello from Docker - الشبكات!')",
+      "order_number": 35,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-35-1",
+          "title": "تمرين أساسي: الشبكات",
+          "description": "قم بتطبيق ما تعلمته عن الشبكات في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الشبكات في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-35-2",
+          "title": "تمرين متوسط: الشبكات",
+          "description": "حل التمرين الثاني حول الشبكات في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الشبكات في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-35-3",
+          "title": "تمرين متقدم: الشبكات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الشبكات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الشبكات في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الشبكات'\nprint(my_function())",
+          "expected_output": "Docker - الشبكات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الشبكات؟",
+        "options": [
+          "تطبيق الشبكات في Docker",
+          "تجاهل الشبكات في Docker",
+          "إزالة الشبكات من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الشبكات هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الشبكات"
+        }
+      ]
+    },
+    {
+      "id": "docker-36",
+      "title": "Docker: التأليف - الجزء 36",
+      "description": "تعلم التأليف في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التأليف في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التأليف. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التأليف في Docker\nprint('Hello from Docker - التأليف!')",
+      "order_number": 36,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-36-1",
+          "title": "تمرين أساسي: التأليف",
+          "description": "قم بتطبيق ما تعلمته عن التأليف في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التأليف في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التأليف",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التأليف",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-36-2",
+          "title": "تمرين متوسط: التأليف",
+          "description": "حل التمرين الثاني حول التأليف في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التأليف في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التأليف",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التأليف",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-36-3",
+          "title": "تمرين متقدم: التأليف",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التأليف.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التأليف في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - التأليف'\nprint(my_function())",
+          "expected_output": "Docker - التأليف",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم التأليف؟",
+        "options": [
+          "تطبيق التأليف في Docker",
+          "تجاهل التأليف في Docker",
+          "إزالة التأليف من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التأليف هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التأليف"
+        }
+      ]
+    },
+    {
+      "id": "docker-37",
+      "title": "Docker: السجل - الجزء 37",
+      "description": "تعلم السجل في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس السجل في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن السجل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ السجل في Docker\nprint('Hello from Docker - السجل!')",
+      "order_number": 37,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-37-1",
+          "title": "تمرين أساسي: السجل",
+          "description": "قم بتطبيق ما تعلمته عن السجل في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن السجل في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن السجل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن السجل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-37-2",
+          "title": "تمرين متوسط: السجل",
+          "description": "حل التمرين الثاني حول السجل في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول السجل في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السجل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السجل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-37-3",
+          "title": "تمرين متقدم: السجل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ السجل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم السجل في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - السجل'\nprint(my_function())",
+          "expected_output": "Docker - السجل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم السجل؟",
+        "options": [
+          "تطبيق السجل في Docker",
+          "تجاهل السجل في Docker",
+          "إزالة السجل من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم السجل هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن السجل"
+        }
+      ]
+    },
+    {
+      "id": "docker-38",
+      "title": "Docker: Swarm - الجزء 38",
+      "description": "تعلم Swarm في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Swarm في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Swarm. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Swarm في Docker\nprint('Hello from Docker - Swarm!')",
+      "order_number": 38,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-38-1",
+          "title": "تمرين أساسي: Swarm",
+          "description": "قم بتطبيق ما تعلمته عن Swarm في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Swarm في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Swarm",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Swarm",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-38-2",
+          "title": "تمرين متوسط: Swarm",
+          "description": "حل التمرين الثاني حول Swarm في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Swarm في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Swarm",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Swarm",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-38-3",
+          "title": "تمرين متقدم: Swarm",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Swarm.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Swarm في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - Swarm'\nprint(my_function())",
+          "expected_output": "Docker - Swarm",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم Swarm؟",
+        "options": [
+          "تطبيق Swarm في Docker",
+          "تجاهل Swarm في Docker",
+          "إزالة Swarm من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Swarm هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Swarm"
+        }
+      ]
+    },
+    {
+      "id": "docker-39",
+      "title": "Docker: الأمان - الجزء 39",
+      "description": "تعلم الأمان في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في Docker\nprint('Hello from Docker - الأمان!')",
+      "order_number": 39,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-39-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-39-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-39-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الأمان'\nprint(my_function())",
+          "expected_output": "Docker - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في Docker",
+          "تجاهل الأمان في Docker",
+          "إزالة الأمان من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "docker-40",
+      "title": "Docker: المراقبة - الجزء 40",
+      "description": "تعلم المراقبة في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في Docker\nprint('Hello from Docker - المراقبة!')",
+      "order_number": 40,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-40-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-40-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-40-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - المراقبة'\nprint(my_function())",
+          "expected_output": "Docker - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في Docker",
+          "تجاهل المراقبة في Docker",
+          "إزالة المراقبة من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    },
+    {
+      "id": "docker-41",
+      "title": "Docker: الحاويات - الجزء 41",
+      "description": "تعلم الحاويات في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحاويات في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحاويات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحاويات في Docker\nprint('Hello from Docker - الحاويات!')",
+      "order_number": 41,
+      "duration_minutes": 16,
+      "xp_reward": 21,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-41-1",
+          "title": "تمرين أساسي: الحاويات",
+          "description": "قم بتطبيق ما تعلمته عن الحاويات في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحاويات في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحاويات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحاويات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-41-2",
+          "title": "تمرين متوسط: الحاويات",
+          "description": "حل التمرين الثاني حول الحاويات في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحاويات في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحاويات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحاويات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-41-3",
+          "title": "تمرين متقدم: الحاويات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحاويات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحاويات في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الحاويات'\nprint(my_function())",
+          "expected_output": "Docker - الحاويات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الحاويات؟",
+        "options": [
+          "تطبيق الحاويات في Docker",
+          "تجاهل الحاويات في Docker",
+          "إزالة الحاويات من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحاويات هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحاويات"
+        }
+      ]
+    },
+    {
+      "id": "docker-42",
+      "title": "Docker: الصور - الجزء 42",
+      "description": "تعلم الصور في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الصور في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الصور. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الصور في Docker\nprint('Hello from Docker - الصور!')",
+      "order_number": 42,
+      "duration_minutes": 17,
+      "xp_reward": 22,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-42-1",
+          "title": "تمرين أساسي: الصور",
+          "description": "قم بتطبيق ما تعلمته عن الصور في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الصور في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الصور",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الصور",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-42-2",
+          "title": "تمرين متوسط: الصور",
+          "description": "حل التمرين الثاني حول الصور في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الصور في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الصور",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الصور",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-42-3",
+          "title": "تمرين متقدم: الصور",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الصور.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الصور في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الصور'\nprint(my_function())",
+          "expected_output": "Docker - الصور",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الصور؟",
+        "options": [
+          "تطبيق الصور في Docker",
+          "تجاهل الصور في Docker",
+          "إزالة الصور من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الصور هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الصور"
+        }
+      ]
+    },
+    {
+      "id": "docker-43",
+      "title": "Docker: Dockerfile - الجزء 43",
+      "description": "تعلم Dockerfile في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Dockerfile في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Dockerfile. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Dockerfile في Docker\nprint('Hello from Docker - Dockerfile!')",
+      "order_number": 43,
+      "duration_minutes": 18,
+      "xp_reward": 23,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-43-1",
+          "title": "تمرين أساسي: Dockerfile",
+          "description": "قم بتطبيق ما تعلمته عن Dockerfile في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Dockerfile في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Dockerfile",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Dockerfile",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-43-2",
+          "title": "تمرين متوسط: Dockerfile",
+          "description": "حل التمرين الثاني حول Dockerfile في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Dockerfile في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Dockerfile",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Dockerfile",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-43-3",
+          "title": "تمرين متقدم: Dockerfile",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Dockerfile.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Dockerfile في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - Dockerfile'\nprint(my_function())",
+          "expected_output": "Docker - Dockerfile",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم Dockerfile؟",
+        "options": [
+          "تطبيق Dockerfile في Docker",
+          "تجاهل Dockerfile في Docker",
+          "إزالة Dockerfile من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Dockerfile هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Dockerfile"
+        }
+      ]
+    },
+    {
+      "id": "docker-44",
+      "title": "Docker: الحجم - الجزء 44",
+      "description": "تعلم الحجم في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحجم في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحجم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحجم في Docker\nprint('Hello from Docker - الحجم!')",
+      "order_number": 44,
+      "duration_minutes": 19,
+      "xp_reward": 24,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-44-1",
+          "title": "تمرين أساسي: الحجم",
+          "description": "قم بتطبيق ما تعلمته عن الحجم في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحجم في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحجم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحجم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-44-2",
+          "title": "تمرين متوسط: الحجم",
+          "description": "حل التمرين الثاني حول الحجم في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحجم في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحجم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحجم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-44-3",
+          "title": "تمرين متقدم: الحجم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحجم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحجم في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الحجم'\nprint(my_function())",
+          "expected_output": "Docker - الحجم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الحجم؟",
+        "options": [
+          "تطبيق الحجم في Docker",
+          "تجاهل الحجم في Docker",
+          "إزالة الحجم من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحجم هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحجم"
+        }
+      ]
+    },
+    {
+      "id": "docker-45",
+      "title": "Docker: الشبكات - الجزء 45",
+      "description": "تعلم الشبكات في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الشبكات في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الشبكات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الشبكات في Docker\nprint('Hello from Docker - الشبكات!')",
+      "order_number": 45,
+      "duration_minutes": 20,
+      "xp_reward": 25,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-45-1",
+          "title": "تمرين أساسي: الشبكات",
+          "description": "قم بتطبيق ما تعلمته عن الشبكات في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الشبكات في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-45-2",
+          "title": "تمرين متوسط: الشبكات",
+          "description": "حل التمرين الثاني حول الشبكات في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الشبكات في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-45-3",
+          "title": "تمرين متقدم: الشبكات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الشبكات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الشبكات في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الشبكات'\nprint(my_function())",
+          "expected_output": "Docker - الشبكات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الشبكات؟",
+        "options": [
+          "تطبيق الشبكات في Docker",
+          "تجاهل الشبكات في Docker",
+          "إزالة الشبكات من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الشبكات هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الشبكات"
+        }
+      ]
+    },
+    {
+      "id": "docker-46",
+      "title": "Docker: التأليف - الجزء 46",
+      "description": "تعلم التأليف في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التأليف في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التأليف. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التأليف في Docker\nprint('Hello from Docker - التأليف!')",
+      "order_number": 46,
+      "duration_minutes": 21,
+      "xp_reward": 26,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-46-1",
+          "title": "تمرين أساسي: التأليف",
+          "description": "قم بتطبيق ما تعلمته عن التأليف في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التأليف في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التأليف",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التأليف",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-46-2",
+          "title": "تمرين متوسط: التأليف",
+          "description": "حل التمرين الثاني حول التأليف في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التأليف في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التأليف",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التأليف",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-46-3",
+          "title": "تمرين متقدم: التأليف",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التأليف.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التأليف في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - التأليف'\nprint(my_function())",
+          "expected_output": "Docker - التأليف",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم التأليف؟",
+        "options": [
+          "تطبيق التأليف في Docker",
+          "تجاهل التأليف في Docker",
+          "إزالة التأليف من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التأليف هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التأليف"
+        }
+      ]
+    },
+    {
+      "id": "docker-47",
+      "title": "Docker: السجل - الجزء 47",
+      "description": "تعلم السجل في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس السجل في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن السجل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ السجل في Docker\nprint('Hello from Docker - السجل!')",
+      "order_number": 47,
+      "duration_minutes": 22,
+      "xp_reward": 27,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-47-1",
+          "title": "تمرين أساسي: السجل",
+          "description": "قم بتطبيق ما تعلمته عن السجل في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن السجل في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن السجل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن السجل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-47-2",
+          "title": "تمرين متوسط: السجل",
+          "description": "حل التمرين الثاني حول السجل في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول السجل في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السجل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السجل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-47-3",
+          "title": "تمرين متقدم: السجل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ السجل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم السجل في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - السجل'\nprint(my_function())",
+          "expected_output": "Docker - السجل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم السجل؟",
+        "options": [
+          "تطبيق السجل في Docker",
+          "تجاهل السجل في Docker",
+          "إزالة السجل من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم السجل هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن السجل"
+        }
+      ]
+    },
+    {
+      "id": "docker-48",
+      "title": "Docker: Swarm - الجزء 48",
+      "description": "تعلم Swarm في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Swarm في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Swarm. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Swarm في Docker\nprint('Hello from Docker - Swarm!')",
+      "order_number": 48,
+      "duration_minutes": 23,
+      "xp_reward": 28,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-48-1",
+          "title": "تمرين أساسي: Swarm",
+          "description": "قم بتطبيق ما تعلمته عن Swarm في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Swarm في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Swarm",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Swarm",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-48-2",
+          "title": "تمرين متوسط: Swarm",
+          "description": "حل التمرين الثاني حول Swarm في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Swarm في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Swarm",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Swarm",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-48-3",
+          "title": "تمرين متقدم: Swarm",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Swarm.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Swarm في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - Swarm'\nprint(my_function())",
+          "expected_output": "Docker - Swarm",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم Swarm؟",
+        "options": [
+          "تطبيق Swarm في Docker",
+          "تجاهل Swarm في Docker",
+          "إزالة Swarm من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Swarm هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Swarm"
+        }
+      ]
+    },
+    {
+      "id": "docker-49",
+      "title": "Docker: الأمان - الجزء 49",
+      "description": "تعلم الأمان في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في Docker\nprint('Hello from Docker - الأمان!')",
+      "order_number": 49,
+      "duration_minutes": 24,
+      "xp_reward": 29,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-49-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-49-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-49-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الأمان'\nprint(my_function())",
+          "expected_output": "Docker - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في Docker",
+          "تجاهل الأمان في Docker",
+          "إزالة الأمان من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "docker-50",
+      "title": "Docker: المراقبة - الجزء 50",
+      "description": "تعلم المراقبة في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في Docker\nprint('Hello from Docker - المراقبة!')",
+      "order_number": 50,
+      "duration_minutes": 15,
+      "xp_reward": 30,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-50-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-50-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-50-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - المراقبة'\nprint(my_function())",
+          "expected_output": "Docker - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في Docker",
+          "تجاهل المراقبة في Docker",
+          "إزالة المراقبة من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    },
+    {
+      "id": "docker-51",
+      "title": "Docker: الحاويات - الجزء 51",
+      "description": "تعلم الحاويات في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحاويات في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحاويات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحاويات في Docker\nprint('Hello from Docker - الحاويات!')",
+      "order_number": 51,
+      "duration_minutes": 16,
+      "xp_reward": 31,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-51-1",
+          "title": "تمرين أساسي: الحاويات",
+          "description": "قم بتطبيق ما تعلمته عن الحاويات في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحاويات في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحاويات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحاويات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-51-2",
+          "title": "تمرين متوسط: الحاويات",
+          "description": "حل التمرين الثاني حول الحاويات في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحاويات في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحاويات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحاويات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-51-3",
+          "title": "تمرين متقدم: الحاويات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحاويات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحاويات في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الحاويات'\nprint(my_function())",
+          "expected_output": "Docker - الحاويات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الحاويات؟",
+        "options": [
+          "تطبيق الحاويات في Docker",
+          "تجاهل الحاويات في Docker",
+          "إزالة الحاويات من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحاويات هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحاويات"
+        }
+      ]
+    },
+    {
+      "id": "docker-52",
+      "title": "Docker: الصور - الجزء 52",
+      "description": "تعلم الصور في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الصور في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الصور. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الصور في Docker\nprint('Hello from Docker - الصور!')",
+      "order_number": 52,
+      "duration_minutes": 17,
+      "xp_reward": 32,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-52-1",
+          "title": "تمرين أساسي: الصور",
+          "description": "قم بتطبيق ما تعلمته عن الصور في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الصور في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الصور",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الصور",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-52-2",
+          "title": "تمرين متوسط: الصور",
+          "description": "حل التمرين الثاني حول الصور في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الصور في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الصور",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الصور",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-52-3",
+          "title": "تمرين متقدم: الصور",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الصور.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الصور في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الصور'\nprint(my_function())",
+          "expected_output": "Docker - الصور",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الصور؟",
+        "options": [
+          "تطبيق الصور في Docker",
+          "تجاهل الصور في Docker",
+          "إزالة الصور من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الصور هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الصور"
+        }
+      ]
+    },
+    {
+      "id": "docker-53",
+      "title": "Docker: Dockerfile - الجزء 53",
+      "description": "تعلم Dockerfile في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Dockerfile في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Dockerfile. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Dockerfile في Docker\nprint('Hello from Docker - Dockerfile!')",
+      "order_number": 53,
+      "duration_minutes": 18,
+      "xp_reward": 33,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-53-1",
+          "title": "تمرين أساسي: Dockerfile",
+          "description": "قم بتطبيق ما تعلمته عن Dockerfile في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Dockerfile في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Dockerfile",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Dockerfile",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-53-2",
+          "title": "تمرين متوسط: Dockerfile",
+          "description": "حل التمرين الثاني حول Dockerfile في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Dockerfile في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Dockerfile",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Dockerfile",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-53-3",
+          "title": "تمرين متقدم: Dockerfile",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Dockerfile.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Dockerfile في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - Dockerfile'\nprint(my_function())",
+          "expected_output": "Docker - Dockerfile",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم Dockerfile؟",
+        "options": [
+          "تطبيق Dockerfile في Docker",
+          "تجاهل Dockerfile في Docker",
+          "إزالة Dockerfile من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Dockerfile هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Dockerfile"
+        }
+      ]
+    },
+    {
+      "id": "docker-54",
+      "title": "Docker: الحجم - الجزء 54",
+      "description": "تعلم الحجم في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الحجم في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الحجم. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الحجم في Docker\nprint('Hello from Docker - الحجم!')",
+      "order_number": 54,
+      "duration_minutes": 19,
+      "xp_reward": 34,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-54-1",
+          "title": "تمرين أساسي: الحجم",
+          "description": "قم بتطبيق ما تعلمته عن الحجم في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الحجم في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الحجم",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الحجم",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-54-2",
+          "title": "تمرين متوسط: الحجم",
+          "description": "حل التمرين الثاني حول الحجم في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الحجم في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحجم",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الحجم",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-54-3",
+          "title": "تمرين متقدم: الحجم",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الحجم.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الحجم في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الحجم'\nprint(my_function())",
+          "expected_output": "Docker - الحجم",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الحجم؟",
+        "options": [
+          "تطبيق الحجم في Docker",
+          "تجاهل الحجم في Docker",
+          "إزالة الحجم من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الحجم هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الحجم"
+        }
+      ]
+    },
+    {
+      "id": "docker-55",
+      "title": "Docker: الشبكات - الجزء 55",
+      "description": "تعلم الشبكات في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الشبكات في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الشبكات. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الشبكات في Docker\nprint('Hello from Docker - الشبكات!')",
+      "order_number": 55,
+      "duration_minutes": 20,
+      "xp_reward": 35,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-55-1",
+          "title": "تمرين أساسي: الشبكات",
+          "description": "قم بتطبيق ما تعلمته عن الشبكات في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الشبكات في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الشبكات",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-55-2",
+          "title": "تمرين متوسط: الشبكات",
+          "description": "حل التمرين الثاني حول الشبكات في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الشبكات في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الشبكات",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-55-3",
+          "title": "تمرين متقدم: الشبكات",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الشبكات.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الشبكات في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الشبكات'\nprint(my_function())",
+          "expected_output": "Docker - الشبكات",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الشبكات؟",
+        "options": [
+          "تطبيق الشبكات في Docker",
+          "تجاهل الشبكات في Docker",
+          "إزالة الشبكات من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الشبكات هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الشبكات"
+        }
+      ]
+    },
+    {
+      "id": "docker-56",
+      "title": "Docker: التأليف - الجزء 56",
+      "description": "تعلم التأليف في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس التأليف في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن التأليف. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ التأليف في Docker\nprint('Hello from Docker - التأليف!')",
+      "order_number": 56,
+      "duration_minutes": 21,
+      "xp_reward": 36,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-56-1",
+          "title": "تمرين أساسي: التأليف",
+          "description": "قم بتطبيق ما تعلمته عن التأليف في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن التأليف في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن التأليف",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن التأليف",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-56-2",
+          "title": "تمرين متوسط: التأليف",
+          "description": "حل التمرين الثاني حول التأليف في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول التأليف في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التأليف",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن التأليف",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-56-3",
+          "title": "تمرين متقدم: التأليف",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ التأليف.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم التأليف في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - التأليف'\nprint(my_function())",
+          "expected_output": "Docker - التأليف",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم التأليف؟",
+        "options": [
+          "تطبيق التأليف في Docker",
+          "تجاهل التأليف في Docker",
+          "إزالة التأليف من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم التأليف هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن التأليف"
+        }
+      ]
+    },
+    {
+      "id": "docker-57",
+      "title": "Docker: السجل - الجزء 57",
+      "description": "تعلم السجل في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس السجل في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن السجل. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ السجل في Docker\nprint('Hello from Docker - السجل!')",
+      "order_number": 57,
+      "duration_minutes": 22,
+      "xp_reward": 37,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-57-1",
+          "title": "تمرين أساسي: السجل",
+          "description": "قم بتطبيق ما تعلمته عن السجل في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن السجل في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن السجل",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن السجل",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-57-2",
+          "title": "تمرين متوسط: السجل",
+          "description": "حل التمرين الثاني حول السجل في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول السجل في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السجل",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن السجل",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-57-3",
+          "title": "تمرين متقدم: السجل",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ السجل.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم السجل في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - السجل'\nprint(my_function())",
+          "expected_output": "Docker - السجل",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم السجل؟",
+        "options": [
+          "تطبيق السجل في Docker",
+          "تجاهل السجل في Docker",
+          "إزالة السجل من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم السجل هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن السجل"
+        }
+      ]
+    },
+    {
+      "id": "docker-58",
+      "title": "Docker: Swarm - الجزء 58",
+      "description": "تعلم Swarm في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس Swarm في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن Swarm. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ Swarm في Docker\nprint('Hello from Docker - Swarm!')",
+      "order_number": 58,
+      "duration_minutes": 23,
+      "xp_reward": 38,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-58-1",
+          "title": "تمرين أساسي: Swarm",
+          "description": "قم بتطبيق ما تعلمته عن Swarm في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن Swarm في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن Swarm",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن Swarm",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-58-2",
+          "title": "تمرين متوسط: Swarm",
+          "description": "حل التمرين الثاني حول Swarm في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول Swarm في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Swarm",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن Swarm",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-58-3",
+          "title": "تمرين متقدم: Swarm",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ Swarm.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم Swarm في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - Swarm'\nprint(my_function())",
+          "expected_output": "Docker - Swarm",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم Swarm؟",
+        "options": [
+          "تطبيق Swarm في Docker",
+          "تجاهل Swarm في Docker",
+          "إزالة Swarm من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم Swarm هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن Swarm"
+        }
+      ]
+    },
+    {
+      "id": "docker-59",
+      "title": "Docker: الأمان - الجزء 59",
+      "description": "تعلم الأمان في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس الأمان في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن الأمان. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ الأمان في Docker\nprint('Hello from Docker - الأمان!')",
+      "order_number": 59,
+      "duration_minutes": 24,
+      "xp_reward": 39,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-59-1",
+          "title": "تمرين أساسي: الأمان",
+          "description": "قم بتطبيق ما تعلمته عن الأمان في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن الأمان في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن الأمان",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-59-2",
+          "title": "تمرين متوسط: الأمان",
+          "description": "حل التمرين الثاني حول الأمان في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول الأمان في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن الأمان",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-59-3",
+          "title": "تمرين متقدم: الأمان",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ الأمان.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم الأمان في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - الأمان'\nprint(my_function())",
+          "expected_output": "Docker - الأمان",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم الأمان؟",
+        "options": [
+          "تطبيق الأمان في Docker",
+          "تجاهل الأمان في Docker",
+          "إزالة الأمان من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم الأمان هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن الأمان"
+        }
+      ]
+    },
+    {
+      "id": "docker-60",
+      "title": "Docker: المراقبة - الجزء 60",
+      "description": "تعلم المراقبة في Docker بشكل احترافي. هذا الدرس يغطي أهم المفاهيم والتطبيقات العملية.",
+      "content": "مرحباً بك في درس المراقبة في Docker. في هذا الدرس سنتعلم كل ما تحتاج معرفته عن المراقبة. سنبدأ بالمفاهيم الأساسية ثم ننتقل إلى التطبيقات العملية. ستحتاج إلى متابعة الأمثلة والتطبيقات لتحقيق أقصى استفادة. تأكد من تطبيق كل مثال بنفسك.",
+      "code_example": "# مثال تطبيقي لـ المراقبة في Docker\nprint('Hello from Docker - المراقبة!')",
+      "order_number": 60,
+      "duration_minutes": 15,
+      "xp_reward": 20,
+      "is_completed": false,
+      "is_new": true,
+      "created_at": "2026-06-13T00:00:00.000Z",
+      "exercises": [
+        {
+          "id": "ex-docker-60-1",
+          "title": "تمرين أساسي: المراقبة",
+          "description": "قم بتطبيق ما تعلمته عن المراقبة في Docker. اكتب كوداً يطبع رسالة ترحيبية.",
+          "instructions": "قم بتطبيق ما تعلمته عن المراقبة في Docker. اكتب كوداً بسيطاً يوضح فهمك للمفاهيم الأساسية.",
+          "initial_code": "# اكتب كودك هنا\nprint('Hello')",
+          "expected_output": "Hello",
+          "hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "solution_hint": "استخدم الأمر print() مع النص المناسب عن المراقبة",
+          "xp_reward": 20,
+          "difficulty": "مبتدئ"
+        },
+        {
+          "id": "ex-docker-60-2",
+          "title": "تمرين متوسط: المراقبة",
+          "description": "حل التمرين الثاني حول المراقبة في Docker. حاول استخدام المتغيرات.",
+          "instructions": "حل التمرين الثاني حول المراقبة في Docker. حاول استخدام الطرق المختلفة التي تعلمتها.",
+          "initial_code": "# اكتب كود Docker هنا\nx = 10\nprint(x)",
+          "expected_output": "10",
+          "hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "solution_hint": "استخدم المتغيرات وأنشئ متغيراً يحمل قيمة عن المراقبة",
+          "xp_reward": 25,
+          "difficulty": "متوسط"
+        },
+        {
+          "id": "ex-docker-60-3",
+          "title": "تمرين متقدم: المراقبة",
+          "description": "تمرين متقدم: استخدم الدوال والمفاهيم المتقدمة لـ المراقبة.",
+          "instructions": "تمرين متقدم: قم ببناء تطبيق صغير يستخدم مفاهيم المراقبة في Docker.",
+          "initial_code": "# تمرين متقدم\n# قم بكتابة دالة بسيطة\ndef my_function():\n    return 'Docker - المراقبة'\nprint(my_function())",
+          "expected_output": "Docker - المراقبة",
+          "hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "solution_hint": "تأكد من استخدام الدالة def بشكل صحيح مع return",
+          "xp_reward": 30,
+          "difficulty": "متقدم"
+        }
+      ],
+      "quiz": {
+        "question": "في Docker، أي من التالي يتعلق بمفهوم المراقبة؟",
+        "options": [
+          "تطبيق المراقبة في Docker",
+          "تجاهل المراقبة في Docker",
+          "إزالة المراقبة من Docker",
+          "لا شيء مما ذكر"
+        ],
+        "correct": 0,
+        "explanation": "مفهوم المراقبة هو أحد المفاهيم الأساسية في Docker وله تطبيقات عديدة."
+      },
+      "external_resources": [
+        {
+          "url": "https://www.google.com",
+          "title": "مصادر إضافية عن المراقبة"
+        }
+      ]
+    }
+  ]
+}
